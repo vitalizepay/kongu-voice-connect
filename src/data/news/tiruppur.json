@@ -1,8 +1,20 @@
 [
   {
-    "id": "tir-nov24-003",
+    "id": "tir-nov28-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSVhmN1Y1dzdoTE43UmtmaXU5bXBXekxlMkFidV80aVdpZ3k2Ql9LR1pwdzdNX0lvODV1a3prVk1oUTZJbEphVEl6ZTF0dkU1Z1lqc1d0WDdheml5QVVKdkEwQ0Fsdi1kRzN0a0ppUHZRUXRVc2lqaGV2b0lRQl9KNV9sMjFiVTNWTWFSMzdqbEwwaklNOGhWWHJ6R2RXdHdUZnpoaDlzX2Jhd1RMX1I3OVpwZmFtT3JLa2VycFQzeFdNUU9GSS1ncHhCSmJmMXI5S3fSAdgBQVVfeXFMTm5ub0NkOHBPRkhCZGpBYUFvdE1xS2oxcU9FejctZ2VIVGhiVlNIbnc4N0RkLV80UVViRVpkOVd1VDQxWGlTWFhoUlkzc0dmUllKNDBWc2VlWkxvZWVzQ3pZZjcyNkFmZWpIeXdvS2xsNnk5ZzN5a3VVZTJxdjJJcG1Ld01UNXNZVjByUFN1bDIyVUpZVVpwajVqRmpPZ18wNjI1QU1XTnhtVWdDcWI1cUNWNFFnZWNubGFHTUM3WXQwZURTckVGUGtSMGtVOWJqUmszUGc4UFpl?oc=5",
+    "title": "Changes in global garment sourcing trend to bring orders to Tiruppur",
+    "title_ta": "",
+    "summary": "Changes in global garment sourcing trend to bring orders to Tiruppur",
+    "summary_ta": "",
+    "date": "November 28, 2026"
+  },
+  {
+    "id": "tir-nov24-003",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWRSOHlYNWpJamx3UFNwTlpmY1pvN3AyTVBiVXEyYWoyY29yTF91ZC0wcXlaaHE5WUpOSlhhV1ZrcHIxYVBTQVdjakU5TWdBZE9XYzVhMGJPNlgwa1k0V1d1cTVhSVppbnVNcUtqRUY1TG04bm5QOVNBdDZvOVJUd2tPWW9FbVg5RmIwN3NvT1lJX2h2NS11TWZfNTVPSG9rQVM1TE1ZYnBwRVFWeW9JdUxrc184dWVfMUFwempSQnJGZUg5RlE?oc=5",
     "title": "TN: Tiruppur SP to probe Kallakurichi collector‘s complaint against TVK MLA",
@@ -34,17 +46,5 @@
     "summary": "India’s Knitwear Capital ‘Tiruppur’ records highest-ever knitwear exports of Rs 46,000 cr in FY26",
     "summary_ta": "",
     "date": "November 23, 2026"
-  },
-  {
-    "id": "tir-nov18-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVkpiZXRFelpwMEwwcmFvV2RhWDBRZjR1Mkp1TkRMZlctLVlHTU96OEl4c0tpODZKSE5kMndrZl9jR29wS1JZUFhLdE1SZWlCd2Vjd3BqTzZYdV9QSmIxLUl1a1FBQ0kxUHRTbFJGejBSaEpWR3pOM3JMcWN2UTV4QXNBQmE5ZWkwaml3dDFiYUV1cFVqZ1dweGRoYWZrTURlYzhtYlhHcExac25nQk5oYU5PUGdlSWNmRHFYYkhlX180WU85ZEVCZW9lc2g4Q21QbWNYck9JdDlaWURxVjM5MTRaZ2IzaGhhbXlPZGpYQWLSAfABQVVfeXFMTlZKYmV0RXpacDBMMHJhb1dkYVgwUWY0dTJKdU5ETGZXLS1ZR01PejhJeHNLaTg2SkhOZDJ3a2ZfY0dvcEtSWVBYS3RNUmVpQndlY3dwak82WHVfUEpiMS1JdWtRQUNJMVB0U2xSRnowUmhKVkd6TjNyTHFjdlE1eEFzQUJhOWVpMGppd3QxYmFFdXBVamdXcHhkaGFma01EZWM4bWJYR3BMWnNuZ0JOaGFOT1BnZUljZkRxWGJIZV9fNFlPOWRFQmVvZXNoOENtUG1jWHJPSXQ5WllEcVYzOTE0WmdiM2hoYW15T2RqWEFi?oc=5",
-    "title": "Tiruppur farmers seek criminal action against dyeing units over Noyyal River pollution",
-    "title_ta": "",
-    "summary": "Tiruppur farmers seek criminal action against dyeing units over Noyyal River pollution",
-    "summary_ta": "",
-    "date": "November 18, 2026"
   }
 ]
