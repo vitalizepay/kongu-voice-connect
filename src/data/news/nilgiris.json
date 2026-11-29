@@ -1,62 +1,14 @@
 [
   {
-    "id": "nil-nov18-004",
+    "id": "nil-nov26-001",
     "category": "News",
     "featured": true,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT2R4ZVI2U0VSWDBnbXJiV0s1Qkl3UWpGZmYzN2xGRlhtNmdJVGhfb0QxdFVtY1dSTUJOT2x2TFRYTUVaeGxaSTg2MUNsUkFhZVJ3dGRmMXdKeGtRYm9CNEw4SkNiSy11dXVfRUJDOWk1VlJEQUZXenBLVjd6UmQwTjMtbGRfSUVXeTRqcWxyXzZvZmQ0?oc=5",
-    "title": "Nilgiris Sees First Ground Frost of Season, Ooty Temperature Drops",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fN1pNeTV1UXhCNFhsdlJqOTdqZVcyLUdITFo5UzgzcGhzZUl4Y3M5eEJqbEdWZUR3SUU2WTRtMUVLak04UnFWSVNoeXJJY21sZjhyZkhZT0F1bU52NWhsNXZRSTZvQ0VmcUN1S0w5dXpfWUFsT1Mw?oc=5",
+    "title": "Beyond the Viewpoints: Experiencing the Quieter Side of the Nilgiris",
     "title_ta": "",
-    "summary": "Nilgiris Sees First Ground Frost of Season, Ooty Temperature Drops",
+    "summary": "Beyond the Viewpoints: Experiencing the Quieter Side of the Nilgiris",
     "summary_ta": "",
-    "date": "November 18, 2026"
-  },
-  {
-    "id": "nil-nov21-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOU9ITzdpVzBVdmZmcWppZ2NuTXlrT01INDJRYl9aNWgwMFJsbHhLUC0wQzhfaURiMUNiRElCTDVLTFA4WjdaTzYwR3Zjbm1ONENlWDZRRk1lSEc1ckd6S2VFN3lXeUlQMTlBOGk4QjRWNnI0RUttb1pnaGkxLXoybnF4bkVPdURzZi1iYm92LWphWVFoYnFjeU9sOVk0NEFOOFMwMExkdlpOZlNzWVlyM0ctblJYNGZlUFBQeDFqTlZlRV830gHKAUFVX3lxTE44REh0U05QcDdFYmFTTDZYbHA3d0xuVGQ2VV9mWXA2aHMtd0trM3lOQW1VZzFWdkRCZ0dnYXpmNFRacFZtdWFucG16RHhDelk5M2NVMFpaRUFMcFJMRU1WV21XNFBSelBEZGNONlluUG1ubUpCLXFKbEJsc1hzdjlSTVZYTUZWbVdMakhhaWJTQkhxbTA1c2V4NkNpTzlYanNTNEppN2RHaTNLZXNUTEJ5U0ZaanZINkIyR3dNQ3k3NFc1X2NoQzJVbXc?oc=5",
-    "title": "Cold Wave Grips Nilgiris: Mercury Drops to 4.4 Degree in Ooty",
-    "title_ta": "",
-    "summary": "Cold Wave Grips Nilgiris: Mercury Drops to 4.4 Degree in Ooty",
-    "summary_ta": "",
-    "date": "November 21, 2026"
-  },
-  {
-    "id": "nil-nov20-004",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ2o1N205WkF4RGJtM1VwR1ZVbE40cXNaT3JQdm01VGtLdkJnelF6SlJJWjZ2ODdjRFVmZi1Pci1QdkU5Q09lLXR0WHJTOUUwT2dRbnZuTHdPZDRPenoyYVdXdE1lS1h5N0U0VEVSSFJLSHJYdkZzYlMxajFkY2NMVVZOQzhPUndUZlUwbk1ldUpLN1FseFdBZ1JWelHSAaIBQVVfeXFMT0FZeV95VlNESFlJdjJMOUE5V0Z3S3lBak9nMEFJMmxsRFhfOUdOcEVwZFlSZnVzZnN2MzdVbGVzaTRKNXJtUGQySzNBTm4wdDJxVkFqVmtvVmhlOVphbDJld3VwTFFnem5yX3FSVFc0eVFJQndHbUZwM3FLTmZkemMtWmhqYVk5U0h2UTF6d1dESFFEaktBT1pjRWJZcWRPMU13?oc=5",
-    "title": "Ooty Turns Into Mini Kashmir! Frost Blankets Nilgiris",
-    "title_ta": "",
-    "summary": "Ooty Turns Into Mini Kashmir! Frost Blankets Nilgiris",
-    "summary_ta": "",
-    "date": "November 20, 2026"
-  },
-  {
-    "id": "nil-nov19-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYzREdFVoMjlmRHZzNHAyRjhnN1NIYV9TaWdrTEhMTlVsR2p1andGX0ZXYVJfcFJia09MeUdxSUFRaXBnRGlyc0E3V3FpZFBFTVR5RjdvakVLYm5CbmVWa2pBdnRiQWhVamZkRlNYQ2x5ZUVJeUNWOEtnOUN1aFpiZ2l2QkxwakR1UWYzOVprSXFPVFFmc3VhTHpfd9IBmwFBVV95cUxNYzREdFVoMjlmRHZzNHAyRjhnN1NIYV9TaWdrTEhMTlVsR2p1andGX0ZXYVJfcFJia09MeUdxSUFRaXBnRGlyc0E3V3FpZFBFTVR5RjdvakVLYm5CbmVWa2pBdnRiQWhVamZkRlNYQ2x5ZUVJeUNWOEtnOUN1aFpiZ2l2QkxwakR1UWYzOVprSXFPVFFmc3VhTHpfdw?oc=5",
-    "title": "Ooty records 5.9°C on Wednesday as early frost grips Nilgiris | Tap to know more | Inshorts",
-    "title_ta": "",
-    "summary": "Ooty records 5.9°C on Wednesday as early frost grips Nilgiris | Tap to know more | Inshorts",
-    "summary_ta": "",
-    "date": "November 19, 2026"
-  },
-  {
-    "id": "nil-nov19-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOUk3MFV3aTg2M2hMaDJteEFXand6ZVZrcWZOUXRvV0ZwWGp4ZVJfZHpBYnZKY2JSelhueDMtWkZqZmREVWhmd0RDamx0eWgwYjktSk9pdncxYlROUkk2RkE0ZS1MQjBGWWp3czhEeHBPWXVrMVhyWVdvQk5PQy1ZVjQ1YTk1aGFON28tSWhicHhZV3lIeWdqUUkyZkh1YklpN2Vab0l2eTJEWmpHYUFLeTNldTZZNHZQSVJMWHF1M3rSAcABQVVfeXFMTjlJNzBVd2k4NjNoTGgybXhBV2p3emVWa3FmTlF0b1dGcFhqeGVSX2R6QWJ2SmNiUnpYbngzLVpGamZkRFVoZndEQ2psdHloMGI5LUpPaXZ3MWJUTlJJNkZBNGUtTEIwRllqd3M4RHhwT1l1azFYcllXb0JOT0MtWVY0NWE5NWhhTjdvLUloYnB4WVd5SHlnalFJMmZIdWJJaTdlWm9JdnkyRFpqR2FBS3kzZXU2WTR2UElSTFhxdTN6?oc=5",
-    "title": "Ooty Turns White as Nilgiris Records First Ground Frost on Nov 18: How Have Frost Dates Shifted?",
-    "title_ta": "",
-    "summary": "Ooty Turns White as Nilgiris Records First Ground Frost on Nov 18: How Have Frost Dates Shifted?",
-    "summary_ta": "",
-    "date": "November 19, 2026"
+    "date": "November 26, 2026"
   }
 ]
