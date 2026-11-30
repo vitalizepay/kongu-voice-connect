@@ -1,8 +1,20 @@
 [
   {
-    "id": "ero-nov27-002",
+    "id": "ero-nov30-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT0dfRWMxTFBMVk1obFpWcmdSbFpLRkRVd1hTUnlGQ2QzY1RMQlJTczRfdU0xMEJDVjVqbEM0MVRLVUUzZE9OS0hnNDdzZ3g3TjNnSWlIV3hsQkpRbTNuUVRFQXQzQ2Vac1NodWtMWDdIXzhjWEpGZE8wTDhlLWhoQUF0a3hHbEdhVU9tTmwtUzJEeDhKeHR5WDEweUJWbE9YMkIyVHpGNG5sQzFESHNmX2N6REw0WVNsYnpLalZkcFI2N1hpM0w0TFpTdnphQUFpSV9N0gHYAUFVX3lxTE4yRjY4clh5VUdSYmhjX0VwOGFKQ040cFpNYlBxZkJQSkREZXlMVjMycVg1dHZFUGYyV1VQcG9RYWFTWDBYdmgwT0QwU2RiQVgtOXRFMlVVRVRxLW93V3ByWE1EejFNczg1NHFUY05GQUY1LUdLdzFjekFseklWaElhcFVLTk9UOG5Fd1lhcU5FTGNxbi1tZHlsOHBQcWY3U0xpazJhS0VqMzJKZ0VyTkZjS0t5dC1MWnkzNWZGSzJ3dVg2STZnXzJlWkpFUHdNYVFBeUVKRm5IQg?oc=5",
+    "title": "2 Killed, 2 Critically Injured as Two-Wheelers Collide Head-on in Erode",
+    "title_ta": "",
+    "summary": "2 Killed, 2 Critically Injured as Two-Wheelers Collide Head-on in Erode",
+    "summary_ta": "",
+    "date": "November 30, 2026"
+  },
+  {
+    "id": "ero-nov27-002",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbF9EQlJNTDk2TGt6RVZVdUxCN2xuaEdMRmZ1MlZVbUhRY2E4d3ZxYlpqdlk1ZUYwRWNnVXpNNExQWjdpcEpkcW1pc1g0UlhLTktUNEdHa3FVbklZY0FVSi1QUDBGNDZBZ3NHZUkzdnhuY1pSbkc2TDg5dXFsaUZ3V2RSYWtaYTlSMTU4UkxfdE1ka1RRemxXcl93ZUZOeVd4YlBjcnpNODNrdzBkaXc?oc=5",
     "title": "Erode Mahalir Thittam District Resource Person Recruitment 2026 – Apply Offline",
@@ -106,17 +118,5 @@
     "summary": "Man detained for vandalising Karunanidhi statues, damaging library and party office in Erode",
     "summary_ta": "",
     "date": "November 24, 2026"
-  },
-  {
-    "id": "ero-nov23-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRmFnaEdfMFM3aXNpWndpRk1OUllYbWRVa0lHN29OLUdlTk15QjEwVzBLakhWM0tMVUJtMTJXaDV2Q2hPNzQyYlpyWG1yOGlDeWZCVWhYOVVSY0ZEZUpRM2dURHpGS0xlZ1BwMm5CbWFVS2pSZkpHRFNmQ2otbC10bDNEVlR0Sm5RcmNvdkh2U0EzNXZ5RGc4T1Z2NmxLODcyYjcwMFRjM0pKS2JKdXc?oc=5",
-    "title": "Erode district gears up for Karthigai Deepam; demand for earthen lamps rises",
-    "title_ta": "",
-    "summary": "Erode district gears up for Karthigai Deepam; demand for earthen lamps rises",
-    "summary_ta": "",
-    "date": "November 23, 2026"
   }
 ]

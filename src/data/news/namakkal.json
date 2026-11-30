@@ -1,8 +1,20 @@
 [
   {
-    "id": "nam-nov25-001",
+    "id": "nam-nov29-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMG5BQnpWYTNTUV9mN3JRUTJpT3FsYUhmVnpFTXdUajJBd1JzSW8zcUVPdHJGeXo4RzY3VEVocmNXMzZRNVE0aUFKMy1PX1pMQjhsd1VqMnE2a1c3YmZsYjhpSUFLLVFVN2pkclQzRFdReVplTzZLdkZpRk9hcUU2Y2JKT080Y0J4Y3BUYWdwc0FkMlhkc00tN21uaFhhN0F4VDNxUk9nOVBjRWJnR0hYLUZhNXJKeVM2T19HUjBrelYwWVN1dWg5ZWtlRTBUZXZ6SlQ5U1U3TW5TYkhmY01BSFBFSVFLRDFxVGZKSzUzWdIB_AFBVV95cUxOQnBjXzFSQnBLb2tkVXZMSjFfWlBuTllrdmVkd3daSUhuM0NTWmNWUjkweWlLam5TY0ZmcmRxVkltSWYtaDBudWFNY1Jtbzl0LW1hdTJNQXFtS2pJcHMxcjFIX2twckkzd3haX3lxdHZYM21CV3RMMXhFU2lIQk5FZnRkeXVydm9KQjdyVHpzSkc1VUp2MjloOExFVnV4OENUTmhXcWx5QkpzZWRQVEZIbkcwaTFIeklZQlhEMVFsRFQxdFdjSnpkenI1VElhSGl4OXBkMTVNVlpXQ0hMM0pRd3FQWHgzeFBCZWpLanNpd0xZYzlVd2QtbGQ4c1Q?oc=5",
+    "title": "Namakkal seeks disease-free zone to shield egg exports from bird flu outbreaks in other regions",
+    "title_ta": "",
+    "summary": "Namakkal seeks disease-free zone to shield egg exports from bird flu outbreaks in other regions",
+    "summary_ta": "",
+    "date": "November 29, 2026"
+  },
+  {
+    "id": "nam-nov25-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSVhWQkJJc3h5NXpWemlDdEVxOGNQS3YwblB1YUQ1WTktT2p2bElGUEVsLXpOd0VZSWRiV29jN01fZzI1a25TbklhNzZuaGdWRnlsR0ZpYVRqZU9ISlc1RTJ5dTlBcjA1bUtkeEtoVFl6Y1pIQXBIelNUYUFZUE5jZVNOQ1hwV0c2S1dKYl9hUGJ5blJpUVZfVi1nZVgyRFVHMkoya253RjRYdnJpeUZF0gG8AUFVX3lxTE45TjQ2U2lfaENpTU9JYXBVb0w2ZDNXMzkzRUdFQ1RXb1dHMlJPMTFaTnA0cjFWd2VMVTBRY0VmMkRnT2czRHhPX2J4N3pWUHVvUkZleTlTYjFkSW1la1NvLVc4T3dKMTFwZGNIQS1hcGlDV2c2MERPSzlyZHl2ZVo3RjZabTVMM2hiUnEtMGc4LUtUc0x1SDlwcVd3RFJWendkZEVUbnM1N3ZPeGEteEdSU0lTalh0N0lmcjdv?oc=5",
     "title": "Egg and chicken prices drop sharply in Namakkal",
@@ -22,29 +34,5 @@
     "summary": "Egg prices crash up to 20% in India as Tamil Nadu bird flu outbreak disrupts exports; poultry farmer",
     "summary_ta": "",
     "date": "November 25, 2026"
-  },
-  {
-    "id": "nam-nov22-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoZFdFVkhHbC1YOVBHWWFnVWFnVGNwYThteGExaHlRTTJYN0xFa3BLSlA2a3dHcEN4RUhySnNPcVlQRGNCZUNlRVJEVF9NVGQ3NGYxN0lqUVpWWHpicGVVcU9OQlNwb1dLYVlfUFJUQ05XclRDME55OG9R?oc=5",
-    "title": "Namakkal Egg Price Rises by 5 Paise to 525 Paise",
-    "title_ta": "",
-    "summary": "Namakkal Egg Price Rises by 5 Paise to 525 Paise",
-    "summary_ta": "",
-    "date": "November 22, 2026"
-  },
-  {
-    "id": "nam-nov22-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV196UnlYOVBDaHJPeXlobHFlLXN6S3FVaVAzRDJrdy1hMlNLOWJoUGJFcl9SZmVydHQ5ejBkQk9WRGdMUGdmc2JiNVo4LVNFbEpSTFA5ZWhNc3Uzd1huNWdpQWNibHd6WHJFQ1pWRmJCN3hXc2djQktqUkh2NjNkS0ZJWGVkZ3FKUG9PR0lxRV9RdGtQTDA2UDBKOV9TN0ktV2pmRm95c25Qd1F2djdOQjhwQlYzTWZCdFMxTXFyc19aM1FmRkpJT1BLREJITjNfMW1kT1lDTjUxWkpfZ1hvT21feUVFQdIB6wFBVV95cUxQSXAwZk9uNWhvakoxa2xjWkNhTnBnaWpRcWN4S2lDNHhhdHNvTHZfNUdITGQ2Sk5uVzRPQ1hRLV9zQTBMUndFcnpaTHpqVU43dkVPeElvZjBXY2lCVHE5d0N3c0Z0SXBNUE9YNFFBMFNLMWtTWlEtZFFIc1FEei0wc3ZuM01hMldma3ZaMXNJbXV3cFpfQjJFVnpDNTZydDV3ZmN3ZXlnZ0pHb2wyZVhfZ3djaGliUDRNdXBiWEVIdm9GNjVFVjA0aEdjNVVkZE12ZlJNdXZWbzg0UWc4TUdLRGoyLUtYTzJXek9N?oc=5",
-    "title": "After bird flu concerns impact egg exports from Namakkal, TN poultry farmers seek special export zon",
-    "title_ta": "",
-    "summary": "After bird flu concerns impact egg exports from Namakkal, TN poultry farmers seek special export zon",
-    "summary_ta": "",
-    "date": "November 22, 2026"
   }
 ]
