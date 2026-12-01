@@ -1,8 +1,44 @@
 [
   {
-    "id": "coi-nov30-001",
+    "id": "coi-dec1-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVnJObWMtaUFTUnplMjc2Xzl2OGtaX0t3c293OUMyU3BmeWRfcnhQVVZsX0xZaTNlcGdsQ1RFenRNZVllTU1wUmlhWG1KVEZlbDZpcVd0TGZNbzdDVFJHZDVMQVRnMDBHTDRnZEtieHpWUjNqclA0aXZfbFUtT2hXVjVYM3NwcUpCUHBNVkpyWUNnREJoSjJXZER0SU9zRHJvcVBvS0huQjZib2dnalBxX0s3ZmNXVFVXekpVcmVyczRDUXRrMU81TTZ5d3ZLUQ?oc=5",
+    "title": "Inaugural Tamil Nadu Energy Expo Records 2,200 Footfalls and Launches Three Summits in Coimbatore",
+    "title_ta": "",
+    "summary": "Inaugural Tamil Nadu Energy Expo Records 2,200 Footfalls and Launches Three Summits in Coimbatore",
+    "summary_ta": "",
+    "date": "December 1, 2026"
+  },
+  {
+    "id": "coi-nov28-002",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxON2pabHdyLUJ6MjZiTExoUjh2NFVpaUJHWmw5SWdJelZfQWNWTUJWdjVpcTZONUQyY3ZrWnU5UVRpSzNMWEFoVzdSMWhUTllVRWhuRm1PUFFfdXRyOFNhVjdCOUpfUll0VVhVUFN5ck45dm1wYUN4OWl0WlYxT0oyZjhTUVNVMXhSV2k3YjhfeTFHa2ZxYUpKaWI1STM4RkRBeHVhaW5CT2J0S2ZMaGFWc0VFdVpTNGhSbHBmVTcxd1lIaXpBVUJ2VDZ4YXR4R2tfQmRLTHRuNNIB3gFBVV95cUxNNV9QM0x2ZUN5d1ZXT2c0d01kVHBOS2pMbWI0Z05VZFo0SmgxZFc0RXlDYUI4R29Gb0N0WHlON01xS1RlWW5rcGVaNmZteXdJdUZ0RW85SzFlamt3OUtJT2lrRExJTi1yb21EekRwUnNVODd2MVQxTmRSNnYtWjhnSkZGVTA5cU1lX2FTanlLbDBhQjYwS2IwcXJNMkZUbnV4cmg1a0NhQ1VCQ3pzQzBDZWtyOWpsSElHVlBHdkdhLTBoVjBuZkJaaXBNWHpFYk5zWnhjc0VnZ1U1SFhXWGc?oc=5",
+    "title": "Pond heron found dead in Coimbatore tests positive for avian influenza",
+    "title_ta": "",
+    "summary": "Pond heron found dead in Coimbatore tests positive for avian influenza",
+    "summary_ta": "",
+    "date": "November 28, 2026"
+  },
+  {
+    "id": "coi-nov30-006",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaHJuSW4yQmdCYzBuQ2dJWFhpcEVyQWlVT3dNME9TVEpDZVZFVU9lY1VRQ0tzdUcxMGRCQXNRbVVWQU10QmdJQkF4S0lNU21jUUZRZk83bHBvZEZHSzZnSGNod2RGRHZ0Qnhvc0pBdmpVYmVMb1lxN0lBOWloYTVPMjBzMG9MdVJEZkVjSTZncWZoUQ?oc=5",
+    "title": "H5N1 Detected in Wild Bird Amid Tamil Nadu Poultry Outbreak",
+    "title_ta": "",
+    "summary": "H5N1 Detected in Wild Bird Amid Tamil Nadu Poultry Outbreak",
+    "summary_ta": "",
+    "date": "November 30, 2026"
+  },
+  {
+    "id": "coi-nov30-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOOE9FcVFCZFpkcWZqSzFmV1BnQ3JNTDFnTGtiUkdRd3d6MUg0S1hPRGxzeXJSSTJxSC1Pa0dOaEVZQ1ZSMHYxbmxrTzhyX2N3LThnOGc1VlpiZ0ZRbGZsUC1VYU9PZlFyUVU5bFRuWGZwak9fc014Z2ZKLUE4dW5UenNoU0dsMThvaHBiblFYSld3YkpQZEw4MjdYV3BFejk4RVlCSnVZbU9UOGFqVk5td3VGVHIyQXYyekVmUGhITU9vSVFWOVBGMmtES3BJb0JSLXdlclNqUVQtOVZLaDhSZ25LbE54ajhaNXUtbnBETkkwREZFN2o2ekxLdzN1bjhEZEgtcUNialNYU3cxWVBIcWhZX3pTdmJkMnY4T2Jud3hsd9IBpwJBVV95cUxPNFA0aVJlM2YwVDc0TXcxemNSTWFHRVR5TWE5OHhrNlJkNGdGYjF1TnJYaWwyMS1hYUxEODl6M2c4LTFXLXRaUzRWVHItdVc2UmI1bFJuUVpJNlJtQkFtT1l4bnBTREE5QVluUFdDRUVrUjYtOUdKcmdqMnp6bmU0TmxGbzY4bE5FM3BIT3JFalEydzZ1NjUxQ3p1M0tEa2c0d04zVTlxSElkWHJTb2JmdXFROGVNLVZJYVd1TUwxSlo0ZzFZVjlnWGdTRlNTN2NFX2VleEJWQnNDdlU1c2s0TUVQZ0JfY0VuRi1LRHF6V2NZbWlFQi0wdlpLb3lOYXRueXl3aGdBR1Y2VVk0ZFZYZ0ZtOTdxNTFUNjJPMnZEQ1BHU3diY1ZJ?oc=5",
     "title": "Tamilaga Vazhvurimai Katchi members block Karnataka govt buses over alleged assault on Tamil workers",
@@ -106,41 +142,5 @@
     "summary": "H5N1 Bird Flu Confirmed in Dead Pond Heron in Coimbatore",
     "summary_ta": "",
     "date": "November 28, 2026"
-  },
-  {
-    "id": "coi-nov28-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTHJDRlVwSHJKaE1USWJsTTFvZy1uZ0pxcGYzbDdmYjdBY3hSQ2ZfWXJZN3B2REFYd3Q4RkFabTJJeDdFTGxWRjVFNWVnaTdvckk0ZWVFMGVsWGRCNE1wdWo3dlNLTWw3ZTBwUlpxdldMNDZ6Z3U2X29KYkhrV0MzbnFzdlZ4X3ZqcnFxd05sNElqXzU1anYwSjQtVWdIT2U3OTVYRHRaRkxranFlTDBKSUxUT0xPNHhrMGdWS3pRSmVST1V5QWNFVXg2NEN4OTNFLXh1ZkNnV2xkaVBpbC02TGp4WTJydUd0NG1VdXRqY0E0Ym9BUEVB0gH8AUFVX3lxTFBfSXAwbkxWTEMwYjJ2MXQ4Rk16R0FuWGttVUJFaEJ3Yk4weWs2OTR4OWR3cFJfM1lrb1p5RVVBWWpNR1VJa2I2R2llUnhYdzZmUkZCbGs2UnpXOTBXRmpJQlhweks0UXBETC1EQmRIYnNMakN6YnBjczhMeG55em9CZ1lzaTFPY3JmTXBNdkNuZ3gySnBUTXdtTGFJTnVmcUpJR1NaaHctQjNWUXY1UXFGZWVnTkhjMGxzSk5kUXBqMFcwb1JDc00wTkFET1k0emgzcHBxSDBSNnJGWE1pZ1NIT1BhUTBLNWkyc2p1MEE1UnBhZklRVlAwTnIzYg?oc=5",
-    "title": "Rare cold stream torrent frog spotted in Tamil Nadu’s Anamalai region after two decades",
-    "title_ta": "",
-    "summary": "Rare cold stream torrent frog spotted in Tamil Nadu’s Anamalai region after two decades",
-    "summary_ta": "",
-    "date": "November 28, 2026"
-  },
-  {
-    "id": "coi-nov28-003",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQajh4SC1YTzQ0S3F0eUFGbWhSaWtQVllwUHJIajNFM0xhMFdhSlFkVUpJaW1uWVZ0YmsyZHhTN3NtQjRwZVdRaEZDek9kem1wRmRJREY0enozcXdhNWNCSWEyQno5V3BlZ2xkZm13SlRMNDBlUGEtckR6VVNkQ3gyNVJWVTFJVGdWVGFKcnc1NFpHYTBUME1IQkFtR3FGMjJxeHZZOGxDa3NxVzdkTFJEUndIWmRQdm95bDNLV0xSdDNfNm0wSUg2OVpZNUhSNnJ1MUVMQnBPNnpQaGZja1czUWdHd3BDOERSUkU5bdIB-gFBVV95cUxPa09EWFJKeHptZWk3TkszTFFEbFpDd1FzNDJYMVdFY3hRNXp4b2lsRW5PZ2xjc1RWY2lEQ0VSU3VzMGtBZjZVOUg2bEpDakZ6U2N3TkEtYl9XaGx3ejI4VFhpTW5TUTNvbUlqSDUxUS1ua25kNzNhcGZYdi1XQWxrNHMzSzJBQ20wb3NDWktZcV9lU0ZoVjZBYnpSY1k0cmp6aUQybHlRVTNVUnZKWWUxQjdyQ3FGVmU2WVQxTmVfTE5nWkQ3MWpsRmVWMEZFS1ozb0xldG5DY2xBY0VNSVJfWWxnWFRia0RBd0NmR3RPNmFUcUc4aEVIZzVn?oc=5",
-    "title": "One wild bird tests positive for H5N1 bird flu in Coimbatore, authorities step up surveillance",
-    "title_ta": "",
-    "summary": "One wild bird tests positive for H5N1 bird flu in Coimbatore, authorities step up surveillance",
-    "summary_ta": "",
-    "date": "November 28, 2026"
-  },
-  {
-    "id": "coi-nov27-004",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMkl5Q1NyUzNQT1I3MXVwTWZoUXhBd0k3SFFmbHJud0VDdk9WZzBaZUdCWmo4OVdtamZXQk1OY0ZabjFac1BXcS10dTBEcGdEa09IcVhNZzh0aEdCaEU2SGpRQS1URHo5ekNXbGN4YVAzbmZZRWpwMjJwSTlQYk1IaQ?oc=5",
-    "title": "Scoot increases Coimbatore – Singapore flights service!",
-    "title_ta": "",
-    "summary": "Scoot increases Coimbatore – Singapore flights service!",
-    "summary_ta": "",
-    "date": "November 27, 2026"
   }
 ]
