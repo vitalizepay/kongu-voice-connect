@@ -1,8 +1,20 @@
 [
   {
-    "id": "kar-nov29-001",
+    "id": "kar-dec2-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qT29vSnpNV2plZjBuVDc2OU9jaF9fUFl5Y1BjN01jTlpfczQ5c0J5WmNiVlRVZ0F1dVQydXZhT0NfOWhRWUljeHVGUFpDMUhITm0zSDMyV0xIcmhnaFk3UFlqa19XTTNjM3FZeGd2REZJdG1YcXd2cg?oc=5",
+    "title": "CBI wraps up Karur stampede probe; chargesheet on Dec 7",
+    "title_ta": "",
+    "summary": "CBI wraps up Karur stampede probe; chargesheet on Dec 7",
+    "summary_ta": "",
+    "date": "December 2, 2026"
+  },
+  {
+    "id": "kar-nov29-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRnJRUDNjOHN0R0dpQjg5dFcteFZ2eExCWl93dVRmdjFPTHNiSWJVeEpDWG9RVHAzZGQzV2hzcV9FX3hnNGF4N2dCRkdFZ0hhS1lyb3ZpQXV2bGZaNDNJbmFYZW1vb25ZUmFadi0xZDVYSXg4eVgyTzFCd21KSlEwS2F3YWJHQ1ktRDJiWU0wbC1KVE5DMmZrdll4M2FBOGtMWGxQeGo1OW9yclh5OFhzQ0VaLUrSAbQBQVVfeXFMT0ZyUVAzYzhzdEdHaUI4OXRXLXhWdnhMQlpfd3VUZnYxT0xzYkliVXhKQ1hvUVRwM2RkM1doc3FfRV94ZzRheDdnQkZHRWdIYUtZcm92aUF1dmxmWjQzSW5hWGVtb29uWVJhWnYtMWQ1WEl4OHlYMk8xQndtSkpRMEthd2FiR0NZLUQyYllNMGwtSlROQzJma3ZZeDNhQThrTFhsUHhqNTlvcnJYeThYc0NFWi1K?oc=5",
     "title": "Ayyappa Devotees Die in Accident Near Karur",

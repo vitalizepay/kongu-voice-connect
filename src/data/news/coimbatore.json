@@ -1,8 +1,44 @@
 [
   {
-    "id": "coi-dec1-001",
+    "id": "coi-dec2-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOczdOY0F6aUNScGdjaFNOTVlPQkVtcDY0ZGotUFR4dVhCMVN6SXZiWnJRTjNVYU5fT1FrRzFMX1lmSGJBbEVDakIxQm1MWENZYXpKSlJOdjZCamREY0wtQjllLTY2Ny1jdU1lYnZUV3hYMnF1bEhqbEpDYnVLcHktSWc3YVFTem11c3FYRWtCanA?oc=5",
+    "title": "TN: Heavy rain forecast for Coimbatore, Nilgiris for three days",
+    "title_ta": "",
+    "summary": "TN: Heavy rain forecast for Coimbatore, Nilgiris for three days",
+    "summary_ta": "",
+    "date": "December 2, 2026"
+  },
+  {
+    "id": "coi-dec2-002",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaWVGWlBXTHlvaVVzN0lxbnZDSEF4OC1XOV80WkU4Vktyclp6cWczWG9URzJ3bDJNMENvQUpqWkhYckdZRFRJUGRMcnlZamkxOGpzOGZCd3RyRTMwQm5MdnFjM2xNQ21SUUw1ZzNhYkh3ZkhDT3RqZTg3ZjZBeC00STFwbWV0cURvVTR3OVU5WTdnQk5DZmJhSFUwcmFQd2pWZ2w2dTJjcHVyeDMxVks5ZHh6bUNDNWFVSDRyZE5sVQ?oc=5",
+    "title": "Bird Flu Detected In Coimbatore, Cuddalore; Government Bans Poultry Imports From Kerala",
+    "title_ta": "",
+    "summary": "Bird Flu Detected In Coimbatore, Cuddalore; Government Bans Poultry Imports From Kerala",
+    "summary_ta": "",
+    "date": "December 2, 2026"
+  },
+  {
+    "id": "coi-dec2-003",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUDhreWcwRGRhUHRvblRoVzd5bEpRVWczeGExdmRrS2QtWmlkOFd5b3F5c1JiX2tFLTFXYk9LdXp4M1hPSWZkTXZvSkh0X3pueXlIQ1loR3Vka0owUS1obmVhVlRtOGpNYTFTQTd5cWtPN2ZoMWw0QzRYV1o3OHJ4SHc2d1RYaDFrc1laVC1iS0JVNzFXSk5XNXVWUzlZdUJWX2d3emt0WXRXX2F1XzdWV0ozY0RTSTNuMzIyRTlsQdIBzAFBVV95cUxPWWxhd2VBZzNsZ3dKM2ZTckp4VXl6RVB5SVlRX3lDMjdUdWFjMVNmMVNLNXl2NEdjSWdEQlJWbW9rMWUwMW9idkkwMVBaNmwzZVI5dEFjaDBYLWliUmtHeWMwQk0tSW45M3Z4YmlJWDZDT2hRTHo4dkF2cnVJUW9EdGdRekZEM0ZaV1ZVc1B0VkVFbnd3c0hFUjlKU0NoVm5wVlZBTjVSNHRGTmxzQ2JGb3FXSVNXa0tRZnhqdmwzbWJXQ2xCZmFTOHJ2eC0?oc=5",
+    "title": "Coimbatore: 1000 drivers form ‘green corridor’ to help toddler",
+    "title_ta": "",
+    "summary": "Coimbatore: 1000 drivers form ‘green corridor’ to help toddler",
+    "summary_ta": "",
+    "date": "December 2, 2026"
+  },
+  {
+    "id": "coi-dec1-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVnJObWMtaUFTUnplMjc2Xzl2OGtaX0t3c293OUMyU3BmeWRfcnhQVVZsX0xZaTNlcGdsQ1RFenRNZVllTU1wUmlhWG1KVEZlbDZpcVd0TGZNbzdDVFJHZDVMQVRnMDBHTDRnZEtieHpWUjNqclA0aXZfbFUtT2hXVjVYM3NwcUpCUHBNVkpyWUNnREJoSjJXZER0SU9zRHJvcVBvS0huQjZib2dnalBxX0s3ZmNXVFVXekpVcmVyczRDUXRrMU81TTZ5d3ZLUQ?oc=5",
     "title": "Inaugural Tamil Nadu Energy Expo Records 2,200 Footfalls and Launches Three Summits in Coimbatore",
@@ -106,41 +142,5 @@
     "summary": "Bird Flu Alert in Tamil Nadu: H5N1 confirmed in Coimbatore, over 1 lakh birds culled in Cuddalore",
     "summary_ta": "",
     "date": "November 29, 2026"
-  },
-  {
-    "id": "coi-nov28-004",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQLUo4Zjk2UENMdDBkdmlqbFMxNW5zeDVmR3JodXprd1Rsci1mdndQSFUyZzNrMUJ3VTlEclVkUFhDdVBYN1VET09nM2VYeUN5VzRsX3F6VVhXbWdOamxIRndMSlIwTnUwaWlLM3FRZ3Q1eGZzN0Rza2hybDI5b2NiU0c3eGx1eTd4Qm9RemtTU1pwSFdvNEM3LWZfY2FLM3ZXeXFLUXJZX24zUVVfazctOEtTTVctcHRIc0pfSUsyQkh5QWhOWnBtRzJ2cHJBZnZpVDkzTVVFcHp0cXRTeWtxM2ZCd1dCblRiekpuUVR2ZXY0Um1jV0Q4aHYzTmxoN205Z0c1MTlqdGrSAY4CQVVfeXFMUEY4ZXJnQTI3bDR0N2trZVotVnJSdV85VHFSR1VQZWpIZ0djcm1oaHJLQVh0ZGJlZDFtZjZjel90Z0NYRHhlWDNUNUFGTzB6UFZQZjZmMmFqMDEwQUhmOVhMZ29NZXctQWFScEZyWFQwNjFSZlRCeWdJUFR5UWdsRjh2UERnd2drQ0hWZlZRdVQ2R3U2QWZsemtPNGlQVUFRYktXdjJaN0h1OV9TTFJxdTVPRzNQT0djS3R6OWhwMkJkZjNWa2tueW9aRDVsSW9WREYwMTVqTG5rMm9EY0JlTDctRXpiLWRma0FBaHlfTGpFMUlZaDNGTW8xRU8xc0dKdjg4MjBGYWltdVBpc0ZB?oc=5",
-    "title": "Bird flu confirmed in Tamil Nadu's Coimbatore after dead pond heron tests positive; culling continue",
-    "title_ta": "",
-    "summary": "Bird flu confirmed in Tamil Nadu's Coimbatore after dead pond heron tests positive; culling continue",
-    "summary_ta": "",
-    "date": "November 28, 2026"
-  },
-  {
-    "id": "coi-nov28-005",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2c2NmV2ZjJNWE8td0swa18yUkM2QWVRem84ZEtLbG84d1ktSEFxT1U2clhIT290bXhvV29TOWpTVjd4ZjRVQzJFYnpsWE9ldUZuWWJLY1dRNWc3WTdYLTJvTVZFQ2pkT2E4M0o0V1lLYmFDWlJOWVE5WFo3eFBtX3JXTWlBekhuNnkzOTFUTQ?oc=5",
-    "title": "Bird flu confirmed in Coimbatore after 14 Egrets die",
-    "title_ta": "",
-    "summary": "Bird flu confirmed in Coimbatore after 14 Egrets die",
-    "summary_ta": "",
-    "date": "November 28, 2026"
-  },
-  {
-    "id": "coi-nov28-006",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3VaX0pVTTZfcEJmdEltUTZIdkdwZHozR2UyWTRJTkd6NC1EOUQ2WkRUdGhxNVhWcmlGbDZrY3o3OXcyYXQtWnlZSzc0LVNCQS1WdlExR0tKdkdpbGtJdWp3VDNEZUJjaEVNMFVfbDdYRlB5NmFZSlJySFVjelc2dUpfNXhESHdRWjI5NTF6MlJOZw?oc=5",
-    "title": "H5N1 Bird Flu Confirmed in Dead Pond Heron in Coimbatore",
-    "title_ta": "",
-    "summary": "H5N1 Bird Flu Confirmed in Dead Pond Heron in Coimbatore",
-    "summary_ta": "",
-    "date": "November 28, 2026"
   }
 ]

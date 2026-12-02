@@ -1,8 +1,32 @@
 [
   {
-    "id": "ero-dec1-001",
+    "id": "ero-dec2-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenQzQmNTaDZfUTBzMjVVU1hCdUZmQkM1NkdXSlI4cmJybGMyOFcweUZEWjV2bUpWUWFRbjJVeWJZTm5lVGVuWFVtMUpERlhxWUh2Q0FUQXplMzN2eXlIOWJ6a21tV0ZDOUFfMzB1bWhobUIyRzA5T20wUzM1SzVvNzFudS1ZY3VpS0tVZVVjYkZYazFTQVk1MXlZWVMwMUtOU1h0X2RDTmg5TS02clEzbnRpX1EzMTFNVVdFaS12OUc?oc=5",
+    "title": "Eight tribal students resume studies in Thalavadi hills",
+    "title_ta": "",
+    "summary": "Eight tribal students resume studies in Thalavadi hills",
+    "summary_ta": "",
+    "date": "December 2, 2026"
+  },
+  {
+    "id": "ero-dec2-002",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNG1FRUtwNGlaMGdFaGE1TVJ0RkdXRy1GSW94Qlg3UE03Vi1mV0lOSnpzN21tcV9ORGFkdUp6ZVVkTkJkeFVyVGpMdnhSU3Z3SlRoR2dRbG5MNGctMXI2a3oxSGN6eUZMdlpVWjloQTE2M1hWTFJLQUN0ZzhiSEQ5ZUR0QThxMW1XRlR0TGtoSTFjN2NCcEFPMDlLZlptdVkyZkN4RlQ3OHlSRXNXbDh5cTR3Q01xLV9vOEV0QW1PUHlRWGNOYWJDR0JxYkRsNEJFS285Zlk1a9IB3gFBVV95cUxOSDVxV2FTQVBnQmJBNXZNcXFpMkhHUGRva0oxaVFqVWNXMWJieHN2bjhNeWh5V1dSUldSRmpJQWNBZlJKdFA5R052bzdWb1BPRGZZcUdsV185UC14b3RmMjduTkFvNkFGNE1EQ19MNzAzTTVXakl0T0trQnpSdlNHTFhLMkZwdW1MTkllTmhOODJHeWZxRmJlUWROczRZakFheF9OM2NiTXlRREhrMmlTWld1VmZldHFQeE1nM24wVDVmaUMyWm9Bc3pDYUZuN3p1QVE5b2ktUlhyakx5NVE?oc=5",
+    "title": "Kalingarayan farmers seek higher water discharge, oppose LBP water demand",
+    "title_ta": "",
+    "summary": "Kalingarayan farmers seek higher water discharge, oppose LBP water demand",
+    "summary_ta": "",
+    "date": "December 2, 2026"
+  },
+  {
+    "id": "ero-dec1-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcm81WVFjekljTkkyLTJZb3hnQlV6SzFPSnBRbGRtT0tnbXJKOUhMdFpIUEpkM2ptWFBTZm5VVHFES0gxTm1wZnVJTnUzb21ObDNrR1lYaVEycktUTnZjNVI4Z3ZIQ0RtM1cwXzZvUFRlaXllMkZCOW9PeVNod01SVHBCeF94SWJ1aEMxR01UNFAzSHdWTmwzU0U1ZmtFblpyWU0xN0x6RWQxTTk3ZUhJdGJUR1VKcXFWWGVQVmxnTmhaX2fSAcoBQVVfeXFMUGc0MW5ONTgyNGNYbUR2QkZoRHdDTXJJVDc4cHN0VmRrX3g5U01WR3hzX2FvNUhMYXphNmc5TnZhTzNJNjFWMG9PM1lWQ1NWeGZoUDNzaWtOV0NKU3h2WFZ5THlXU1VUTkVUNHlBSFlhQ3lXcjZBamxMN2dxMzRpUjVTZDlMM0ltSU5LNDNzZzBjcFpLR2Q5V1ZUN1ZsYzM3SnduVGp4ZElZMXlldHRLYlBoZFpvelpqV1U1OW13ekdLcmkxZ2pPWGQ3QQ?oc=5",
     "title": "Assembly committee inspects development projects in Erode",
@@ -58,41 +82,5 @@
     "summary": "Erode Meal Scheme Faces Funding Questions After School Closure",
     "summary_ta": "",
     "date": "November 26, 2026"
-  },
-  {
-    "id": "ero-nov25-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTmRfdzUtLXhLcDZfMUpacGJlRVk3RUJyWGw4VS1OcXNUZ3dQRWtUd1o1WXI1LUxuWkdvQ2JOVDc0R0JnYko1WWdoTVJ0UUE4VkpDamVFM0hILVByeld2a0NJSERlRFlQOVlZaDk4bk94a0VBbjY2cmp5Vm5LNjRpN3FqTEdzYnQzbDBaSmdPWGFMNTh1TUhNOGlpcVRBUUlsc2FsTEZWU1BQQnNxeDBoTDFlR3BuUTg?oc=5",
-    "title": "Tamil Nadu: Heavy rain likely in Erode, Namakkal, Madurai; evening showers forecast in Chennai",
-    "title_ta": "",
-    "summary": "Tamil Nadu: Heavy rain likely in Erode, Namakkal, Madurai; evening showers forecast in Chennai",
-    "summary_ta": "",
-    "date": "November 25, 2026"
-  },
-  {
-    "id": "ero-nov25-004",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYUtHeWY0WnpqQXFVcW13d1FHOWZTRFRYYVVRZU9WczJ5Q0h1NzFOUDl4OF9vbXNZaFdaS3FsQmxyemVqMWV6c0NmbXJqVWhUdUExLUJmemtlM1VoRm55bTVsSWQzSmVxclBxbWsxVDlvYXVJUVV2bVg3UXl5WHFuRWxQQjJnYU4xeEZ1Z0hzRGY0aV9vajFZdTU2R1BHSmdBMVVvY2c3b1hoSzFidGdhRFhDckllbDNWMDVvYWZUc2xjSUktLXJmUkw1OEJhd9IB1AFBVV95cUxOQWJWMlNXamlQOWNYNjMwT0dDaUF5eGgyd21UbkktQXlGdlduanJjcVRlWmd5cmNLdjBNb1p6WWFFUERIUFpvbER3eGtINFNvZ3VCUnhnOWVjbUxzZEFWOThrYnBTNGNGQzROc2tZWmdudGhuWElLVFVmSlhZWTVHOTNkNW5ocmlDVWRINzkyZUhvWTV2NE5LUVhTNVJYR2Z5Y2ZhRkdxNDZEUnlpMkNRclQ0dzM2OHotLUFHYzd1cVdmVEo0SWtxQXkyUkNQWFZXcG9rSQ?oc=5",
-    "title": "LBP farmers protest at Erode Collectorate demanding water release",
-    "title_ta": "",
-    "summary": "LBP farmers protest at Erode Collectorate demanding water release",
-    "summary_ta": "",
-    "date": "November 25, 2026"
-  },
-  {
-    "id": "ero-nov25-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc0VZQVA3dVNVZnBVbmhDLUdPSURscDVKM2ZqLVlYWXJMSHBVS0ZrSGUydlc3b0hlaWJ6YmtSX21uVUJldkxWdzg3cU5SMjRBdmtWUFVva2xVT1RaTEtWWkVuRW0zVTUyenZVZVZjOWxZSktwLXc0WHhhdlRhNnBhSTVVTE9DWS1IUnNlcVh1Tkw3VnpNblpDTDV4RWZGQk1aOGdHOXZXRUN3ZUZBRExMRlM2a9IBugFBVV95cUxPeUhzZG1WbWdfTHJxbVVDeDdrOWd4TV9QN2NHemx4QURMNW56ajVhYUhLZG1vdHpmSUlHUURuLW9EZDZvTy1FRFV2Z1N4eXNMMEdSNTBnOFVyUU5zWHlDVnY0VEVlMTgtbFFTaGdTcENzTnM0ZVpxV1huNnc4ZHltX2hhenVEMVhXVUE4LWNrRmc1X3ZPY0RDWFNkZTBZTF9ZXzF3cmpKX3lOX0E2OVlhUkpLU1RJSktSbkE?oc=5",
-    "title": "Two-day philatelic exhibition begins in Erode",
-    "title_ta": "",
-    "summary": "Two-day philatelic exhibition begins in Erode",
-    "summary_ta": "",
-    "date": "November 25, 2026"
   }
 ]
