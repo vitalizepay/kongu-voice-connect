@@ -1,8 +1,44 @@
 [
   {
-    "id": "coi-dec2-001",
+    "id": "coi-dec3-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOWFabUQ0T3FLWVpnUHlWZncya2d5eU81VmpNMFhNQ3VfU3FyMHhIU0xnRkQ2aDZ0Ym9MX2h0VXQzalJ0MDM4Wnh3QnJDdG4tcVdwZWxDYW9RTmJsZVN1YVN4emQtMHMyNWFsVDZNX0FZc2NYVVl6SlRZdVpsWEpNMHg1SW9DZFZ0ZDZhQk5zVXBzeTF5cl9fN0o5VGVoRjNXMW1rbjZxSjY1dXhMemlLMnl5VXZOV2xOQUFvNlg4dGozV2lfcjk3LVNrRFdGaHhxZTVn0gHYAUFVX3lxTE9LSDgzUHM0YWNVa056eGJSSDl2Z2pNWWZKLWtzbEViX3V3X013ZEZ6NkRDcWFubldLUWpLeGlscmxDeFNyNXV5M1dTQ3B4clBZQTdobVF1ZmhvNFlqeWpIbnhhZlFZazZZQ05pRTNSVmw4bU1DQmtDYVo3R3lmMWMyV2RqVENCcWlsZWlSV1RxWkJqWlJCS1BNdk9mSkRwdkZqWExUZDJOOTdQc0dDN1U3UFU3SWRYc3Z1TWNsdjFrUXM4Ymk2UVJPZ3E0R21mVGFibmg2dGh1Zg?oc=5",
+    "title": "School on OSR land in Coimbatore told to vacate by May 2027",
+    "title_ta": "",
+    "summary": "School on OSR land in Coimbatore told to vacate by May 2027",
+    "summary_ta": "",
+    "date": "December 3, 2026"
+  },
+  {
+    "id": "coi-dec2-002",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN0t0b2JKNjNPRnNjZ1RRX3dvM1doR1FRcGlDS3VxTEUxdE03Q29BMXFvWnJ5MkRGc055TkU0X1drQXZzX001cDJMRi1xN2h5Z3NnS3AwZE5oZ2lzdktnaFhIQ3QzUjhIR2xyTkliX0IzWlN3UjkyblRzWXhvckNYbTZoZGFsWGhSNWQwSENZeS1SVThyM2tlbHNZSUdmR2FsaVJQQmRraGNMWmJnRkI1NU45LVdMNTJ1U01LX0N3T0l1c1JGbnRyVtIBzwFBVV95cUxNZVZFMjMyWFpiWWp6TWNUcW5uOURxMkplZmpGdkM0dXdPNjUtbTBzUXNscDRjVnJXN2p3bGRVV3VGTmlqaWF5cWduMTJ0N19teWdqRDhwa2lzeEFIRTN4N2pHeTdiRnhPcmRkaDhXZzFsS0p1MFVENUdiYm5CQkY3QTVVTDlwdnN2Znoya1FxLXRsZ1NDX2tfUzBXQngtVmoxQ1dDMDZmeEpQX0RySnFEdHk5alNlWWJrNmxBcnlRanAxNHQ4cmU2Nnl0MlB1XzQ?oc=5",
+    "title": "Counter-terrorism mock drill involving NSG held in Coimbatore",
+    "title_ta": "",
+    "summary": "Counter-terrorism mock drill involving NSG held in Coimbatore",
+    "summary_ta": "",
+    "date": "December 2, 2026"
+  },
+  {
+    "id": "coi-dec3-005",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMzJiM2EwMzVsQlRXZXdSbVpjQzN1V29EMWpOUGo4MWZhWHBnbkQ4c2FRVHdwX1JvR1ZKSXNTb2ZGMF8wcVVjdkw2X01Pak5VdjZxTVVtc2NIX3lPanhVbkxLekkyQXJjMXE1dTNLY0I5UUtUQ3BlbF96SjRPR240SC1mUTRnRzY0RERzZTI1N1h0QjJFN21DVmExNEY5ZWpDMk91VGIzeWlSckM5Q2FHbWFaVFpZXzc3T0tCSDI1Q3lOSFgycmw4QzFxOWNQZjlGZjUwVXdEbklTV2x0OXdBRHUxa05SQ1VNMEdXb2J5Y3dSUGFzajRDOHBSaHh1d9IBgwJBVV95cUxNelhveTI5QThmZzN6MEVPb0NWQmZIX2JVX2FPa3ItbWFGM0N3RmVaR05SVWQ3SGhTN1pQVGMxSGRGQ1pGNTBaYWxGSW1MX2ZCREloaVdWdXVOS1pFemtXb2gtQUZ4TDFXWEJEWnlqSXlHZzdlQzJKdVpzWUZHVVJvVGNWTU9uU1FTX25ETVBqOXVaWXRYN2N0MFFxaEtEQlVUejBqNUdOLWRyS1JVVUJtaEdJY0hjY1IyMHFvR3oxT01memlJSXhCOTJqb1o3M1E3U21NbkhSWUtrcldjVEVPWmQyTmVvX1RDa2Z3NUZ4MHZ2V3FQVmIxcjBYMGNqVnBra0RV?oc=5",
+    "title": "Coimbatore, Tirupur farmers hold native seed-sowing protest to protect traditional varieties",
+    "title_ta": "",
+    "summary": "Coimbatore, Tirupur farmers hold native seed-sowing protest to protect traditional varieties",
+    "summary_ta": "",
+    "date": "December 3, 2026"
+  },
+  {
+    "id": "coi-dec2-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOczdOY0F6aUNScGdjaFNOTVlPQkVtcDY0ZGotUFR4dVhCMVN6SXZiWnJRTjNVYU5fT1FrRzFMX1lmSGJBbEVDakIxQm1MWENZYXpKSlJOdjZCamREY0wtQjllLTY2Ny1jdU1lYnZUV3hYMnF1bEhqbEpDYnVLcHktSWc3YVFTem11c3FYRWtCanA?oc=5",
     "title": "TN: Heavy rain forecast for Coimbatore, Nilgiris for three days",
@@ -106,41 +142,5 @@
     "summary": "Bird flu surveillance tightened across Coimbatore, Cuddalore",
     "summary_ta": "",
     "date": "November 30, 2026"
-  },
-  {
-    "id": "coi-nov30-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdm9vUExZRVFsX0NPNXVZQ0tEMENFU0owOVJPX29hWGxOUXI3YTJ1Tk9SdUNUcl9NZjRXV1RYZlNOVm9pVFdxbUo3eG9kUTMzRktZRWhGdE9QRm9JZVBmd1lyVUJrbXJnRF9CX3RmS29Lb25uZ1ZROGM2aHpkQ1F2X24yVC1uWk1jRnI4dG96M1VWQUhOdTQ3Qk5XTTZrZlp2RW1N?oc=5",
-    "title": "Refex Group to Invest INR 1,010 Crore in Tamil Nadu CBG Projects",
-    "title_ta": "",
-    "summary": "Refex Group to Invest INR 1,010 Crore in Tamil Nadu CBG Projects",
-    "summary_ta": "",
-    "date": "November 30, 2026"
-  },
-  {
-    "id": "coi-nov28-005",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOalhUYk11NVR6U09LTlQxVWFNTlNYdnhxUFFVNjcxSXB2SWhlQ25qQzUyZFV5OTh1SGw1dVNDdlFheV93QWtfX2VwYW9oYjhCNjc5YmNranJRZWxzU2R1eGFZS1RWQkkyODBFbTB2eWNDcXh4V0oxZnBNdlZYbUYybHlCbF9FdU1LWmFyY2xKd2hYc2dJaE1pR2FvZHNIMDhER2hOallVcUY0OEphUTI4ck9nT2wyVGhUdW5MR0t4X0c5RTR6ajBEOGxPZDBiQdIBzgFBVV95cUxOalhUYk11NVR6U09LTlQxVWFNTlNYdnhxUFFVNjcxSXB2SWhlQ25qQzUyZFV5OTh1SGw1dVNDdlFheV93QWtfX2VwYW9oYjhCNjc5YmNranJRZWxzU2R1eGFZS1RWQkkyODBFbTB2eWNDcXh4V0oxZnBNdlZYbUYybHlCbF9FdU1LWmFyY2xKd2hYc2dJaE1pR2FvZHNIMDhER2hOallVcUY0OEphUTI4ck9nT2wyVGhUdW5MR0t4X0c5RTR6ajBEOGxPZDBiQQ?oc=5",
-    "title": "Bird flu confirmed in TN's Coimbatore; culling continues in Cuddalore",
-    "title_ta": "",
-    "summary": "Bird flu confirmed in TN's Coimbatore; culling continues in Cuddalore",
-    "summary_ta": "",
-    "date": "November 28, 2026"
-  },
-  {
-    "id": "coi-nov29-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZlRMdW5TdUdMUWdmSld3VUEzWjhwdWtaeVUtRlNKZGFxbWc2TEhFd25PUEQtMGdnYWpqSDdtUEVpOTc1YmoxQmp3VWdVZ0t3R2dSdjdkaEhHUllKSVpYR281UHFYaHVJNHdZQldMaFM0VjdNSFN2b3VUOG9FTnZUTy1oRUtGSTAwc2lJekxQS0VwT1BYZ2dqS3kwazJHY1VsWEh3eGNnSjNMN1BKUU1SM3dxTGx3U1IwQlFzajZPdUVQN2xpV3pwdFpDMWtCMWZXblNGMjAtVGlaMFI3V3dLcEV1WlN1ZHpfS1E?oc=5",
-    "title": "Bird Flu Alert in Tamil Nadu: H5N1 confirmed in Coimbatore, over 1 lakh birds culled in Cuddalore",
-    "title_ta": "",
-    "summary": "Bird Flu Alert in Tamil Nadu: H5N1 confirmed in Coimbatore, over 1 lakh birds culled in Cuddalore",
-    "summary_ta": "",
-    "date": "November 29, 2026"
   }
 ]

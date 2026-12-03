@@ -1,8 +1,44 @@
 [
   {
-    "id": "tir-dec2-001",
+    "id": "tir-dec3-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbFJGaWFVUVFmUFlTOGE0Wms3OEEyZ29Ba05OVkc3TGVyTzlHaTJhQTVjMGRjeW1uY2xBV0FFTHA4Y3N2eXU1U0FFcmVseTg2bTVTYUhWUTA5d1IyTWVRV0xTR1A0Nzh6Tno1VDdldTVvV3JWSGJGc3BUUGlqandRRWJzTFY4LXFLUDZuRlI2ejZfSFVFWnZQdmJqMFNDZkdZRVppRmQxS2pNNnpYODlUbGczdV83MlZTSjVZ?oc=5",
+    "title": "Tiruppur garment makers look beyond Tamil Nadu as labour shortages constrain expansion",
+    "title_ta": "",
+    "summary": "Tiruppur garment makers look beyond Tamil Nadu as labour shortages constrain expansion",
+    "summary_ta": "",
+    "date": "December 3, 2026"
+  },
+  {
+    "id": "tir-dec2-002",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa2pzQ1ZSQlI3anhPMEpIQTl2cVk2dml4NWVfVzhMS1R2bHVyamlmN0ZMakRjc28tazdfVnBYTE9fcWdWSm1QNGE3OTBlTVI2MGFtMjdoQUVlREJFQnpBa1lhbDkydXIwOEdldlczUjBsUWN0SFpZUzF4VjgxRjdtOFY1TU1rS2pOWDAtT052NkZPZ0RYSTY2RGY4bUpoNzVpcXNndVVhQXoySEZJZUllWk5oYzVFeGE5Tm05OTdiQTBjNHdHS09MbXBTUTk5cjhYbzFkMm9RRGU0Z3RJWlVYVkNsWWl6Ulh6NUFhcNIB8wFBVV95cUxQWTRHa2daTjJkLW1TUjBZUHE5UXo2NTVCam1acEFVeng4SnVNZWt3X3VFak9QRUtheXVLZllCTWJwZW9ZOGZOcXViV2JrSERRYi1mYmxIRmNpN2pUM2cxM2dTaVBZbHhQdGpDNW5oWlVDc0RKemlUa085djdhYmhFRzBFVUtLeFFxVEQ5WHo5Zm9tUjFZQ1VqM1VkTU9ESGM4Q1lFUWZSZ2FQSHFxeWdCSWw2UXFGVUVNd1hqa1FRc25IQ1BiX1h1Q2x1OUtsSTlYeko4NkNPR0xtay12bGY4X1BSVVIyZWxicXpVWnYzaE1WeFE?oc=5",
+    "title": "Tiruppur garment makers look beyond TN amid labour shortage",
+    "title_ta": "",
+    "summary": "Tiruppur garment makers look beyond TN amid labour shortage",
+    "summary_ta": "",
+    "date": "December 2, 2026"
+  },
+  {
+    "id": "tir-dec2-003",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbEtjS3hxNXVrcksyTE83MElTSG8yQ0haVkgyX3Q4WHZwNllQUUZPa1ZpcDdrZ1JiN2dwWEFHWTdPWExKQm4tLXVfNHpJMGU0dFlNN0VYZjNyR0hucEpXUDEyeXNJWHdqYkwzUmhFTVlheUlXVUwzOWVNY2FyNElqcExfdzUwUHJSTkRjeGU5ZlRnUDBfanBNSldpWkpjUmsxVVBROF9DbkRhM3E3NHoyb1VHam9lYlVrVU03UVVpRG5Xb2VXSkd4Uk1XZ3lfSm9LZmRvd3dsRllNUzJYbkh6MVhmNUZJRGdFNkluZU54RGxham45NFFrMXdGQl80OHlQWkhnZdIBigJBVV95cUxPMXZBaUdQN3ByUGN5NG5DQWg5Z1Fsek1jVUhFb0poWUdISXNMWXRUSWQ0Y1hrVnlFUzQ5SmVaZFJjVUxMNFNIeC1Ka3Y2bGdHd0ppT3JDYUVLRkNMYW9NdmpQRUh6MW5kZjBGczJtTVdmR0FmQjR1Vjc3SHB2b1loWUcxeGNvLTZQd2xoeTdmYzhHc0NSN2ZzWmQtcGc0WEJCM2JNMkJ1QW0yNk96Qi1sajZ4VC1XY1h1OG5jMmZYQk5kbGpjTkg5b1pfUmNWNWZLLUxWdm9BWVRFeFVWQ195d2xUUF8zT3hKNWktLW5ObzRrRmFHa0N3dDVOT0xubHFiRlYxZXVXV2hMZw?oc=5",
+    "title": "Zara, H&M, Diesel scout Tiruppur as Bangladesh unrest prompts supply chain shift",
+    "title_ta": "",
+    "summary": "Zara, H&M, Diesel scout Tiruppur as Bangladesh unrest prompts supply chain shift",
+    "summary_ta": "",
+    "date": "December 2, 2026"
+  },
+  {
+    "id": "tir-dec2-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa2pzQ1ZSQlI3anhPMEpIQTl2cVk2dml4NWVfVzhMS1R2bHVyamlmN0ZMakRjc28tazdfVnBYTE9fcWdWSm1QNGE3OTBlTVI2MGFtMjdoQUVlREJFQnpBa1lhbDkydXIwOEdldlczUjBsUWN0SFpZUzF4VjgxRjdtOFY1TU1rS2pOWDAtT052NkZPZ0RYSTY2RGY4bUpoNzVpcXNndVVhQXoySEZJZUllWk5oYzVFeGE5Tm05OTdiQTBjNHdHS09MbXBTUTk5cjhYbzFkMm9RRGU0Z3RJWlVYVkNsWWl6Ulh6NUFhcNIB8wFBVV95cUxQWTRHa2daTjJkLW1TUjBZUHE5UXo2NTVCam1acEFVeng4SnVNZWt3X3VFak9QRUtheXVLZllCTWJwZW9ZOGZOcXViV2JrSERRYi1mYmxIRmNpN2pUM2cxM2dTaVBZbHhQdGpDNW5oWlVDc0RKemlUa085djdhYmhFRzBFVUtLeFFxVEQ5WHo5Zm9tUjFZQ1VqM1VkTU9ESGM4Q1lFUWZSZ2FQSHFxeWdCSWw2UXFGVUVNd1hqa1FRc25IQ1BiX1h1Q2x1OUtsSTlYeko4NkNPR0xtay12bGY4X1BSVVIyZWxicXpVWnYzaE1WeFE?oc=5",
     "title": "Tiruppur garment makers look beyond Tamil Nadu for expansion amid labour shortage",

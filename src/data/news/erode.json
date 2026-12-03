@@ -1,8 +1,32 @@
 [
   {
-    "id": "ero-dec2-001",
+    "id": "ero-dec2-003",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeEMzcldWTU5rMzBOOFN6UHFmWkhncjJEdkJxdGF6aFl4Nk9tQ29taWxBYXdOZm9HcHFXYVh6UlBxcjBSYlRqWlFBVjlIV0FtNVJRck1JTGlhWkJ0RE5ldi1oSU1wRE5lQ2dLU0x3aWZfMWRnMVE3RHhIQVhTeHY2ZXZIelRNdEZnMzJ3Zk8xZEg5SGtmUWFLZUNNSWJhTGNHdXUtd2dUTTBwS0Rxa1ZyLVJMdW1sazc1NDdpdWNpOWFUZlN2a1I4WGtPREhSNXNlZHJFOGJpc1hYT2Z5bDZpdGZKeVNYQnMwM0E2Y3Z30gH0AUFVX3lxTE1MckZUZnBMdzJpczNueVgwaGRnSUdUVlR5MUZKRlROR3EzNnpnUVhWRDRKdlZlQ051UG1leThmOE9mWmF6Y3VRUTNmb0Ruc0xTaDl6TUJjWmliNVRhamFMU3N2WEdZR1JjWG4tMS1Rbm1KQklTRVhYbkRWb0JCbmYtQVhzQzA4Z3cxelc4c2NIOXpQWVJ6NHA3VzNJYkxIcTRCbExHVjVoLXBIZU1YeFlIVmxiNTYwOTRZdHVnTjRYZzlNM21xc29HQ1N2UFBUTjdzbWItdUg2WVQ3RGNaVU5xXy1FTVdRbVdWMDVFZk92MzhxQmM?oc=5",
+    "title": "9,486 applications received at special camps for electoral roll revision in Erode district",
+    "title_ta": "",
+    "summary": "9,486 applications received at special camps for electoral roll revision in Erode district",
+    "summary_ta": "",
+    "date": "December 2, 2026"
+  },
+  {
+    "id": "ero-dec3-004",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45ZzlweXRoNWEyaVl0c2l5cEJjZjdyVWU5QUdwaXhEdjN2Q01IdUZCc1ZtelROdGZFYXRaWFQzbS1PM1ZzUlBsUHVzUUtXR0M4V3V0bk1UMjRxMnV0aEJmX1VKbHJSMndrSE1HVUVHaDNXVGNINWN2aXZn?oc=5",
+    "title": "Lower Bhavani irrigation farmers extend Erode protest",
+    "title_ta": "",
+    "summary": "Lower Bhavani irrigation farmers extend Erode protest",
+    "summary_ta": "",
+    "date": "December 3, 2026"
+  },
+  {
+    "id": "ero-dec2-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenQzQmNTaDZfUTBzMjVVU1hCdUZmQkM1NkdXSlI4cmJybGMyOFcweUZEWjV2bUpWUWFRbjJVeWJZTm5lVGVuWFVtMUpERlhxWUh2Q0FUQXplMzN2eXlIOWJ6a21tV0ZDOUFfMzB1bWhobUIyRzA5T20wUzM1SzVvNzFudS1ZY3VpS0tVZVVjYkZYazFTQVk1MXlZWVMwMUtOU1h0X2RDTmg5TS02clEzbnRpX1EzMTFNVVdFaS12OUc?oc=5",
     "title": "Eight tribal students resume studies in Thalavadi hills",
@@ -70,17 +94,5 @@
     "summary": "Erode Mahalir Thittam District Technical Assistant Recruitment 2026 – Apply Offline",
     "summary_ta": "",
     "date": "November 27, 2026"
-  },
-  {
-    "id": "ero-nov26-004",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdnVZV09JYktFTDZqZnRJMkpDVXQ3aGpScll0ZWdYcWIxQU1qUzNMZWl6UU52amtrblFsUHhNNTBUdTVDVF9kZWxFYmpLOTJ1SXpwZmZvU0szQ3RSUmRjNXM5YmxrV2xMbWRaREVMcnN4VF9pZV8tT0JqVTB2eFdhSmRMQW93b3c3amJmeVRHV0R1MXg4cndKZ0tlRzBySWVZTi1kaENCUQ?oc=5",
-    "title": "Erode Meal Scheme Faces Funding Questions After School Closure",
-    "title_ta": "",
-    "summary": "Erode Meal Scheme Faces Funding Questions After School Closure",
-    "summary_ta": "",
-    "date": "November 26, 2026"
   }
 ]
