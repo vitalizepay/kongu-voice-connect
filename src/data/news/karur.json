@@ -1,8 +1,20 @@
 [
   {
-    "id": "kar-dec2-003",
+    "id": "kar-dec4-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbkNrWHpld1RSM1h5WGJhMUxnbWlETGlQVUUzZUZNTzVkT0JJVk81TkRJMU8yZ01SWnBjX3BweC01elpIZ2NoLVlINi14WFA1T2tfN3Z0Y0tfUVBkWGtwQ3JFdU9aczhCOEhSSlFrUmtnV3ZqVG9DYnpjUVRzTUdUc2VleV9OLTI5SjVVZlFuZWZHazhvcElMMm5R0gGfAUFVX3lxTE14UnpJVXVwek9IM2NNTW9wZ21weU9tV0xYcld5QkdFZEkyQ1JTNHpZSmQ5ZnFLdTBmY0c1V3hmZUdNZmxVXzdaUVdQMnV3dHhFUzhUdlJpb0J0WTZJQklsU2V0dEtPZUdaLVJzeUNKWWI0U3lrR0RmampLZXpDOGdFbzFHYlNqRW5CRG5WakVyX0NQdldzeW52VGIyMGZNTQ?oc=5",
+    "title": "Karur stampede case: Why the CBI chargesheet could shake Tamil Nadu politics",
+    "title_ta": "",
+    "summary": "Karur stampede case: Why the CBI chargesheet could shake Tamil Nadu politics",
+    "summary_ta": "",
+    "date": "December 4, 2026"
+  },
+  {
+    "id": "kar-dec2-003",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOVBRdVcwQWxnQXdVTXpQSmdMSUNuVDBZU0hDeDhUNV9jYlQ3MUZ3UFk0VjFtdW9RZDVHbEg1Vm1BemtUZ3hWQnJCRXRrM2laclFCRDNQZmxLY2dfMWJxbklxX2t0VzRMaGttVEYxZlZXSnVXV3RoTk0yS2gxbVNYbVRVVm82RkNqWjlhbk1JcHVlaTBhbENocnhsNE4xWDhza2g4WUR30gGmAUFVX3lxTE05UFF1VzBBbGdBd1VNelBKZ0xJQ25UMFlTSEN4OFQ1X2NiVDcxRndQWTRWMW11b1FkNUdsSDVWbUF6a1RneFZCckJFdGszaVpyUUJEM1BmbEtjZ18xYnFuSXFfa3RXNExoa21URjFmVldKdVdXdGhOTTJLaDFtU1htVFVWbzZGQ2paOWFuTUlwdWVpMGFsQ2hyeGw0TjFYOHNraDhZRHc?oc=5",
     "title": "Karur stampede case: CBI completes probe, to file chargesheet soon",
