@@ -1,8 +1,20 @@
 [
   {
-    "id": "coi-dec3-001",
+    "id": "coi-dec4-003",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSFBwcmk2OTd2eklIV1NRV1hTcmRMN0VqTDNsUHB1dnpoSFBSSlRDWHIwdXpTcklrcGtEdE43R2hXZDF4c0E5NkxPZW44SUlzUFJjc0Z5VC1jNjZpcjBWQ1pnejd5SEMzcVlsRzNnMjJ0U3JwVEFqQWdicGJtbzlRTG9JVVZEQS1WUzNCT3h1TVo0TXZ6ZnIwTGgyckRoc2pBVWxSYzNDeS0?oc=5",
+    "title": "Farmers sow native seeds in Coimbatore and Tirupur to defend traditional varieties",
+    "title_ta": "",
+    "summary": "Farmers sow native seeds in Coimbatore and Tirupur to defend traditional varieties",
+    "summary_ta": "",
+    "date": "December 4, 2026"
+  },
+  {
+    "id": "coi-dec3-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOWFabUQ0T3FLWVpnUHlWZncya2d5eU81VmpNMFhNQ3VfU3FyMHhIU0xnRkQ2aDZ0Ym9MX2h0VXQzalJ0MDM4Wnh3QnJDdG4tcVdwZWxDYW9RTmJsZVN1YVN4emQtMHMyNWFsVDZNX0FZc2NYVVl6SlRZdVpsWEpNMHg1SW9DZFZ0ZDZhQk5zVXBzeTF5cl9fN0o5VGVoRjNXMW1rbjZxSjY1dXhMemlLMnl5VXZOV2xOQUFvNlg4dGozV2lfcjk3LVNrRFdGaHhxZTVn0gHYAUFVX3lxTE9LSDgzUHM0YWNVa056eGJSSDl2Z2pNWWZKLWtzbEViX3V3X013ZEZ6NkRDcWFubldLUWpLeGlscmxDeFNyNXV5M1dTQ3B4clBZQTdobVF1ZmhvNFlqeWpIbnhhZlFZazZZQ05pRTNSVmw4bU1DQmtDYVo3R3lmMWMyV2RqVENCcWlsZWlSV1RxWkJqWlJCS1BNdk9mSkRwdkZqWExUZDJOOTdQc0dDN1U3UFU3SWRYc3Z1TWNsdjFrUXM4Ymk2UVJPZ3E0R21mVGFibmg2dGh1Zg?oc=5",
     "title": "School on OSR land in Coimbatore told to vacate by May 2027",
@@ -128,18 +140,6 @@
     "title": "H5N1 Detected in Coimbatore Amid Tamil Nadu Poultry Outbreak",
     "title_ta": "",
     "summary": "H5N1 Detected in Coimbatore Amid Tamil Nadu Poultry Outbreak",
-    "summary_ta": "",
-    "date": "November 30, 2026"
-  },
-  {
-    "id": "coi-nov30-005",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXRkZzBxZEJvVE5Lbms4ZG5yQjlhNmZxdmlCd0lhOGpEUFZVa3BQcGRPX3otTUMzbWk5eHEweElhbEtQMTluVkJHTFViRWZMZWZPZFJ6cVo5YV9rVDh0MmFybDNQWEV6WThTcUV6aW1uVGpqQVZUZVltWDJNd0VZYk1PSDIwQk1ZdmlRd3hOejE3dHNGZHUzb0RWY0I?oc=5",
-    "title": "Bird flu surveillance tightened across Coimbatore, Cuddalore",
-    "title_ta": "",
-    "summary": "Bird flu surveillance tightened across Coimbatore, Cuddalore",
     "summary_ta": "",
     "date": "November 30, 2026"
   }

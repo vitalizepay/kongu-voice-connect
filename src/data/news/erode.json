@@ -1,8 +1,20 @@
 [
   {
-    "id": "ero-dec2-003",
+    "id": "ero-dec2-002",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON2k5MGVYaTU1X3YyT0ZzYXlnbHJ0bHRlbi1MendIeWlTTnFXSzJTUlUxelZFakdTbHBxWEF1Wmd6OUFaVFVLSkpIVXRfUmJFY25hblhsZm5wYkE1S2wwOTgzdkNaZHo4cXQ5bjVLTUZoczd2NFp6dHBZS0g5OUhoLVB5WktEZHhSVVl0Y09WRDFvYVh4UlRzSmZn?oc=5",
+    "title": "Tamil Nadu gives approval for railway overbridge project",
+    "title_ta": "",
+    "summary": "Tamil Nadu gives approval for railway overbridge project",
+    "summary_ta": "",
+    "date": "December 2, 2026"
+  },
+  {
+    "id": "ero-dec2-003",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeEMzcldWTU5rMzBOOFN6UHFmWkhncjJEdkJxdGF6aFl4Nk9tQ29taWxBYXdOZm9HcHFXYVh6UlBxcjBSYlRqWlFBVjlIV0FtNVJRck1JTGlhWkJ0RE5ldi1oSU1wRE5lQ2dLU0x3aWZfMWRnMVE3RHhIQVhTeHY2ZXZIelRNdEZnMzJ3Zk8xZEg5SGtmUWFLZUNNSWJhTGNHdXUtd2dUTTBwS0Rxa1ZyLVJMdW1sazc1NDdpdWNpOWFUZlN2a1I4WGtPREhSNXNlZHJFOGJpc1hYT2Z5bDZpdGZKeVNYQnMwM0E2Y3Z30gH0AUFVX3lxTE1MckZUZnBMdzJpczNueVgwaGRnSUdUVlR5MUZKRlROR3EzNnpnUVhWRDRKdlZlQ051UG1leThmOE9mWmF6Y3VRUTNmb0Ruc0xTaDl6TUJjWmliNVRhamFMU3N2WEdZR1JjWG4tMS1Rbm1KQklTRVhYbkRWb0JCbmYtQVhzQzA4Z3cxelc4c2NIOXpQWVJ6NHA3VzNJYkxIcTRCbExHVjVoLXBIZU1YeFlIVmxiNTYwOTRZdHVnTjRYZzlNM21xc29HQ1N2UFBUTjdzbWItdUg2WVQ3RGNaVU5xXy1FTVdRbVdWMDVFZk92MzhxQmM?oc=5",
     "title": "9,486 applications received at special camps for electoral roll revision in Erode district",
@@ -70,29 +82,5 @@
     "summary": "2 Killed, 2 Critically Injured as Two-Wheelers Collide Head-on in Erode",
     "summary_ta": "",
     "date": "November 30, 2026"
-  },
-  {
-    "id": "ero-nov27-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbF9EQlJNTDk2TGt6RVZVdUxCN2xuaEdMRmZ1MlZVbUhRY2E4d3ZxYlpqdlk1ZUYwRWNnVXpNNExQWjdpcEpkcW1pc1g0UlhLTktUNEdHa3FVbklZY0FVSi1QUDBGNDZBZ3NHZUkzdnhuY1pSbkc2TDg5dXFsaUZ3V2RSYWtaYTlSMTU4UkxfdE1ka1RRemxXcl93ZUZOeVd4YlBjcnpNODNrdzBkaXc?oc=5",
-    "title": "Erode Mahalir Thittam District Resource Person Recruitment 2026 – Apply Offline",
-    "title_ta": "",
-    "summary": "Erode Mahalir Thittam District Resource Person Recruitment 2026 – Apply Offline",
-    "summary_ta": "",
-    "date": "November 27, 2026"
-  },
-  {
-    "id": "ero-nov27-003",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQkpCOVZDMHNQUHVOcWFIWkNsRXVTb1g2c3lTZmhlUGVTOTg5ekJFWVdRa1hVbWxhak1SdXFFWks3REtFMU8zNFpBNnJ2NVlYZTZJWlR3czFzeGNxUlR1YmltM1pyWV9tZEUyb0FYOHlab0lXTU5RYU9aNklhUXI2NVVTdHh0TWpkbVFTckk5VXF1Qm40aW12RHZTdTF3aURFSC1yUGZxZnpfeVl1NmdOWFIwSQ?oc=5",
-    "title": "Erode Mahalir Thittam District Technical Assistant Recruitment 2026 – Apply Offline",
-    "title_ta": "",
-    "summary": "Erode Mahalir Thittam District Technical Assistant Recruitment 2026 – Apply Offline",
-    "summary_ta": "",
-    "date": "November 27, 2026"
   }
 ]
