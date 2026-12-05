@@ -1,8 +1,20 @@
 [
   {
-    "id": "coi-dec4-004",
+    "id": "coi-dec5-002",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSzlTZTZRMVBfNUtwWmJHZ3pEbkFQaU5vQWZMUC1WR1VlLVRiMkY5alJjQnNuUWhBaU9UTC1Rb1pMWW03LUdfdnZwWXpVckNHYkVDR29TY2djSDc3YTNKNjRZM3lrcTJfazdRQWpZWGZFUmZQLWRWS1NNRjF2ZW91ZUxjbG1TdUxHU1BZLU1uenJqWUt5NDM1dDNnX3JMb0hrQmRQdWFNbmJsUEV1eXhlVUticENHTlJXbFlXZmc0TFl0c05KRmk2a1VDU2JXNlhnWDBjbWJUbTbSAd4BQVVfeXFMUFIxb0VFa0RvcXU3YWVVc1FrRGl0dmhNVG9vYWdJYnprS25pZjRrcmh6Qk1hekpfZk4wVEtKamxGNTdKNm1uRFhlWjN0bEs0ajhXQzRoSURCVTdwMmFPSHZKRlJ2NkotckVLT1lGSGQtUEg5TUU3ZUdxUHd6ZWJfLU9BaGpRVk93T01xYUsyanpZSWdSMUI3UFMzRGZYSFlHT0hieVNTU211OGlIWXNNZ0xQRGV4azF4dXdUR1VIQzhOWTBKWVhiRWhxUlJqd051cllDaWd5MVh0bGk4VTZn?oc=5",
+    "title": "65 Illegal petty shops removed during joint drive in Coimbatore",
+    "title_ta": "",
+    "summary": "65 Illegal petty shops removed during joint drive in Coimbatore",
+    "summary_ta": "",
+    "date": "December 5, 2026"
+  },
+  {
+    "id": "coi-dec4-004",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGxMRzhkWDM0OUF3eVEyOFhnWHRhemdwdlNuR20tWVVYcDVqQ1hLNDhKLXB0S2pNS21CdVpwVk52aGdCNENWLUVxZ1VtTFhsRzBpemllbHhVWlFEZjJXU0w5RFkwek0wSjd2Umxmb1hxZXBZNi1tNEtZLTd1YXJvak1rQ0FhZDU0RW02aWNQYTE0VC0wWXRoU0ttckpMUE5EZ0c5SS11ZWx5OVZPT09OZWpWRGE4LUVTXzEtcFVFZkdITkthUHBjTExpOFJ2aVg5azRHX1YtZ9IB3AFBVV95cUxNWWdKSE1uOURpdGRPVXZnTTh4RW9ma3FXTHpla1lLSmJ2blQ4RWJWWXdxcHU5eUJaUzd5NVdOeDcwOThaTHQ5aDNjYkl6UmpNY0htVlV1eEZzM094MW15X0dHelI2cDBPaTJ0YmdfMmVCSHE0VVBQbkMtMElQRk5nZ0gwSWd6Zmk0bjhkTE1HaVVOX1ZYZE9fTUNBaXZxTHpqVTNSRnE2OEFBSVp6dlA3SEJ0SkF4XzhldjZzY3ZncXg4MGw1QlhLY3ZMTHlpZ0ZtOHM0VFZyeFp6YVRj?oc=5",
     "title": "Miscreants hang Rahul Gandhi’s effigy at Pollachi new bus stand",
@@ -130,17 +142,5 @@
     "summary": "Coimbatore: 1000 drivers form ‘green corridor’ to help toddler",
     "summary_ta": "",
     "date": "December 2, 2026"
-  },
-  {
-    "id": "coi-dec1-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVnJObWMtaUFTUnplMjc2Xzl2OGtaX0t3c293OUMyU3BmeWRfcnhQVVZsX0xZaTNlcGdsQ1RFenRNZVllTU1wUmlhWG1KVEZlbDZpcVd0TGZNbzdDVFJHZDVMQVRnMDBHTDRnZEtieHpWUjNqclA0aXZfbFUtT2hXVjVYM3NwcUpCUHBNVkpyWUNnREJoSjJXZER0SU9zRHJvcVBvS0huQjZib2dnalBxX0s3ZmNXVFVXekpVcmVyczRDUXRrMU81TTZ5d3ZLUQ?oc=5",
-    "title": "Inaugural Tamil Nadu Energy Expo Records 2,200 Footfalls and Launches Three Summits in Coimbatore",
-    "title_ta": "",
-    "summary": "Inaugural Tamil Nadu Energy Expo Records 2,200 Footfalls and Launches Three Summits in Coimbatore",
-    "summary_ta": "",
-    "date": "December 1, 2026"
   }
 ]

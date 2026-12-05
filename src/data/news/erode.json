@@ -1,8 +1,20 @@
 [
   {
-    "id": "ero-dec2-002",
+    "id": "ero-dec5-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc08tU1A2MVFTVGlMOG53MkZtRlJhd3ZocDVLNW9Ca2dhVHpNbVFpampkYjlwVkZhcDhXVHpTRk52UTNuQXRVRENOMlpOT2daU0JnNENab0tYSlJhblNOcDFhbGEyYVN1VTdsLW9NNDVMeDBUUWt4Q01OdVBIenJvQlh0UTUwQ296VnltWnNZM001by1WMk5sTkI5Mk1uaWtDeWVMdlFNTWU3MDJRR2c0WENJa2NUc05nVkx2U0xmYXR6LVU0aUhVRWQteHcxVkQtbF9CWHZnRm7SAd8BQVVfeXFMTzdtaWk5MF95cmxaUnRiVjF4N0hNSGQtY3pPWnlGcFpsOWRDN3JMQU1ncFNfR0Q1MWVxbUhYUkljT0c1aVE2SnNqdEx5UGtKeGR3QWY4eDNpbS1wZnptWS1qcnZGdkF6akZQRnloY1NNOExHTTcyZ1UwZ0JjSFFKSktxekt2SXJsQVFrUDBlc19vU2Q2N0tUM0R3Q1h4dEl6bkVtbV9mSGhFRUNaRkZKR2pmSHpETkNneWlzWjU0ekJ0b1JyWkZTRzVvQWpCeEJwcDJtX0VHVDV1eEVmQUhJTQ?oc=5",
+    "title": "10 farmers begin indefinite hunger strike as LBP protest enters fifth day",
+    "title_ta": "",
+    "summary": "10 farmers begin indefinite hunger strike as LBP protest enters fifth day",
+    "summary_ta": "",
+    "date": "December 5, 2026"
+  },
+  {
+    "id": "ero-dec2-002",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON2k5MGVYaTU1X3YyT0ZzYXlnbHJ0bHRlbi1MendIeWlTTnFXSzJTUlUxelZFakdTbHBxWEF1Wmd6OUFaVFVLSkpIVXRfUmJFY25hblhsZm5wYkE1S2wwOTgzdkNaZHo4cXQ5bjVLTUZoczd2NFp6dHBZS0g5OUhoLVB5WktEZHhSVVl0Y09WRDFvYVh4UlRzSmZn?oc=5",
     "title": "Tamil Nadu gives approval for railway overbridge project",
