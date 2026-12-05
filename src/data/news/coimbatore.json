@@ -1,8 +1,20 @@
 [
   {
-    "id": "coi-dec4-002",
+    "id": "coi-dec4-004",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGxMRzhkWDM0OUF3eVEyOFhnWHRhemdwdlNuR20tWVVYcDVqQ1hLNDhKLXB0S2pNS21CdVpwVk52aGdCNENWLUVxZ1VtTFhsRzBpemllbHhVWlFEZjJXU0w5RFkwek0wSjd2Umxmb1hxZXBZNi1tNEtZLTd1YXJvak1rQ0FhZDU0RW02aWNQYTE0VC0wWXRoU0ttckpMUE5EZ0c5SS11ZWx5OVZPT09OZWpWRGE4LUVTXzEtcFVFZkdITkthUHBjTExpOFJ2aVg5azRHX1YtZ9IB3AFBVV95cUxNWWdKSE1uOURpdGRPVXZnTTh4RW9ma3FXTHpla1lLSmJ2blQ4RWJWWXdxcHU5eUJaUzd5NVdOeDcwOThaTHQ5aDNjYkl6UmpNY0htVlV1eEZzM094MW15X0dHelI2cDBPaTJ0YmdfMmVCSHE0VVBQbkMtMElQRk5nZ0gwSWd6Zmk0bjhkTE1HaVVOX1ZYZE9fTUNBaXZxTHpqVTNSRnE2OEFBSVp6dlA3SEJ0SkF4XzhldjZzY3ZncXg4MGw1QlhLY3ZMTHlpZ0ZtOHM0VFZyeFp6YVRj?oc=5",
+    "title": "Miscreants hang Rahul Gandhi’s effigy at Pollachi new bus stand",
+    "title_ta": "",
+    "summary": "Miscreants hang Rahul Gandhi’s effigy at Pollachi new bus stand",
+    "summary_ta": "",
+    "date": "December 4, 2026"
+  },
+  {
+    "id": "coi-dec4-002",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbkpIVFE3bjQ0OE15aENHU01jWXZXMHJvaGNVWExNWWZHWlRfU3BNX3hMMmpoNnR2eDM0ZmF3c3FrT3EwelNEUjc5Qlk4MmdmUUx1dkJ5UzVxdEFYcHRkMEJ4Vnc4WW5OTGpyMjJSYWpHNE9xbjE0b2NnVWVRSXF6ekJZbzdIdmdiNEJCU3hNcjI5azlVNHRnSnZubmhsNGY3azRheFdYazBrMW1WaERjQ29ZaWhiSWpHTTlkMk5HOGJqbmJFV2dYNXZBa1Vnam55VVZ5V2RncWlNSHBkVzNnVlVvdWZLTDJNQV94YjJIZzVicjda0gH7AUFVX3lxTE1EdDItQmNXVm5yaGwyV2NJTldpNXcycnNFWGJpbkZKMks1Wlh5S0pHbjJoT0FxRi13WEVkNDN5QnJ4aVptbkFRUXFON2l0b2c4U1dDX3JKdmxYREFmOEJ0MDNJU205c2Fnd0QwMXlDQWtac2NKZWR1VDhWLV9McmhDcGx4VDREQVZqUG1pNXk1S0ZQdVR1Q05VY0V4YWM0ZHdkeG1uZTJuazZHOGkxNUI3Z3VNU25tMkp3OHNaZFdfdlVHUng1NThxRjhFVk9UblltUU55V29oN2xPUHpLUGtwUjBqbXRVQzdfRkx0Q0tZcDJucjlJXy1tQkNJ?oc=5",
     "title": "Sulur sexual assault and murder case: Coimbatore POCSO court defers sentencing of convicts to Dec. 1",
@@ -34,18 +46,6 @@
     "summary": "TN: Fire Breaks out at cotton warehouse in Coimbatore, no casualties reported",
     "summary_ta": "",
     "date": "December 2, 2026"
-  },
-  {
-    "id": "coi-nov28-006",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTVQ5ZUpkVnJZdVp1bUdBYm83dC1LWTdWdmdUam5XdGpvaWhINXJmOXBEQVlTY1gwWV9KOTc5SlNqYlIxTmxhdWY4OWRhU0ZCeWxpNDZ3aHFtN3hqUmdUdy1xekMzYW5UNkE1ZThuMkVYalhKRG93eFhaR3lGMEtWcm8tbjVYYnh4aXBYdmlUYnJoZjNVM2NCV1F2OG1hSUFyVUpjbE1qZnZ6WDFIZl9wNVhKVVRpWmNiYnphVFZqeFByYmhNbHRWTtIBzgFBVV95cUxOalhUYk11NVR6U09LTlQxVWFNTlNYdnhxUFFVNjcxSXB2SWhlQ25qQzUyZFV5OTh1SGw1dVNDdlFheV93QWtfX2VwYW9oYjhCNjc5YmNranJRZWxzU2R1eGFZS1RWQkkyODBFbTB2eWNDcXh4V0oxZnBNdlZYbUYybHlCbF9FdU1LWmFyY2xKd2hYc2dJaE1pR2FvZHNIMDhER2hOallVcUY0OEphUTI4ck9nT2wyVGhUdW5MR0t4X0c5RTR6ajBEOGxPZDBiQQ?oc=5",
-    "title": "Bird flu confirmed in TN's Coimbatore; culling continues in Cuddalore",
-    "title_ta": "",
-    "summary": "Bird flu confirmed in TN's Coimbatore; culling continues in Cuddalore",
-    "summary_ta": "",
-    "date": "November 28, 2026"
   },
   {
     "id": "coi-dec4-003",
