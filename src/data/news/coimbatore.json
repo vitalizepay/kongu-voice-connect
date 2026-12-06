@@ -1,8 +1,44 @@
 [
   {
-    "id": "coi-dec5-002",
+    "id": "coi-dec6-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUERLbndnTVV1bi1yOHpQNC1OaUFDOHY4MmY5N240R3RDZ0FoRmJrTFI3Mk1CbHprNjd0R1pnWjEydk9ack1mYkEyZzBlM1VuLVRlN3JSRjNCYVRqOVhWSzhNTFBKalJsczdORGJrYnVQMGNlemxwWUMtTHFGYW02QlBkRXlXOHhxM0dNTnF6RE5KcmNIQmFzbG9qcnV3eVNqVW5YTjVVdGRpNnlveTEtSGFRQWhTekHSAb4BQVVfeXFMTThDRFo3QmRUWW1tbmc4UmNaQ3VLSl9ndnlsQmFaczVaekd3clQ1ZVRtOTdxWW15bmVrdkc1T1pMVmNSSFR2NWVGVW9uWk44Y2tzTExuOVlfaThIdWUyNmRXVmZXVUJQUlFhLWltZnY1SFJlTlE3TXdrQVJMcUg0TlN1WDhJa19obEhOOWFZNUg2dFBZSnc3N0RlSWl4WHRTZE5uTy0yN2RaejVLNzNZMkZxUVRuWkx0VTU3NjZVdw?oc=5",
+    "title": "Tamil Nadu to notify two more elephant corridors",
+    "title_ta": "",
+    "summary": "Tamil Nadu to notify two more elephant corridors",
+    "summary_ta": "",
+    "date": "December 6, 2026"
+  },
+  {
+    "id": "coi-dec6-002",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVUd5N1FZUEZFaUUxdTY2dDZuRC1PWjN0U0dKTWhTdzQ4WWdYVFIzbWwtTlRVWUpGRnhBZGVqX1BTeXNkSl91QWZDcUdicGZSUzFZZzMwS1pfbUNHeGlibmpXY09ONXZGdk5maHdjZ1haN0VRWnpTVFFCeVVqZ0JDRVZTNzZDZ3ZOaVdsMllxOXltQjBCUC1uRHdtNzhVVnFWcHUtc2xvaGstQm1WclFfcWsyNW5fYWt5Qll1a3FwVVBSTjdOcGdMZGg5M2w3TEV6bFI2U1dR0gHbAUFVX3lxTE5XOUIwaFJtb0pFdVZIUXRXZTA2M0FaRTJRNE8xSGhrQllaTE5YVXJoVk9qV0R1Ni02YlVxNThaVFg4RkJWRWNDek5NOVFNUTFGQXVTQU5ucEZZQlAwZVV2MEdWcG5WVE4tek9rXzI2amFTdTV5cmQybVUwckhlVDF3X1AzS1RQQWVCek5DUWZZUlZucDJKMXAzX21KUzZRQUJGQmdWSzZWdk5NS1ZHX2VyQjRVMXVDNjl5VUVra0tyRHQzWWNFOHhmZWdaZ3JUSDRfQ1lod1pVbTBIQQ?oc=5",
+    "title": "Coimbatore girl, 2, dies after leopard attacks, drags her away from home",
+    "title_ta": "",
+    "summary": "Coimbatore girl, 2, dies after leopard attacks, drags her away from home",
+    "summary_ta": "",
+    "date": "December 6, 2026"
+  },
+  {
+    "id": "coi-dec3-003",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeEhDYVc3R3JkMkRFNDBtUzhyQUROWDBoTHVLN3R2VW95WGF2aXJKSUFFbDQzajZlTTFDS1ExekFGTzBGT3ZXU005QTh0QzVpZXlsWlhtNGpxN1dPUUpUS1ZmN3NoODZQSjVMbG5KQ0pKc3VQVndUdTFhZFQwTDhNYmxhVWJ3Z09QdHEtVy1QRHhqbGE4SWswd09CLVBaRnVYVXNOcnEyZWprQ095Nmpod21keEVLMUszNmdzM3dSdlBSNDkyNGNQUV80cDdnNEJHT2gxem1TblJYX2F3dVE?oc=5",
+    "title": "Multiple Bird Flu Outbreaks Detected In India: What People In Kerala, Tamil Nadu And Chhattisgarh Ne",
+    "title_ta": "",
+    "summary": "Multiple Bird Flu Outbreaks Detected In India: What People In Kerala, Tamil Nadu And Chhattisgarh Ne",
+    "summary_ta": "",
+    "date": "December 3, 2026"
+  },
+  {
+    "id": "coi-dec5-002",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSzlTZTZRMVBfNUtwWmJHZ3pEbkFQaU5vQWZMUC1WR1VlLVRiMkY5alJjQnNuUWhBaU9UTC1Rb1pMWW03LUdfdnZwWXpVckNHYkVDR29TY2djSDc3YTNKNjRZM3lrcTJfazdRQWpZWGZFUmZQLWRWS1NNRjF2ZW91ZUxjbG1TdUxHU1BZLU1uenJqWUt5NDM1dDNnX3JMb0hrQmRQdWFNbmJsUEV1eXhlVUticENHTlJXbFlXZmc0TFl0c05KRmk2a1VDU2JXNlhnWDBjbWJUbTbSAd4BQVVfeXFMUFIxb0VFa0RvcXU3YWVVc1FrRGl0dmhNVG9vYWdJYnprS25pZjRrcmh6Qk1hekpfZk4wVEtKamxGNTdKNm1uRFhlWjN0bEs0ajhXQzRoSURCVTdwMmFPSHZKRlJ2NkotckVLT1lGSGQtUEg5TUU3ZUdxUHd6ZWJfLU9BaGpRVk93T01xYUsyanpZSWdSMUI3UFMzRGZYSFlHT0hieVNTU211OGlIWXNNZ0xQRGV4azF4dXdUR1VIQzhOWTBKWVhiRWhxUlJqd051cllDaWd5MVh0bGk4VTZn?oc=5",
     "title": "65 Illegal petty shops removed during joint drive in Coimbatore",
@@ -106,41 +142,5 @@
     "summary": "Coimbatore, Tirupur farmers hold native seed-sowing protest to protect traditional varieties",
     "summary_ta": "",
     "date": "December 3, 2026"
-  },
-  {
-    "id": "coi-dec2-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOczdOY0F6aUNScGdjaFNOTVlPQkVtcDY0ZGotUFR4dVhCMVN6SXZiWnJRTjNVYU5fT1FrRzFMX1lmSGJBbEVDakIxQm1MWENZYXpKSlJOdjZCamREY0wtQjllLTY2Ny1jdU1lYnZUV3hYMnF1bEhqbEpDYnVLcHktSWc3YVFTem11c3FYRWtCanA?oc=5",
-    "title": "TN: Heavy rain forecast for Coimbatore, Nilgiris for three days",
-    "title_ta": "",
-    "summary": "TN: Heavy rain forecast for Coimbatore, Nilgiris for three days",
-    "summary_ta": "",
-    "date": "December 2, 2026"
-  },
-  {
-    "id": "coi-dec2-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaWVGWlBXTHlvaVVzN0lxbnZDSEF4OC1XOV80WkU4Vktyclp6cWczWG9URzJ3bDJNMENvQUpqWkhYckdZRFRJUGRMcnlZamkxOGpzOGZCd3RyRTMwQm5MdnFjM2xNQ21SUUw1ZzNhYkh3ZkhDT3RqZTg3ZjZBeC00STFwbWV0cURvVTR3OVU5WTdnQk5DZmJhSFUwcmFQd2pWZ2w2dTJjcHVyeDMxVks5ZHh6bUNDNWFVSDRyZE5sVQ?oc=5",
-    "title": "Bird Flu Detected In Coimbatore, Cuddalore; Government Bans Poultry Imports From Kerala",
-    "title_ta": "",
-    "summary": "Bird Flu Detected In Coimbatore, Cuddalore; Government Bans Poultry Imports From Kerala",
-    "summary_ta": "",
-    "date": "December 2, 2026"
-  },
-  {
-    "id": "coi-dec2-003",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUDhreWcwRGRhUHRvblRoVzd5bEpRVWczeGExdmRrS2QtWmlkOFd5b3F5c1JiX2tFLTFXYk9LdXp4M1hPSWZkTXZvSkh0X3pueXlIQ1loR3Vka0owUS1obmVhVlRtOGpNYTFTQTd5cWtPN2ZoMWw0QzRYV1o3OHJ4SHc2d1RYaDFrc1laVC1iS0JVNzFXSk5XNXVWUzlZdUJWX2d3emt0WXRXX2F1XzdWV0ozY0RTSTNuMzIyRTlsQdIBzAFBVV95cUxPWWxhd2VBZzNsZ3dKM2ZTckp4VXl6RVB5SVlRX3lDMjdUdWFjMVNmMVNLNXl2NEdjSWdEQlJWbW9rMWUwMW9idkkwMVBaNmwzZVI5dEFjaDBYLWliUmtHeWMwQk0tSW45M3Z4YmlJWDZDT2hRTHo4dkF2cnVJUW9EdGdRekZEM0ZaV1ZVc1B0VkVFbnd3c0hFUjlKU0NoVm5wVlZBTjVSNHRGTmxzQ2JGb3FXSVNXa0tRZnhqdmwzbWJXQ2xCZmFTOHJ2eC0?oc=5",
-    "title": "Coimbatore: 1000 drivers form ‘green corridor’ to help toddler",
-    "title_ta": "",
-    "summary": "Coimbatore: 1000 drivers form ‘green corridor’ to help toddler",
-    "summary_ta": "",
-    "date": "December 2, 2026"
   }
 ]
