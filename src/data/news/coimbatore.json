@@ -1,8 +1,20 @@
 [
   {
-    "id": "coi-dec6-001",
+    "id": "coi-dec7-002",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPemtVS3FSRHVydDR2S2ZWWWJpdzN5SU5PZ3B5YnJaNXZLaWNMRTBadEZPZjNOalkwamxyaDdrR3BQUHpGVm8taUZiY0cyT28yY2ljcGdTbmRHU2NZcHMteVc1aU5SUjNPcGUwNjhBSnA5MzVqSnVNVl92N0hQNnBhbGFnVWt5VnhNRjRIV3V5V2g1c2RTN01mX0E5NnlNdUVtTGl1SW1QN3REZE9oR1NkRmR0TWZZemJ6M1BEU2c3aldReDkzV2JqVjJSQXFabWxtU0dROGFvanY2cXpfRzQtRlNFUF9qTnlvNkE4Wk5DbGhveDc4WkNrWTV0WlAyanY1amlaUjZVaWxzQmRjTzgyT2g5R3I4ZXJCY1NHTTVzZnZibW1K0gGqAkFVX3lxTFBGTElSN0d1a05fTFpyUWFIWlpTTkZkcUtIU0wxRS1zcS03MGhCS2lEczJCXzZqQlBqcFhBOTVpQl9EVHFGaHFleWZWSGZEdzlaRENtWXlLLUtQd3NCbFdiMk1oX3p1YjN6SWU5NXE4d1M1OFZYTnBha3poM1Zzak1nQ3hmczUtbUt1V0tWQURzdGk4U1VoR3FCU0ZBQnF1NTdyYTJmeUJpTEJieTV2MTVRRU9FYVZjMm5DT2VFZ3pJa05nNmUtM1o1WnRFYzJEU0h2NHdnX1U5Y2ZrbDF5ZjB4anNacXFNQXA5VWJMbEhFdm1ZVjhtMHIwN3NrNVR6YVRvX3V0dUhfRkVYNzZzNkhndnlwUUxBUnZ2TXI5ZTY2VkdFcE83U1RIWnc?oc=5",
+    "title": "Manufacturing units moving to other states does not pose any major setback to TN’s textile ecosystem",
+    "title_ta": "",
+    "summary": "Manufacturing units moving to other states does not pose any major setback to TN’s textile ecosystem",
+    "summary_ta": "",
+    "date": "December 7, 2026"
+  },
+  {
+    "id": "coi-dec6-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ084WjBMTXAtbTVpb200X2JIQk0yaGxMMkRFeWZhaTBaNEY1bkp3ZVVKNmUweHRhSWxYR25fSnlOUVQxY0FCeTZyNFJtZ0hGZmR6eFpvUVR1TFZvSHR0REpuLWo3Q1czbldKVmd5elAwZW1PUGtaaTFuLTliLTZlQ1ZuLWhGOW91OW1KbVp2Z3BTZzZzbFg1X1d0Yk1hc1hNSl9HYnJnR0R5aGlGNXk0NHlEd3FBR21f0gG_AUFVX3lxTE44SjhnRzd3OFdIQ3dpUEtadEdVdXRsMlA3dWlJSHhfSW9ZeUhtb1lleXdnVGxyTk8xZWhLUDItQTVhRDQtcWJmREhtSDNDeVpMemFScFpGNnBQcTBNMXVwakFoSUJiVzRUcVBWSTNoaWdLRkRGRFg3aFc2RXV6Vi1OUWE2alBDc0xLTFhUMVJoRngwSm9LRDFtMFdra09QeVFLRFVCOGJMcmpaUUJMYS1MVWVwemgzQkRDOERtYmdB?oc=5",
     "title": "Free TNPSC Group IV coaching begins in Coimbatore",
@@ -130,17 +142,5 @@
     "summary": "Farmers sow native seeds in Coimbatore and Tirupur to defend traditional varieties",
     "summary_ta": "",
     "date": "December 4, 2026"
-  },
-  {
-    "id": "coi-dec3-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOWFabUQ0T3FLWVpnUHlWZncya2d5eU81VmpNMFhNQ3VfU3FyMHhIU0xnRkQ2aDZ0Ym9MX2h0VXQzalJ0MDM4Wnh3QnJDdG4tcVdwZWxDYW9RTmJsZVN1YVN4emQtMHMyNWFsVDZNX0FZc2NYVVl6SlRZdVpsWEpNMHg1SW9DZFZ0ZDZhQk5zVXBzeTF5cl9fN0o5VGVoRjNXMW1rbjZxSjY1dXhMemlLMnl5VXZOV2xOQUFvNlg4dGozV2lfcjk3LVNrRFdGaHhxZTVn0gHYAUFVX3lxTE9LSDgzUHM0YWNVa056eGJSSDl2Z2pNWWZKLWtzbEViX3V3X013ZEZ6NkRDcWFubldLUWpLeGlscmxDeFNyNXV5M1dTQ3B4clBZQTdobVF1ZmhvNFlqeWpIbnhhZlFZazZZQ05pRTNSVmw4bU1DQmtDYVo3R3lmMWMyV2RqVENCcWlsZWlSV1RxWkJqWlJCS1BNdk9mSkRwdkZqWExUZDJOOTdQc0dDN1U3UFU3SWRYc3Z1TWNsdjFrUXM4Ymk2UVJPZ3E0R21mVGFibmg2dGh1Zg?oc=5",
-    "title": "School on OSR land in Coimbatore told to vacate by May 2027",
-    "title_ta": "",
-    "summary": "School on OSR land in Coimbatore told to vacate by May 2027",
-    "summary_ta": "",
-    "date": "December 3, 2026"
   }
 ]
