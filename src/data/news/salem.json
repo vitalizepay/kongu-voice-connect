@@ -4,35 +4,47 @@
     "category": "News",
     "featured": true,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNFZZU05KUEFZMy10UUo4LVp5SnJOOU9rU3g3SjNSWmNKQnVRXzlKU2NJUWdRTWlkV2hobGdId2FxSGFET0IyY0ZGaEtQYk9PX09EUk10WTBTUFBCUXQtS3BMT0JfNjJhMFdFTEdGMlFlQzAxNDNQVW0tcFZrRVQyS25DYWJQTHJ6Um9SZlJGQ0xBVGZM?oc=5",
+    "title": "Resolution Against the Eviction of Peasants in Salem, Tamil Nadu",
+    "title_ta": "",
+    "summary": "Resolution Against the Eviction of Peasants in Salem, Tamil Nadu",
+    "summary_ta": "",
+    "date": "December 9, 2026"
+  },
+  {
+    "id": "sal-dec9-002",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbEVWT1Q0R1prOTUzQTg0YkFRaWJrQnRzbzNkZkYtVHc5Z05UNmI2UDVQTFdrY0JpSk5nWkxqeFJYbXZFeUNhYjl0a1RxSzl6Rm96U0I2UUtoNHFueVo2V1R1QlR5Q0NMOENDXzVIRFZLcXNBS19UZElxcEx3S19lRVhwWWowRWd0dWRiMEs3V0tzdGFCc0YyRGtSRUtHYlBJS0dfTW5UeFVGN3lQXzZhZlIwZkhFX012RXZUZ3FFOUFhMllJZnpjYnpYdnZHdVVwN2dJNkNabDbSAd8BQVVfeXFMT2pGc0NFXzF0bHZPc2JzX1JxcFA4M0wxX0JEVW5xX2JMV0R6X2RLeC1XWGp1UWphbDJOazNoZUM3TlBvRHItb0YyYXM4Vnc0NXFXOF9vZmtCdU1sZUFFVFBzcHhIT1BydEFkVkhPWnFSX3RBcUlqYWZSTngzSTBTVkVKaVVlaWptM0NoRkFOLXJpVnNRR0JvNGhvM3AxSTc3SktBSkk1WVpDeXpjalRWYjNvMmVlOER2Qk9zXzhpY2NuSG13SGg0eW5OQkZsS25VNVJlSGtWQi02RFN1RUc2dw?oc=5",
+    "title": "Over 1,600 personnel to be deployed for mosquito control in Salem district",
+    "title_ta": "",
+    "summary": "Over 1,600 personnel to be deployed for mosquito control in Salem district",
+    "summary_ta": "",
+    "date": "December 9, 2026"
+  },
+  {
+    "id": "sal-dec4-004",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU2xuUENMbjFyMzhZQjNOSjlUV0hhUGJxMVFtYktFWG9RWkNGQXNPTzQteFRPbWRzX1puWHBZQ1NUUkJxeE82V1RBeU5BQnlYaWNBMGRjWGVUWEJTQzRJRzJHSVR6ZWxpSGlDaGFEcjlURlJTdG1YNzhfTkFnWXZ4YlZYZFo2S0VvUUNaakgyNUtLQjh3emhPNG1waGNMSENUek1vUFdod29aczFjMGtqUDFiaGMxazdtN1ZZQTJ5VjUyUzA1UEx5WEdBeG52R29UT0YyZjJyVEfSAd4BQVVfeXFMTS1od1ltMGJramlRTjNadGd3V3ViZnI1blhtLTZ3S3RvRkxVVlM3M3IxTG41S2FXU1VOYXlXa0w2NmNPQXdvTzNtb1dPY1FKcVNzenVWY3RYWVNjNURLaV9JM0xoRUdvWEFJR2J3OS02Q016ZFNlakxsdE9fN19ra1F3YXd3TFNMcGZhMGlIT3VoX3E5SVF5SENKNnVPaFpNUHZ4d2dSekFjSGtWakxMUEpzM0tQTlFuVTFkV3h4d1pyaFVJN3ZrdTUyTDNnWGhDVkhub1lkNTFDUEtyak53?oc=5",
+    "title": "Tamil Nadu: Police Probe Whether Rs 210 Cr Heroin Seized At Salem Was Smuggled From Pakistan",
+    "title_ta": "",
+    "summary": "Tamil Nadu: Police Probe Whether Rs 210 Cr Heroin Seized At Salem Was Smuggled From Pakistan",
+    "summary_ta": "",
+    "date": "December 4, 2026"
+  },
+  {
+    "id": "sal-dec9-001",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbkhaZDFwNUc3WS1FcktfRTYzWkd1QVpVSnAzNjNQMkRqdlRtdjg3VzFEaGloQ1gwUF9wSnFyaDRtVlVzRk5LQVZVbEtoRW1Vak13eFBpdmFTZjFhTkJHNE90VjV1U1UxWXVhSkJLaHBDZkJWSWZnX1Zhek1OTTdXclVkNlVPMXFLeS1GVVdvOTlEZmxYbFlHVFBNcW9UbVdmbngwRU9lQkNWUVBDa242VFVn0gG3AUFVX3lxTE9fOEExSXNlNW5PbUUxc3RmSGh0YjVpa01BMWpDOG0wb2lOSlZmZkh1dExiZnhoV2IwYkszRWoyZzhmR1dvZXFWTTdreWcyXzFnOVp4Y2dGR1czTGtuSHdxd3lOaTJfaHJuVU9KMnZPWk1zNjBqUUZheWNmVGxPSWszamVCLVZLclZyc3RERjYtNGI1MzF1SkppRF9vOEpCVzF2d25QcHJkWUpQdWpqRjFnbzEtVUZLWQ?oc=5",
     "title": "Tamil Nadu’s Yercaud Coffee To Get GI Tag; Here’s What Makes This Coffee Special",
     "title_ta": "",
     "summary": "Tamil Nadu’s Yercaud Coffee To Get GI Tag; Here’s What Makes This Coffee Special",
     "summary_ta": "",
     "date": "December 9, 2026"
-  },
-  {
-    "id": "sal-dec3-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMWJ1Z3hTdWNzanJZZG8zQzJxNWhid1BBY3VuT2xkSVRtWFN0dVNjZGNlR2dtaG5McGNYZjRvb0xlVmZ3dlhaZFE0cUhqSXRTZ2xxMGd5YkpVdkxlSUNObGQzLTFxcVotYlJTMUNyVVRaYmFYYk50V1VqWXRjU28yRUxHQjdqajFZT2xDOXJ6YVVGd1Z3dGxTNDlGY1JxU01GNTdNTExudlFFSU5EdjJhT2JsQlBSUHpxOHJ0VnZkLTlkTFE2d0daS2kwWnZUZ9IB0wFBVV95cUxOdkdkc3B2VFhyS1NuS2NZRW1LQzdSRVRxaC02YUpLUTltdGE5NjdQMVlKR0R0ZV9JZG1JU1gwOG9mbWhxSGNQdkVOUGV4NkN0bzdDTmJmRGZUeE5VcnV5NzU3VzI1NllhMFQzaXU0TFZfYzZSTVRvdjNuT0hNRjViSjF3dnhEdi10Ym03dGRFZVRfcXJzRzBxakptMDg4ZFVpakxsMzFjQ1NZbFowM09mcTFYNE5SN2Q4Ri03SFZHX05wMGlsSHR6WlUyTHBuWFY0MFhv?oc=5",
-    "title": "Madras High Court Orders Removal Of Three Statues Erected Over Drinking Water Well In Salem",
-    "title_ta": "",
-    "summary": "Madras High Court Orders Removal Of Three Statues Erected Over Drinking Water Well In Salem",
-    "summary_ta": "",
-    "date": "December 3, 2026"
-  },
-  {
-    "id": "sal-dec3-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLWZQb25lSkZGbDdsZGxSNV82LUpwYmU2ZGJEb3NVUHhwOWlSZkVHcWpnclZ5MUF2WDlqQkk2ckpEWFRpZnNucGdkYXZ6SVdFVnpqSFVibzdHRVg3QkFiOU9NS0JxdkZTSGNhQTM3UVhsWi0tQmxMc3B0YXlVOXh6ZS05QmpaaDBrdlJkM0MtenZFblRPb2ZrdHlVRlNoSHFacm5NdWphbTQwV0t0MmJLdTBrZWNqYmJjbFQ1a2xfWHNWSEJsTC1wY0xjd3dhd9IB0wFBVV95cUxOZU1mRDJ5LXJvUzZ1R0FBQlY3TXc1dGNHNERmVXllVmRyTVpPWXJJalVweG5neUViWm5udEtyS3llYjRqRTVmMG5iWXVhd3I5SmhNOWF3N1pXNUhzNW9PQ19sVWcyUnhqaVhQOGJIblBEcmQ1RDJTUHBYUHF3TDBCTTVRLU1uOWJuOTZWMkdHajJWQzFkQ2VkekJ1TW1RMHBGLVh3NDUwMVNaLWxxSjVCNlFncjlWUE1tdklPbmhLS3JxWjFnRFMtVVhLRU1sbVh0dTJj?oc=5",
-    "title": "Tamil Nadu: 21 Kg Heroin Worth ₹200 Crore Seized In Salem; Two From Punjab Arrested",
-    "title_ta": "",
-    "summary": "Tamil Nadu: 21 Kg Heroin Worth ₹200 Crore Seized In Salem; Two From Punjab Arrested",
-    "summary_ta": "",
-    "date": "December 3, 2026"
   }
 ]

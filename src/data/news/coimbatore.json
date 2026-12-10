@@ -1,8 +1,56 @@
 [
   {
-    "id": "coi-dec7-004",
+    "id": "coi-dec9-002",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNd1gzY3JaOUhLaTFBbk85NUdlUk1xVDJfSmk1VXNfS1M4NEhSWUxqQm4zRjlTUjJyX1ZIOFF5MkVpaS1wUlFHN29qdHczcF9MQm5pLXZrakZFUFNLSENUQUFTYk85cHRtRnRkZWlWZkN1ZXFXTTJ4RGdxc3lxT3NLdGJZX2FvRWNRQVp4emNSZTBhVUdtUHRBOFBnUDNaalpXTWJhRERHc09wYkVBOTVJRXIyQU8wTE9QXzZUS2cyZEhiQ1NTd1gxU3UxeWtqenVrNjktQ0VsZnF4R1hNOUJYNjBGalJkRnJlbmJWeU5n0gH0AUFVX3lxTFBTQTV4RkVxUnVpMmdPZm1Wb1Y2ZFVpX2ljdXgyTjFlZW9JenlUZWRYZEc0enNlT1ZMTVk2T0tQMUF2eHczOEJpZFk2Z3dnR0RDZGpVOElYWWREaW9ESmowVnE4SUJJWl9QeDBIWDNlcU5idkZOQW5xUC1GbVFjWHVOaXpZdmVqeXV6cDRseDFlUW9DdktLQjlpaXd6WTQxbEViSmRBZVFvOHBRaU1Zek93TXh3V0xDaXVuN1VlS3FoYkk0QVhlTzQwdTRiMGExOC1vYVNaQVhhQUZ4b2J4N3pLemtLQmpzNHdwZl9pM3RmQTBkbDY?oc=5",
+    "title": "Southern Railway holds trial to increase train speed between Jolarpettai and Coimbatore",
+    "title_ta": "",
+    "summary": "Southern Railway holds trial to increase train speed between Jolarpettai and Coimbatore",
+    "summary_ta": "",
+    "date": "December 9, 2026"
+  },
+  {
+    "id": "coi-dec8-003",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOczdOY0F6aUNScGdjaFNOTVlPQkVtcDY0ZGotUFR4dVhCMVN6SXZiWnJRTjNVYU5fT1FrRzFMX1lmSGJBbEVDakIxQm1MWENZYXpKSlJOdjZCamREY0wtQjllLTY2Ny1jdU1lYnZUV3hYMnF1bEhqbEpDYnVLcHktSWc3YVFTem11c3FYRWtCanA?oc=5",
+    "title": "TN: Heavy rain forecast for Coimbatore, Nilgiris for three days",
+    "title_ta": "",
+    "summary": "TN: Heavy rain forecast for Coimbatore, Nilgiris for three days",
+    "summary_ta": "",
+    "date": "December 8, 2026"
+  },
+  {
+    "id": "coi-dec9-005",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaEZMSk9JUXVIc1pQclJXWHJlamtaQVUzVGZyOW9TUUVGdl9FRHp6RkVIdGJaeENTZUw4cThTZ1E5Z3k2RWVtb2RvazNZTm9HQURYalhfVF8wYjNXcktHamNkaHdLRGlIaFFCMzV0SEJ0OThkUTZaOFk0cGlfZnJkYWtjQUZOMnYwWVlRaFFKU09TeXRrSUo0aG1ZNkI3aEM5TDRtY2ozRkl0em5YTFdIbWowbEVfX3RHc2JzanFEUWFNNXVaam8yRVFtT1FvTklHU0tpSVhZTlYzZllsT0Jr0gHkAUFVX3lxTE9XUm1fTHpoRHFaeEQ4dlpUeXBSdFR3NzRHdzlsS1FWRWcxaHZfemxoTUIyLW9PSWFLUDBQUlhlWUpOMHh4a2hQeFZ2TUJJZnRTVGhzODJsTUMxSlMzNTJmOFdSdTFSMXJmaV9vajZ2ankycHlOdEFVWV9pekZTa0lObTJVME5QMlE0T1RQY29RZEM3NXBMLXMyemZSLUZDTlpjZkVyejRSZjBVa3hZX1F3ZTloRkRkdThyWnNnQTdjVjZ5cWRsdTJ5emZkVlFQUzB2RXE1VkJJN1RQUkdIRWY3MjZSMA?oc=5",
+    "title": "TNAU hosts international training course on farming systems analysis",
+    "title_ta": "",
+    "summary": "TNAU hosts international training course on farming systems analysis",
+    "summary_ta": "",
+    "date": "December 9, 2026"
+  },
+  {
+    "id": "coi-dec9-006",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFVXRHowRUcyQVFGRUl3aTY2TW1hUVhoQ2JrZ3VINjBLX1dDTk5fOXprQmVCNUZYU3BnWFlwQ2phV0t0WDZfajJCa0c4T3JjQXVDZnp0V3pCVTUtTnhEWWlpU1praGgwaTdIRmJpWnR1ZTRWbkktWGRncVdoVGp2V0RMR1AzaHlvSEhEZjlKMWY0RHp4dUxjMXdpWXBtUGdTOExjQ2ZhbWtON0U4OTVrTjZULXFrZHNzaWsweUsxQQ?oc=5",
+    "title": "Tamil Nadu: Policewoman, Two Others Detained for Murder in Staged Coimbatore Accident",
+    "title_ta": "",
+    "summary": "Tamil Nadu: Policewoman, Two Others Detained for Murder in Staged Coimbatore Accident",
+    "summary_ta": "",
+    "date": "December 9, 2026"
+  },
+  {
+    "id": "coi-dec7-004",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPREVucjdaUi1wa1NGaU1CT0JpbEFCTUhGOVdReWJpclRCZklfWlQ3T1F0aWJmWlJfR2JWbWpsd1NYMk9ZNWtiTGRVdHVrTDIzUHRfLVF2NlFramcxbjQ0NVN5TU8tamdCUFRnNGVSQTIwYkczSjJBNTFhNUhBdjhrVG5PZ28zMGRiVWg3ak1aNDNYMG90a045MksydnZsNkNmeU50QTFjTEkzcGhrMUJlUWk0alhiZzNFLWkxTEZPUXNKU0xUdnlYenY3elZPRjVwZUpuMDdveG5Fd1FNd2pZMlV5UdIB6AFBVV95cUxNWlZUd0xnRF84cjFmRjY2NjNnYWtnZjZmSV9VSk52b1JkdFZwQ29QX1RDcV9zbmtpaTIyMVRNNnhLWHMwaU1qQXVReTllQzdXZE5RZ3pYNmpHaHV6N2RUNzJCcTNUcVlfQ0ltR3BNUlppM2hDa2hwVWY1R1dIcG93Wmx6NEdWWV93NTJTdG9ZOHpLVTFqUnR0Xy1vdlg0aXhFRWExdmhLSmlaYlNFZTVrc3hmV3RvdlpIa0hlaWhMRmRFWjdXcmhGS0pBZ1hOeUozSGx2alR3S0JXdXZITlI0S2lmQmFGYUMy?oc=5",
     "title": "Pregnant woman dies in Coimbatore road accident; husband dies by suicide",
@@ -94,53 +142,5 @@
     "summary": "Coimbatore girl, 2, dies after leopard attacks, drags her away from home",
     "summary_ta": "",
     "date": "December 6, 2026"
-  },
-  {
-    "id": "coi-dec3-003",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeEhDYVc3R3JkMkRFNDBtUzhyQUROWDBoTHVLN3R2VW95WGF2aXJKSUFFbDQzajZlTTFDS1ExekFGTzBGT3ZXU005QTh0QzVpZXlsWlhtNGpxN1dPUUpUS1ZmN3NoODZQSjVMbG5KQ0pKc3VQVndUdTFhZFQwTDhNYmxhVWJ3Z09QdHEtVy1QRHhqbGE4SWswd09CLVBaRnVYVXNOcnEyZWprQ095Nmpod21keEVLMUszNmdzM3dSdlBSNDkyNGNQUV80cDdnNEJHT2gxem1TblJYX2F3dVE?oc=5",
-    "title": "Multiple Bird Flu Outbreaks Detected In India: What People In Kerala, Tamil Nadu And Chhattisgarh Ne",
-    "title_ta": "",
-    "summary": "Multiple Bird Flu Outbreaks Detected In India: What People In Kerala, Tamil Nadu And Chhattisgarh Ne",
-    "summary_ta": "",
-    "date": "December 3, 2026"
-  },
-  {
-    "id": "coi-dec5-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSzlTZTZRMVBfNUtwWmJHZ3pEbkFQaU5vQWZMUC1WR1VlLVRiMkY5alJjQnNuUWhBaU9UTC1Rb1pMWW03LUdfdnZwWXpVckNHYkVDR29TY2djSDc3YTNKNjRZM3lrcTJfazdRQWpZWGZFUmZQLWRWS1NNRjF2ZW91ZUxjbG1TdUxHU1BZLU1uenJqWUt5NDM1dDNnX3JMb0hrQmRQdWFNbmJsUEV1eXhlVUticENHTlJXbFlXZmc0TFl0c05KRmk2a1VDU2JXNlhnWDBjbWJUbTbSAd4BQVVfeXFMUFIxb0VFa0RvcXU3YWVVc1FrRGl0dmhNVG9vYWdJYnprS25pZjRrcmh6Qk1hekpfZk4wVEtKamxGNTdKNm1uRFhlWjN0bEs0ajhXQzRoSURCVTdwMmFPSHZKRlJ2NkotckVLT1lGSGQtUEg5TUU3ZUdxUHd6ZWJfLU9BaGpRVk93T01xYUsyanpZSWdSMUI3UFMzRGZYSFlHT0hieVNTU211OGlIWXNNZ0xQRGV4azF4dXdUR1VIQzhOWTBKWVhiRWhxUlJqd051cllDaWd5MVh0bGk4VTZn?oc=5",
-    "title": "65 Illegal petty shops removed during joint drive in Coimbatore",
-    "title_ta": "",
-    "summary": "65 Illegal petty shops removed during joint drive in Coimbatore",
-    "summary_ta": "",
-    "date": "December 5, 2026"
-  },
-  {
-    "id": "coi-dec4-004",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGxMRzhkWDM0OUF3eVEyOFhnWHRhemdwdlNuR20tWVVYcDVqQ1hLNDhKLXB0S2pNS21CdVpwVk52aGdCNENWLUVxZ1VtTFhsRzBpemllbHhVWlFEZjJXU0w5RFkwek0wSjd2Umxmb1hxZXBZNi1tNEtZLTd1YXJvak1rQ0FhZDU0RW02aWNQYTE0VC0wWXRoU0ttckpMUE5EZ0c5SS11ZWx5OVZPT09OZWpWRGE4LUVTXzEtcFVFZkdITkthUHBjTExpOFJ2aVg5azRHX1YtZ9IB3AFBVV95cUxNWWdKSE1uOURpdGRPVXZnTTh4RW9ma3FXTHpla1lLSmJ2blQ4RWJWWXdxcHU5eUJaUzd5NVdOeDcwOThaTHQ5aDNjYkl6UmpNY0htVlV1eEZzM094MW15X0dHelI2cDBPaTJ0YmdfMmVCSHE0VVBQbkMtMElQRk5nZ0gwSWd6Zmk0bjhkTE1HaVVOX1ZYZE9fTUNBaXZxTHpqVTNSRnE2OEFBSVp6dlA3SEJ0SkF4XzhldjZzY3ZncXg4MGw1QlhLY3ZMTHlpZ0ZtOHM0VFZyeFp6YVRj?oc=5",
-    "title": "Miscreants hang Rahul Gandhi’s effigy at Pollachi new bus stand",
-    "title_ta": "",
-    "summary": "Miscreants hang Rahul Gandhi’s effigy at Pollachi new bus stand",
-    "summary_ta": "",
-    "date": "December 4, 2026"
-  },
-  {
-    "id": "coi-dec4-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbkpIVFE3bjQ0OE15aENHU01jWXZXMHJvaGNVWExNWWZHWlRfU3BNX3hMMmpoNnR2eDM0ZmF3c3FrT3EwelNEUjc5Qlk4MmdmUUx1dkJ5UzVxdEFYcHRkMEJ4Vnc4WW5OTGpyMjJSYWpHNE9xbjE0b2NnVWVRSXF6ekJZbzdIdmdiNEJCU3hNcjI5azlVNHRnSnZubmhsNGY3azRheFdYazBrMW1WaERjQ29ZaWhiSWpHTTlkMk5HOGJqbmJFV2dYNXZBa1Vnam55VVZ5V2RncWlNSHBkVzNnVlVvdWZLTDJNQV94YjJIZzVicjda0gH7AUFVX3lxTE1EdDItQmNXVm5yaGwyV2NJTldpNXcycnNFWGJpbkZKMks1Wlh5S0pHbjJoT0FxRi13WEVkNDN5QnJ4aVptbkFRUXFON2l0b2c4U1dDX3JKdmxYREFmOEJ0MDNJU205c2Fnd0QwMXlDQWtac2NKZWR1VDhWLV9McmhDcGx4VDREQVZqUG1pNXk1S0ZQdVR1Q05VY0V4YWM0ZHdkeG1uZTJuazZHOGkxNUI3Z3VNU25tMkp3OHNaZFdfdlVHUng1NThxRjhFVk9UblltUU55V29oN2xPUHpLUGtwUjBqbXRVQzdfRkx0Q0tZcDJucjlJXy1tQkNJ?oc=5",
-    "title": "Sulur sexual assault and murder case: Coimbatore POCSO court defers sentencing of convicts to Dec. 1",
-    "title_ta": "",
-    "summary": "Sulur sexual assault and murder case: Coimbatore POCSO court defers sentencing of convicts to Dec. 1",
-    "summary_ta": "",
-    "date": "December 4, 2026"
   }
 ]
