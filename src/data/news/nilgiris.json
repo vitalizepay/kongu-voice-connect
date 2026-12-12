@@ -1,8 +1,44 @@
 [
   {
-    "id": "nil-dec11-001",
+    "id": "nil-dec12-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1Z2VPSzFNc3FoXzUxcVBPVjZrQXRHamw1LS1fV3doRm1hak11RzFZTnk5SzRNdjdmVkw4OXhVRjN1d1IxTUJpRGxwVWhmUXR2al9QYjdnUHFSZjdYMS1WUkVyNzFsTnE2UjhsQVBYX3pLcXFZVkNxYzVn?oc=5",
+    "title": "National Tribal Food Festival Begins in Ooty, Nilgiris",
+    "title_ta": "",
+    "summary": "National Tribal Food Festival Begins in Ooty, Nilgiris",
+    "summary_ta": "",
+    "date": "December 12, 2026"
+  },
+  {
+    "id": "nil-dec12-002",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPODVrU1ZoQUUyOVhzVkVNb0toaTYyaWlNYWtjc1ltNjRNQk80QUhaUTZLc1JNNUh6MkR1clVJQUVWVTB5UktLRDlyT0F0RHNGNF92T2l5WlFnYi1ZaXJIeTJPUXZNb0Z5TXRBNUVRbkk0ejdhZkJ5TlhtOV9oRUxteEM5ZDNFeFBKdVc2RmV1MmxXbnpSMlpiTF9jSlFMTXNENUNKQnVtc1hKV0NsalNobjR1MEdVYkxwdFdMR01QUFRUYTFCMFNoY1pUZFc?oc=5",
+    "title": "First-ever National Tribal Food Festival begins in Ooty, showcases India’s indigenous culinary herit",
+    "title_ta": "",
+    "summary": "First-ever National Tribal Food Festival begins in Ooty, showcases India’s indigenous culinary herit",
+    "summary_ta": "",
+    "date": "December 12, 2026"
+  },
+  {
+    "id": "nil-dec12-003",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQXFUbUJmU0lUdl80SnJzaE04c00ySHgwWVczdjQtOVRyWTVzQjZDSDBqT0dtQXVrSVVTOFBXX2JTcnR1ZUZTdjdwcWg3RjktWGlCNmE0YzRlTzlDUUU1NkpvVjltRHB1ektyVkNuMjFzSFh4RkMyc1BsWUloLWNoZ2ZQVjNTYy1URGpQb3pYZzhoLWVjWGdWSUdJemdJS3BpUWdWNGctMVN1azRFLUI5em1BMFVCYUh6MVRlbUhPMlcwa1RHSE1YOVNYUjA2bEhBT0NmSjNBeVhmSlRyanRCS0oxQXcwTWFFaUp4aGV1UzRUcGpkclpxeDMzaUlIZmZ1MlE?oc=5",
+    "title": "First-ever National Tribal Food Festival begins in Ooty, brings tribal culinary traditions across co",
+    "title_ta": "",
+    "summary": "First-ever National Tribal Food Festival begins in Ooty, brings tribal culinary traditions across co",
+    "summary_ta": "",
+    "date": "December 12, 2026"
+  },
+  {
+    "id": "nil-dec11-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXIzak1tVXU0QktHS0RzOHVFcXBLcTNKc2JOQWVJZ3ZoeWIya29XSW1SeGpLM0ItZ3l1Y1hPd05qOHNUcTVmZTkxMHZKOXVZUEx6WDFhUGNqM2gyU3MyRDNyMUJ0MW9NelNWcHBGXzBMbnBwVVBBbVZiMmdxNDhycjlpTmV6a0hMQ3NjdVUybEdqU2hPQnpZZE95azN0UGJkMlRjbQ?oc=5",
     "title": "National Tribal Food Festival to feature chefs from 24 states in Ooty",

@@ -1,8 +1,44 @@
 [
   {
-    "id": "coi-dec11-001",
+    "id": "coi-dec12-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQk56OXVGT0V6T3BodFQyWGJHU01PUlc4VzNHZndkRXpnUi1DcmhUMFZtZUxNZGN0ZU5zUDlJcWtIZ3MxUjBpdEluX0VscEZPbV9BSHZQdV9EMXpVTXMyVWhZRVVBNGhvMnl0R0tfZkh0eFU1WHFIcjNvX1g2QzNVd2xVb29DbEJWc3JEa2QzUmZfTmdlWHkwR3lHUHNiZTlXdm1zTzBUUEltcFhJcU9yOEtmXzVZbWRkUzEwRTI2YVp5enZ3M05COU83aEzSAdMBQVVfeXFMTmdaZkJESnJ3b1Z5dFRvdmU4alZYWUI5eXBUMjZVY1EyZUlJNk13cHVyYVRocmxlVUhBSHI1d3p0VzRPUjF4TWc5MFZwYTBZMjZ5djZaRWU5SXN5ckxlcHRGdFRnNHJESXlqbXY0U3Rmbmcta25MR1lzbm5uTU1CNGJwWFJaWVZYbTNwT3lPeG9pU0lwcmx1eWdwcFdOU01PanVGSnFuVUhoMTd5YzJ5dExiN1R4NjZwQTBhRGY4cmZDdDA3Q1FkMWhfNDM4ekVkZmQzRQ?oc=5",
+    "title": "New IMA Tamil Nadu president announces four initiatives for 2027",
+    "title_ta": "",
+    "summary": "New IMA Tamil Nadu president announces four initiatives for 2027",
+    "summary_ta": "",
+    "date": "December 12, 2026"
+  },
+  {
+    "id": "coi-dec12-002",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMkY4Z0NjZC1xS1Y1bGNEVDU0VEwyWEZod296cDdleldkVUljSXg1cWo4OFhYQlVwM1ZxMnhYOWdfZTEzM0RCLWRTeXdwY0Vzc1ZaNWtHeXNRWUVUenNsclV6V3ZrV1B1Tk5xNzhzZXkxS3pJSUJwTVpReWx4ekFqamtISGZCM0FNbnVDeDN2dU12dTdtSjd6VFZWaldWeFY4Y0pLY2xWOUhkR0o3Qk5oTXl0dUVCUlh1TXVURGlxSDZfTkxmV3l5TUQ5LVpybmt2ODNQNnZxaTZmVkZ2bkZycnJrWkFnUXdzQUJZa1FNa0xnWVExc1ZXVGktZk8yQnM3a25QR1JmSdIBjAJBVV95cUxPZlJjdVFGeGxRbGN2TFI3dFk4VVJzVmdpN2c4V2hoN0lBMFVvb3RwSC1LM016RlZVWm1xc3VzcTZ6N1ZwR296QWQ4TkdjRmRzRHhWQzNVMnN2WXBqdVJqM1h6UWhvbjk1Rml0ODB2QUZRX21LbXRBN2JlZHh5MkJoZ1Z6R1AyM3ctQ245dll0dWRlZFdOMlhlOHVNcERxVjVLT2hINDZzSktpQzZ4UC1vekRqQUpkeGFQR0cxUXctcVQySE5aa2tYODVPWWZvODYtNjZBZWM0RE5IUlcyUVZyQWI5VExVcHc5eEtSTHVVSV83MVJJOExFSE5feG90QUdqMlkzU1VER2o5RDJE?oc=5",
+    "title": "Special committees formed to assess drought relief, crop damage in Tamil Nadu: Minister Sengottaiyan",
+    "title_ta": "",
+    "summary": "Special committees formed to assess drought relief, crop damage in Tamil Nadu: Minister Sengottaiyan",
+    "summary_ta": "",
+    "date": "December 12, 2026"
+  },
+  {
+    "id": "coi-dec12-005",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZzItNzdzblY5eFlhUkZNV2RxSVdRak1lUjVwaW5SRWNEOVB2c0dBMWZpZllWajdsUnd1MmtzRFV1SWgzRjFacHJlMnU3YTNJVURTUEc0UG9wVUxGMFM4WjhJQjhJYzAwb2dqTFpxMkNGaWZJRGxhamhLcHU5SS1nVUpMZzZHM092dXdERER2ZDhLUjVNU21BVGNQYTBtc0tsTWdSd1pqQTlnN1c2b01saEo4cV9xT3RHS2xJ?oc=5",
+    "title": "Salzer Electronics to host investor plant visit in Coimbatore on Dec 18",
+    "title_ta": "",
+    "summary": "Salzer Electronics to host investor plant visit in Coimbatore on Dec 18",
+    "summary_ta": "",
+    "date": "December 12, 2026"
+  },
+  {
+    "id": "coi-dec11-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZmNuSDViLTFCeEZaTTJQbk1Vem9TTDFtM1FEbWFGaDh2QkpGTzRQYTRwRFFHdy1mWmlWUnFidnphRmZEM3FiTV9uNHFvMS12T1VNZUJEMzZmNW1lQjR0UXBoOXZQOEdFYUpBNHhULU03YUhJdFRuUDJEanU3cmo3Umt0di1tckZ6TENSWk5QOS1fVUpMYWNFS09GR0ZVUmdQRl8zMzMyN1NYb3NDVjVYcU9fWmlDOFVJQkEtMEZiSnRMSktPaTI5amFQSi1pOHhmQkp1MVlHTWlfNXhqUGtlb092ZllDMU5aTEHSAfABQVVfeXFMTW5JbG8tOU53UGFrb0g5cUwwX3RPREVUZ0xKXzBLX2xmUWxQLUhVU2xDQXN5eUxRbGxfUHNOaVRpcUs2U0NIOHgycGxaLXRFV2FQc1RLempzbGd0NHJrWUpNdllfX1VoMXpTaXJKTV9ObURkdjVCR0drVE9MYmx5aWk2RXZ3ZmtiQ0k5NlRxeGxLU19Ba3pybWNlZDlIQXhMNmdfcmx0MXFhVm8tZVJrRFJVc0hvYk52ZVNscFNiQkJhQ2JlSk5MRlk2V0N1bEVBSEhaZ1dIZVdpeVBaNjFfeXpLNHp0R0d0eC13Z1JSNzQ2?oc=5",
     "title": "Tiruchi men arrested for previous plot to murder pregnant law graduate in Coimbatore",
@@ -106,41 +142,5 @@
     "summary": "Tamil Nadu: Policewoman, Two Others Detained for Murder in Staged Coimbatore Accident",
     "summary_ta": "",
     "date": "December 9, 2026"
-  },
-  {
-    "id": "coi-dec7-004",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPREVucjdaUi1wa1NGaU1CT0JpbEFCTUhGOVdReWJpclRCZklfWlQ3T1F0aWJmWlJfR2JWbWpsd1NYMk9ZNWtiTGRVdHVrTDIzUHRfLVF2NlFramcxbjQ0NVN5TU8tamdCUFRnNGVSQTIwYkczSjJBNTFhNUhBdjhrVG5PZ28zMGRiVWg3ak1aNDNYMG90a045MksydnZsNkNmeU50QTFjTEkzcGhrMUJlUWk0alhiZzNFLWkxTEZPUXNKU0xUdnlYenY3elZPRjVwZUpuMDdveG5Fd1FNd2pZMlV5UdIB6AFBVV95cUxNWlZUd0xnRF84cjFmRjY2NjNnYWtnZjZmSV9VSk52b1JkdFZwQ29QX1RDcV9zbmtpaTIyMVRNNnhLWHMwaU1qQXVReTllQzdXZE5RZ3pYNmpHaHV6N2RUNzJCcTNUcVlfQ0ltR3BNUlppM2hDa2hwVWY1R1dIcG93Wmx6NEdWWV93NTJTdG9ZOHpLVTFqUnR0Xy1vdlg0aXhFRWExdmhLSmlaYlNFZTVrc3hmV3RvdlpIa0hlaWhMRmRFWjdXcmhGS0pBZ1hOeUozSGx2alR3S0JXdXZITlI0S2lmQmFGYUMy?oc=5",
-    "title": "Pregnant woman dies in Coimbatore road accident; husband dies by suicide",
-    "title_ta": "",
-    "summary": "Pregnant woman dies in Coimbatore road accident; husband dies by suicide",
-    "summary_ta": "",
-    "date": "December 7, 2026"
-  },
-  {
-    "id": "coi-dec8-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNm1SMHFULXkwSHhkYWVpaDV5UUQzV1ZDdkw3enpIbV8xUlBWWXFUeTg0Tjh2cEZoVU1UUzZCSVBEQTRpZlhEWnY1YVNQUVk4UklZMi1maHAxbzBSZGZCR2FYdUVCS19EeUVvYXM1U3pEakp1ZVIxLU9XLVBiLVVhYzRkOWZPV2N1U0hHTVVYOGVvTFVITjgtdThnYXF2LXllaTdKRjhyMWNEd21EamhYblpmNGlnY004NXZlYTdYb0I1MFlUNDVXdDFMSG5BYzY4X05JTVl30gHjAUFVX3lxTE5tSXBLSkF6Q25rN21QSUUwQXN0WUxnNDg5c2I2VDFqTFVxTGJzS1o3dHBrTmRoNzhVUUNiMDEzYUJuZzVET1RuS3J3dUpmQTJpTVdsWDRNQ2h4RkpfT2dTRFA3aEw2aFBpMDViV2FzM2VGakN5a3V4LUZ4RG5SVEc2Rk5wTm52X2xVRmZVYllmZ3NrbnZvRUVma0Z5N1ZfRTFnR1c0QmpCYWFaaHJ0TGZvWEtuMEZFejhac3E2WEZQYVgwRElHY0d5NkFhbkdqWnM0U3B3Y1hkWGJrN1RPSXMxd1JB?oc=5",
-    "title": "Tamil Nadu plans Hosur airport, second Chennai airport and Coimbatore terminal upgrade",
-    "title_ta": "",
-    "summary": "Tamil Nadu plans Hosur airport, second Chennai airport and Coimbatore terminal upgrade",
-    "summary_ta": "",
-    "date": "December 8, 2026"
-  },
-  {
-    "id": "coi-dec8-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQnhjbnVXYTJ5YWxKeFhLdjNnQ2d2NGFlOEQ4Tnp0M0M4d0ZhVXpsaVdrT0hwcEJqd1hBZ2lFbFVweEZKWnFTN0YxTm4zdlh4MDI1NndpUzVJb1A2cHNIYjU0WENYWHJ1RERMYUwyYlI3WlBwRlpOVUhBRnVXdHlOdnFtWTZuNFJzdnV5UVNGY3JHdE9weUdYM3diQnRHNW51MDdRcnlmTmRhSjBGVGprcVRR0gGyAUFVX3lxTE5CeGNudVdhMnlhbEp4WEt2M2dDZ3Y0YWU4RDhOenQzQzh3RmFVemxpV2tPSHBwQmp3WEFnaUVsVXB4RkpacVM3RjFObjN2WHgwMjU2d2lTNUlvUDZwc0hiNTRYQ1hYcnVERExhTDJiUjdaUHBGWk5VSEFGdVd0eU52cW1ZNm40UnN2dXlRU0Zjckd0T3B5R1gzd2JCdEc1bnUwN1FyeWZOZGFKMEZUamtxVFE?oc=5",
-    "title": "Eminent Senior Advocates Vacancy At Coimbatore District, Tamil Nadu",
-    "title_ta": "",
-    "summary": "Eminent Senior Advocates Vacancy At Coimbatore District, Tamil Nadu",
-    "summary_ta": "",
-    "date": "December 8, 2026"
   }
 ]
