@@ -1,8 +1,56 @@
 [
   {
-    "id": "nil-dec8-001",
+    "id": "nil-dec11-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXIzak1tVXU0QktHS0RzOHVFcXBLcTNKc2JOQWVJZ3ZoeWIya29XSW1SeGpLM0ItZ3l1Y1hPd05qOHNUcTVmZTkxMHZKOXVZUEx6WDFhUGNqM2gyU3MyRDNyMUJ0MW9NelNWcHBGXzBMbnBwVVBBbVZiMmdxNDhycjlpTmV6a0hMQ3NjdVUybEdqU2hPQnpZZE95azN0UGJkMlRjbQ?oc=5",
+    "title": "National Tribal Food Festival to feature chefs from 24 states in Ooty",
+    "title_ta": "",
+    "summary": "National Tribal Food Festival to feature chefs from 24 states in Ooty",
+    "summary_ta": "",
+    "date": "December 11, 2026"
+  },
+  {
+    "id": "nil-dec11-002",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZlVhNzJZZU9pN1pMYWlUQkE1dkFHbXZDblI4YXQ4RjNpckstTkIxd0FSY3lKaFdBNUZBdWRhZFpDOERZLTVUcU5ra3I3S21oRnRRelExdlRPc3RTZVBSc0dNME1vLWxUTG5KWVlqNTFBS3FWMVJZWWRpbURKTjBYY1BzYWV6UC1aeFItUHBjYmZyN1pOZ2hjNGNaQnBPWTVJcWZickh0NHBXTEExUTZxSDFQNnZET090MjNWd0FCQjZVOGV6MUhhczUxSDVYZWFKNkRtMzlqMjBFZw?oc=5",
+    "title": "Ministry of Tribal Affairs to organise National Tribal Food Festival in Ooty on 12 and 13 December",
+    "title_ta": "",
+    "summary": "Ministry of Tribal Affairs to organise National Tribal Food Festival in Ooty on 12 and 13 December",
+    "summary_ta": "",
+    "date": "December 11, 2026"
+  },
+  {
+    "id": "nil-dec11-003",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXVPQUg0RmxBVFh6dzQ2elVrLU1FR3pZV1hGc0d4aHlHUjBuNy1MSkFfeVA2cVdva1d3SlQyTS1mcksxQXBuZzhRY2M2U1ZPUlMycDBrOVY0T1NMWmlGX2JrWU9wamdqQlUxXzBibTkxR3Nhamo3YVJKQ0VaWXRJZw?oc=5",
+    "title": "Tea, Eucalyptus, and Stillness: How Sterling Ooty Brings the Nilgiris into the Spa",
+    "title_ta": "",
+    "summary": "Tea, Eucalyptus, and Stillness: How Sterling Ooty Brings the Nilgiris into the Spa",
+    "summary_ta": "",
+    "date": "December 11, 2026"
+  },
+  {
+    "id": "nil-dec11-004",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1SkdNUFNyMzk1Y3BxQ3F3VVFYbTMtQ1pnbXE4RmpkTW9YNmtLcnVSZmFIOVNpMHRTNmE0REEtLWV0Ny1LVGswS0Z1MVg4Y3ZCenZoNEhha2pBYnVzc3dPQU5KQ2V1Nm9KODhRYTl4Z2c2ME4tUmJLMFljckY?oc=5",
+    "title": "National Tribal Food Festival to Be Held in Ooty",
+    "title_ta": "",
+    "summary": "National Tribal Food Festival to Be Held in Ooty",
+    "summary_ta": "",
+    "date": "December 11, 2026"
+  },
+  {
+    "id": "nil-dec8-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVlBNTBYWGZNQmpnYm9HaFRCb0pVMjR6M1poZm1EVDM1ckQtSjB4ajl4ODFEemlFd1ppcjJzbHhob21FWkhST25UU1JsU1Zad3RKVnd3dFNUZENNNFNyR055R0pESk9KZ3BUcmpya0poX21xWUNVeHhMcG80Wkk0MGZVeklpYTFTZGFMSUhFUnlnRzE3OTdDQjlaM0Q1MDZJc29ERERNYzlOOTFRcXhUeXZXUzIzRElpcFJNOEpDOXHSAcYBQVVfeXFMTm5xamZrWVBNNFJRWk9wcTNNU3hucXhoLTZoM3Z1X2EybUpIREQ5U0xsZnlhMW5aTFVRYjNuT0hrMVhabThHc0c5RGpxUm1fblBNSkIzZ1hJYzlnejJLXzkxakZ6dlBNSW5SQkVCUjYtQ1NGRW05Qk5DY0VOR1NkZzNRZGFHcWlMaEx5WC1xTWs0OWdJYXc2RXY2V2gwQTlaN3lXOFpiNE1EMktiRXV4VlZmdUd0WTZTS0dxaDBhT0xCRFcwWUdR?oc=5",
     "title": "Two-Way Midi-Bus Traffic Begins on Ooty National Highway",
