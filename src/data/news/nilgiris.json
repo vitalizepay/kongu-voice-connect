@@ -1,8 +1,20 @@
 [
   {
-    "id": "nil-dec12-003",
+    "id": "nil-dec11-005",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc0xlQkQ4cmJYcVZKc3NsV2ZyN2JuU3ByS21pbGEyVXlJZkVTVDlTeEZ0b2MtUU5pcnRsWXFseXU0ZVBCMHJLd19xc0RONUItdWtORXVpMDR3RjdrYnkxLXJPRjJkTnQyMHBUY3Y2SThmVndtaXNXRjZLVTg1dUQ0YjVCcGltbE53Y3NVNm9tcEVHaERsU0VmbThMVEZiNHV2bGFtMXZxVmg?oc=5",
+    "title": "Ooty gears up for two-day National Tribal Food Festival",
+    "title_ta": "",
+    "summary": "Ooty gears up for two-day National Tribal Food Festival",
+    "summary_ta": "",
+    "date": "December 11, 2026"
+  },
+  {
+    "id": "nil-dec12-003",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUUQ5cWM2VVczNTR2VjN1U2RQeFRjd1ctZ2tpdklld1A2akF4SnViNTZEb003OWFHQVF6QUhTQUV1OEdDNFZqWHFWRUhQSFQ2SDRHeUgwRjFZcnJTbmtfeURXZjFqS2R4SFFtVHNqM2pkRGxoUng1S3U5MUpsZFhrUGRycDk4bUpZRWVKbXhvRDhNcG9WbXhEWklMbXlfWE54ZzRpSWhtMmc2UmREVW53d3EwQUMtb1Ztblpla1p0VDFGQ2JSd1lxR3Fod3RDdVQ5d0HSAdcBQVVfeXFMUDlsak52Z01VYWFmaGlESFpHYmJqcmZtb2ZFSVFoSHoyUXo1Z2ViUnlSODYxdDE4Q2RheVdfNEVXeGpHaWVQUlNOdFhuRWFiTl9JTVFudzNzamxNQ1ljanBfMkJ3WU9lR2VpeUFRN29EX1FWRGZJVmVNeTFTeExmdWZlc2VzUnhDNFhCeVNUeFB0MHBfcW0yUGtfRk1UdFpSZEJOMG9TVG5VUW5YbGlGYlp3QlgzOTB0SnFNSDNzSjRtQnY5RFhHcUdKRDJYdzc5eWprd2p3RUk?oc=5",
     "title": "India’s First National Tribal Food Festival Opens In Ooty, Showcases Indigenous Culinary Heritage",
@@ -94,17 +106,5 @@
     "summary": "National Tribal Food Festival to Be Held in Ooty",
     "summary_ta": "",
     "date": "December 11, 2026"
-  },
-  {
-    "id": "nil-dec8-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVlBNTBYWGZNQmpnYm9HaFRCb0pVMjR6M1poZm1EVDM1ckQtSjB4ajl4ODFEemlFd1ppcjJzbHhob21FWkhST25UU1JsU1Zad3RKVnd3dFNUZENNNFNyR055R0pESk9KZ3BUcmpya0poX21xWUNVeHhMcG80Wkk0MGZVeklpYTFTZGFMSUhFUnlnRzE3OTdDQjlaM0Q1MDZJc29ERERNYzlOOTFRcXhUeXZXUzIzRElpcFJNOEpDOXHSAcYBQVVfeXFMTm5xamZrWVBNNFJRWk9wcTNNU3hucXhoLTZoM3Z1X2EybUpIREQ5U0xsZnlhMW5aTFVRYjNuT0hrMVhabThHc0c5RGpxUm1fblBNSkIzZ1hJYzlnejJLXzkxakZ6dlBNSW5SQkVCUjYtQ1NGRW05Qk5DY0VOR1NkZzNRZGFHcWlMaEx5WC1xTWs0OWdJYXc2RXY2V2gwQTlaN3lXOFpiNE1EMktiRXV4VlZmdUd0WTZTS0dxaDBhT0xCRFcwWUdR?oc=5",
-    "title": "Two-Way Midi-Bus Traffic Begins on Ooty National Highway",
-    "title_ta": "",
-    "summary": "Two-Way Midi-Bus Traffic Begins on Ooty National Highway",
-    "summary_ta": "",
-    "date": "December 8, 2026"
   }
 ]
