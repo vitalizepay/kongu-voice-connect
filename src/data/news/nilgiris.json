@@ -1,8 +1,20 @@
 [
   {
-    "id": "nil-dec13-004",
+    "id": "nil-dec17-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWXBXS3YyNGpqd2lBVVFWcGpnUmVjNkVQMV9DT2ZmdDdKTWMxWkszQnU3WVhJdWJjdUlHeml1dGY2bnhqa2ZkX3hwcjUtZFRIVnBzM1UzcFQxQmt0UnN5UHAyU1JtR2hWMmRGMTk3bDZrbjR5c0lYRWtvZi1DX3U1V0tIZmNIVV9NY1dBV2swcW5UNUhIVTlGZGw4dnppUFp2NnIzRHdLQ0xydjN6YThPRlZmRnJwUHRVWXpQWE9KN0RZZF9u0gHLAUFVX3lxTE5PUVg4YURZVzg3Qzc3X0czX1k5UEtmanJGbk1kS2lWdV9hdEFxVDB4WXItUzRsRzNVUnFrcVVPZ2RmblFZSFktMTczVGxrTUFSTWJwRWNfM1VDWlZDc0k1M1RzN05nUXpRN2hVSmUtSk1rb3FURk04eWlsdnRvbFB2Sk14Q3lvQ29xX29JUjB6TjQ1UnQxS25OOGJCMkg5b01Cd1Q0ZmRFTnBqcGotMG5UZWtSTUtRM2lZYkdDX3p5S3BRamFXaEtXR3Q4?oc=5",
+    "title": "Arrangements underway for Tamil Nadu CM Vijay’s Ooty visit",
+    "title_ta": "",
+    "summary": "Arrangements underway for Tamil Nadu CM Vijay’s Ooty visit",
+    "summary_ta": "",
+    "date": "December 17, 2026"
+  },
+  {
+    "id": "nil-dec13-004",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9adjJKSkMzNnl5VUZoMG1CZGRSbVYwbzc4YUhDQ0szQjVNbjZyT2pEMlk0dmdYeWxnUXhyWFAwdDdIbFM3LURLTC1wUEVUQXhGaEl3OV9GRkdWbk45V3lrRnR5QmNfMXZheEVlaHF2eWN6V004N1AxbkNB?oc=5",
     "title": "Tribal Food and Nutrition Security in Focus as National Tribal Food Festival Concludes in Ooty",
@@ -128,18 +140,6 @@
     "title": "Tea, Eucalyptus, and Stillness: How Sterling Ooty Brings the Nilgiris into the Spa",
     "title_ta": "",
     "summary": "Tea, Eucalyptus, and Stillness: How Sterling Ooty Brings the Nilgiris into the Spa",
-    "summary_ta": "",
-    "date": "December 11, 2026"
-  },
-  {
-    "id": "nil-dec11-004",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1SkdNUFNyMzk1Y3BxQ3F3VVFYbTMtQ1pnbXE4RmpkTW9YNmtLcnVSZmFIOVNpMHRTNmE0REEtLWV0Ny1LVGswS0Z1MVg4Y3ZCenZoNEhha2pBYnVzc3dPQU5KQ2V1Nm9KODhRYTl4Z2c2ME4tUmJLMFljckY?oc=5",
-    "title": "National Tribal Food Festival to Be Held in Ooty",
-    "title_ta": "",
-    "summary": "National Tribal Food Festival to Be Held in Ooty",
     "summary_ta": "",
     "date": "December 11, 2026"
   }
