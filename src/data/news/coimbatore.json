@@ -1,8 +1,32 @@
 [
   {
-    "id": "coi-dec17-001",
+    "id": "coi-dec14-005",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb0VuTk1JczA0OFJjSzlVMXdsRG5SWGRKVWx4OWkyZWFBUU9LSkYxOGtUTHJpVmh3T1RZaEJyQjBCMnFtbC1wRXhNYmVkZTJRX3NXb1BKR2k2LW9Pdl9sVUQ0NHhDVlFwRlp3cUxBc0tvYkNRaFVFTzNFTlFvNEFqTzBUWWlNbWNHa19leDBMVjBqR1RTTnF5Y2lCbVIwOWE0OTEweVktSzUzLWdvNlVaWFB3UHBVV0pBV2hiVURBYUdPS0xSeF9B0gHMAUFVX3lxTE9GUXVYa0twSUNIbFlyalIwTUtuclkwUVhCNUNlMFhyWnFlYkU0LV9PU0dReHVOOGlfRU12eEZlX25sRjU2dGsxWFkyZnlsWlhUYUs3RkxoRlpoQ3JQblNGV0x3VUJleGlxTUhJTmpXN1ZteTEwRlA4WWZuYWx6U2xZcllGeE12cWF4eFVXU3MwT2NiMnNseS1hcUd6QnFwZmZxYm5wNjJfcTB6S3V1aVV2NWc1ZHNWVEd5aGt0cklvM1M4TllXYUZfUVV1cw?oc=5",
+    "title": "It’s time for Tamil Nadu temple elephants to unwind",
+    "title_ta": "",
+    "summary": "It’s time for Tamil Nadu temple elephants to unwind",
+    "summary_ta": "",
+    "date": "December 14, 2026"
+  },
+  {
+    "id": "coi-dec14-006",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPMEZwRlhOUV9oMzJuanN5Q2JXbGNMaGI5Y2tlUmxYSks2cEp1T29FMHc4TkNHcjdockx1U1BWRU5vcFlqSm1OMDBkTlRiZEI1emhud2JYWndRUXhhTzFNUnE1Zi02WnBuVjdnRUdJV3gyN2hJOTYxR1ZBNDV0RW1nT2h5cEZJTVlWYXZpcUVHem1GTTdUWUxodFRvNUhvLUhpVzNyZGEzTmNZOFItLXRBSlZzbV83a2J6ak5icVdRc0hmazFUd0IzYy1aQm1IVllZWnIzVzRobTVIdHBXTnZzLVhPX2ZUTFNwTXJ6ZVpXSXNfbmpNMlBXREw2dU9SSFBxV1c0MzFRRnYyYmdfaFExLXU4aG9PTHdlUFpFd2hvM0jSAaYCQVVfeXFMT3kwVE9fZ3VncENuZXFURlZDTERuV1U4UmRDRDJEQlBUczBoa0xNX21MOVJxM2lfZjBsMU1nSzlxWlhXNU1CQ3FBTmxtbFNmdk53c0VadmJ3UnFTdUZIbTg5dHA3ZDZkbFQyNFNjNGZYeWF6R3JabWlabVJkRVV0STlWa3pDTnVleTdEWXZsakZyT2tneVZZd0tqQXpjRDlrRW9YZWJWX0Zvd2ZRN3N0NGtkVWZJdXM0bl9JMjNOSERkOG5pZmhzdTBucHg3U0NXZ2dLcDR2bkFSaFF1eHFOX0NVSlp1NllLaVR4MkhxbVRrSGs0RmRJa3FadjdPNzFvZG94bms4emNJMEtzUkM5cG9PNFJUVk1XcDhNaU0tY2YwY2Ezd3BR?oc=5",
+    "title": "Ramee Group of Hotels strengthens its India presence with Coimbatore launch, advancing its expansion",
+    "title_ta": "",
+    "summary": "Ramee Group of Hotels strengthens its India presence with Coimbatore launch, advancing its expansion",
+    "summary_ta": "",
+    "date": "December 14, 2026"
+  },
+  {
+    "id": "coi-dec17-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSWxYcXowTXNIVU9yZm9YaGN4cTk5UG14c0Z2Uk4tT2ZQWmE3Tnk1eHRZRG55bnhKWC1yRmEzbFczdGxKWEp6OVpvc1dFb3dkX1dZYnJ0WEs1Nm55R2FZZHVNbV94cklDeWNHeGEwUlFkQTJ2b19UYzN3MmtRZDhjTkUxT2M4SEhtMTljSG5yVExhcjlsQzkxYW5YdEvSAaIBQVVfeXFMTWNBZ3lEWjFoNmJQSDUzcTUwRmFGUmMtRmxVY2x3VjFDRU04bFdic0ZQM05xT3JXbmthczJscjZrbmI5V3JORmZwTTg3LXBtREhDaVphSnBLd2RwMFNMLU83MDRuNnduTFFCdVBlTmVyZTB5OEV5eGZ3V2QxVDNRcUZIZDFzbEZGaFZVRTFrcHFEajBsbXcwX3FCb3F5Z3BSUC13?oc=5",
     "title": "Tamil Nadu may see rain in Nilgiris, Coimbatore today | Tap to know more | Inshorts",
@@ -118,29 +142,5 @@
     "summary": "Coimbatore Nationals to make cycling history with both highway carriageways in use",
     "summary_ta": "",
     "date": "December 15, 2026"
-  },
-  {
-    "id": "coi-dec15-006",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53TFpDbzhWWVMtV2dDSWRsQlhhZTRMTXlnUy1HYWJYODMtUklrc2xEV1J1TlJsUHhzeGZoS082aW4wMkxad0dPUy1oVThjbWNqMmxvS0ktdFRhMlJVSFdQMGFPMWs?oc=5",
-    "title": "Ramee Group Enters Coimbatore with New Hotel Launch",
-    "title_ta": "",
-    "summary": "Ramee Group Enters Coimbatore with New Hotel Launch",
-    "summary_ta": "",
-    "date": "December 15, 2026"
-  },
-  {
-    "id": "coi-dec14-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdk9HZ3JCUlExcjA0LTJjWEFVU0tlYkNCRGJ0RDNhUFgxUVNUVS1vYUd6Nl9ZSWROVzUzNjZBTXhJVkNRTHoza0NrOVBaUHdKcGJzNWt0X1lUYUh5UXQwTTZBMU10ZnhpLUZRNVhwd1RKYVhQc0taRW5nWVdZVm5MbkxhdW83SkFFc2EwQkFDY0k0b3loOUVDUU1XLVZsRGNzVUJpZlRycF9TUDNJTExBaUttUEd2MjF6aE93b3A2V21ONy1Hemk4Vm8ycDE0OWhuRFpzYzRuQkdPYWZUc0E?oc=5",
-    "title": "Apollo Hospitals Acquires 3.25 Acres in Coimbatore for ₹172.25 Crore to Build a Proposed 500-Bed Hos",
-    "title_ta": "",
-    "summary": "Apollo Hospitals Acquires 3.25 Acres in Coimbatore for ₹172.25 Crore to Build a Proposed 500-Bed Hos",
-    "summary_ta": "",
-    "date": "December 14, 2026"
   }
 ]
