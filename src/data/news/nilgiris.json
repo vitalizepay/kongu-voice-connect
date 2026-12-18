@@ -1,8 +1,32 @@
 [
   {
-    "id": "nil-dec17-001",
+    "id": "nil-dec18-003",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSVpuWW5HTmdQRXp4cDhkSmtLTU5IMm11emlEYnFsQUhJTk1CLVdjbEJzMHNyc0d4a1Fmbk5SQUsybEc3MHItMFlXbDlOdDRWMVFtX3dJaWFhVU44Rk1BaWxGRDFWeEhybEJQUURGX0d0VlVSLXFidkN0eDU5U2pSRlhnemRfUTh5bHQzR3pIVnFBUmZLX0RXMERmRzRhZnk1OE9wVU9mSmsxcHFxYnhvQXFYaTZkdEpPeVIzeTFZX3JRVG5jbktUMlY0U3Nfck1USEl4dGJxbnRhdTlFZk9QNmpncm7SAeQBQVVfeXFMTUlablluR05nUEV6eHA4ZEprS01OSDJtdXppRGJxbEFISU5NQi1XY2xCczBzcnNHeGtRZm5OUkFLMmxHNzByLTBZV2w5TnQ0VjFRbV93SWlhYVVOOEZNQWlsRkQxVnhIcmxCUFFERl9HdFZVUi1xYnZDdHg1OVNqUkZYZ3pkX1E4eWx0M0d6SFZxQVJmS19EVzBEZkc0YWZ5NThPcFVPZkprMXBxcWJ4b0FxWGk2ZHRKT3lSM3kxWV9yUVRuY25LVDJWNFNzX3JNVEhJeHRicW50YXU5RWZPUDZqZ3Ju?oc=5",
+    "title": "Great Indian Crossroads: Nilgiris tea growers look to Punjabs farm model for survival",
+    "title_ta": "",
+    "summary": "Great Indian Crossroads: Nilgiris tea growers look to Punjabs farm model for survival",
+    "summary_ta": "",
+    "date": "December 18, 2026"
+  },
+  {
+    "id": "nil-dec18-005",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45SExqM2lKdEVmSmhYS1RVQXkyRTRlanFFaWpqTUxzbkd3VF84SUtQcWM1VnJHLVZhVVp3?oc=5",
+    "title": "Ooty projects: Tamil Nadu CM Vijay's ₹112 crore visit planned",
+    "title_ta": "",
+    "summary": "Ooty projects: Tamil Nadu CM Vijay's ₹112 crore visit planned",
+    "summary_ta": "",
+    "date": "December 18, 2026"
+  },
+  {
+    "id": "nil-dec17-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWXBXS3YyNGpqd2lBVVFWcGpnUmVjNkVQMV9DT2ZmdDdKTWMxWkszQnU3WVhJdWJjdUlHeml1dGY2bnhqa2ZkX3hwcjUtZFRIVnBzM1UzcFQxQmt0UnN5UHAyU1JtR2hWMmRGMTk3bDZrbjR5c0lYRWtvZi1DX3U1V0tIZmNIVV9NY1dBV2swcW5UNUhIVTlGZGw4dnppUFp2NnIzRHdLQ0xydjN6YThPRlZmRnJwUHRVWXpQWE9KN0RZZF9u0gHLAUFVX3lxTE5PUVg4YURZVzg3Qzc3X0czX1k5UEtmanJGbk1kS2lWdV9hdEFxVDB4WXItUzRsRzNVUnFrcVVPZ2RmblFZSFktMTczVGxrTUFSTWJwRWNfM1VDWlZDc0k1M1RzN05nUXpRN2hVSmUtSk1rb3FURk04eWlsdnRvbFB2Sk14Q3lvQ29xX29JUjB6TjQ1UnQxS25OOGJCMkg5b01Cd1Q0ZmRFTnBqcGotMG5UZWtSTUtRM2lZYkdDX3p5S3BRamFXaEtXR3Q4?oc=5",
     "title": "Arrangements underway for Tamil Nadu CM Vijay’s Ooty visit",
@@ -46,18 +70,6 @@
     "summary": "Tamil Nadu CM’s Visit Looms as Nilgiri Centre Demands Halt to Ooty Eco Park Works",
     "summary_ta": "",
     "date": "December 16, 2026"
-  },
-  {
-    "id": "nil-dec11-005",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc0xlQkQ4cmJYcVZKc3NsV2ZyN2JuU3ByS21pbGEyVXlJZkVTVDlTeEZ0b2MtUU5pcnRsWXFseXU0ZVBCMHJLd19xc0RONUItdWtORXVpMDR3RjdrYnkxLXJPRjJkTnQyMHBUY3Y2SThmVndtaXNXRjZLVTg1dUQ0YjVCcGltbE53Y3NVNm9tcEVHaERsU0VmbThMVEZiNHV2bGFtMXZxVmg?oc=5",
-    "title": "Ooty gears up for two-day National Tribal Food Festival",
-    "title_ta": "",
-    "summary": "Ooty gears up for two-day National Tribal Food Festival",
-    "summary_ta": "",
-    "date": "December 11, 2026"
   },
   {
     "id": "nil-dec12-003",
@@ -106,41 +118,5 @@
     "summary": "First-ever National Tribal Food Festival begins in Ooty, brings tribal culinary traditions across co",
     "summary_ta": "",
     "date": "December 12, 2026"
-  },
-  {
-    "id": "nil-dec11-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXIzak1tVXU0QktHS0RzOHVFcXBLcTNKc2JOQWVJZ3ZoeWIya29XSW1SeGpLM0ItZ3l1Y1hPd05qOHNUcTVmZTkxMHZKOXVZUEx6WDFhUGNqM2gyU3MyRDNyMUJ0MW9NelNWcHBGXzBMbnBwVVBBbVZiMmdxNDhycjlpTmV6a0hMQ3NjdVUybEdqU2hPQnpZZE95azN0UGJkMlRjbQ?oc=5",
-    "title": "National Tribal Food Festival to feature chefs from 24 states in Ooty",
-    "title_ta": "",
-    "summary": "National Tribal Food Festival to feature chefs from 24 states in Ooty",
-    "summary_ta": "",
-    "date": "December 11, 2026"
-  },
-  {
-    "id": "nil-dec11-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZlVhNzJZZU9pN1pMYWlUQkE1dkFHbXZDblI4YXQ4RjNpckstTkIxd0FSY3lKaFdBNUZBdWRhZFpDOERZLTVUcU5ra3I3S21oRnRRelExdlRPc3RTZVBSc0dNME1vLWxUTG5KWVlqNTFBS3FWMVJZWWRpbURKTjBYY1BzYWV6UC1aeFItUHBjYmZyN1pOZ2hjNGNaQnBPWTVJcWZickh0NHBXTEExUTZxSDFQNnZET090MjNWd0FCQjZVOGV6MUhhczUxSDVYZWFKNkRtMzlqMjBFZw?oc=5",
-    "title": "Ministry of Tribal Affairs to organise National Tribal Food Festival in Ooty on 12 and 13 December",
-    "title_ta": "",
-    "summary": "Ministry of Tribal Affairs to organise National Tribal Food Festival in Ooty on 12 and 13 December",
-    "summary_ta": "",
-    "date": "December 11, 2026"
-  },
-  {
-    "id": "nil-dec11-003",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXVPQUg0RmxBVFh6dzQ2elVrLU1FR3pZV1hGc0d4aHlHUjBuNy1MSkFfeVA2cVdva1d3SlQyTS1mcksxQXBuZzhRY2M2U1ZPUlMycDBrOVY0T1NMWmlGX2JrWU9wamdqQlUxXzBibTkxR3Nhamo3YVJKQ0VaWXRJZw?oc=5",
-    "title": "Tea, Eucalyptus, and Stillness: How Sterling Ooty Brings the Nilgiris into the Spa",
-    "title_ta": "",
-    "summary": "Tea, Eucalyptus, and Stillness: How Sterling Ooty Brings the Nilgiris into the Spa",
-    "summary_ta": "",
-    "date": "December 11, 2026"
   }
 ]
