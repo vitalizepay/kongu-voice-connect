@@ -1,8 +1,32 @@
 [
   {
-    "id": "sal-dec17-003",
+    "id": "sal-dec18-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zTFh3YzM2WEFubDJWTHlfOEx6alJES1AzMzh0LXpnTGpzNUp6SUp1Qk1XOUwtZFZxVUd5b1JvTEVnX1FSc1NoTW9yVUdrVTlNNTR3?oc=5",
+    "title": "Salem School Repainted After Controversy",
+    "title_ta": "",
+    "summary": "Salem School Repainted After Controversy",
+    "summary_ta": "",
+    "date": "December 18, 2026"
+  },
+  {
+    "id": "sal-dec18-005",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hLXB2TVBEVnBPTFRJZ25uX293VG9JZ0VlSXRXMFpDNVRsQ1JEZmFObS13MXl0S0daSk5HTWk3U3QwQzBOV3Ewd1BLUGM0bmY0QWRz?oc=5",
+    "title": "Salem School Probed Over TVK Colors",
+    "title_ta": "",
+    "summary": "Salem School Probed Over TVK Colors",
+    "summary_ta": "",
+    "date": "December 18, 2026"
+  },
+  {
+    "id": "sal-dec17-003",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeDVvRWFOb0J0SG9ocnhsbmZzVTZYVEpGWGc5UDZhcjhLcW92UDZ1NUc1SjltYTdGN2VUWmNmdGhWbE16dE1ua3FwVHUya3U4d0tDbU0tb1dGeEFDZmxxVTBGMmJBZU9EZ0VKNDNWUGpqOVpfcWlrenhxQjhqZkRHWkpCeENYZHlJZjE5U01GSDFqNDRZTFBIWEdfX0gzRWNjYXNTQW5hODJSdjVJdVJiSmFVeXhQVG1KMVJBQjJNZjdWX0dtbHZMTEVB0gHPAUFVX3lxTE16RTAxVC1OLXJVUXZuckp2dUl3S3Y4VjlVcW9FX2hwSld3TUdyLUZsblZOcXFGOVNMc1dWQzhDajZWNk1IVDRnOFlvZ0dlQ3RRODJyS19hdHY5SEZycHB3X0JFLWV1b2w3STRKVkcwVndqZUdxOW1sbmN0R2NEdlpMdVZtRWtYWGFNa05IWjlJYjc5YUhuR3UtdVh3bDJlZkZDcVl0LUtZeXc0OUd6LTFvZ0d6ZVA2LUlRZ3BTYmdmTU5xRC1OR2h1c3J5Q3RkTQ?oc=5",
     "title": "Salem head constable dies after being beaten up by two intoxicated men",
@@ -116,30 +140,6 @@
     "title": "TN: 15-year-old gang-raped after visiting neighbour to borrow TV remote in Salem",
     "title_ta": "",
     "summary": "TN: 15-year-old gang-raped after visiting neighbour to borrow TV remote in Salem",
-    "summary_ta": "",
-    "date": "December 12, 2026"
-  },
-  {
-    "id": "sal-dec12-004",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQZ3JPZEY1NHhIRzg1cmg4UVRZWmhFZy01UUx3X2hILXpIcHBlTDdBTjltY1dMTG9rTG1vNUNsZ2t4b21QaWNKUDVoYjhTUDlObW40V005RC03Sl9Lc2N5cldzV2FYRjlYVWJIaHMwZi00eG81R2N1Tm5tMERxT3BEVFNJcHV3NUpzbkVMNk40VzBZb0dVclpnZENvVDNhNVU5TjRpRHlEd25GVDVLT25Gc1pscDNFSmZudUFFbWdXX1FtWk1wUmxrT3pzbHNIemtWbFJlOHVmZGNjVVdxRjFENmZEdFlxT25FOHRLTnpQYTBGWUp1UGI1cEhJNEpia1ZHNWtYY2tDOUZIVkhpZ05YWGJEVjJ5cmg3TzdQOUV6SkxjVy1hN3Q4WnFQQ0fSAbICQVVfeXFMUFc4bDFITDdYRmhDcEdoOHZEN0swdHRvbU5BUVJKNlNNZDNYYmZ6c0NCWkxGYlN1dS1UMzJwYllqdEM4ZDY4eUNqWHlSTkZEX2xhMk1LNzlGNzBXYS1Od1BMQ00ybDNEbF9LQUJaaVFxbmVWUUc0ZTVld29DVEtIdFh6SUkwekMwRXFxVmNEZ2M5blF4MjlfeWE5OVI0ZXBPTm45cUFHeVVLUjlNVVdZeEtrMHNHSmtlaFhmVFN1RW5nNFE1Qkk1Uy1vNXpmWlRuY2oyRm1NY0RFMmZOMWRrdEY0dG1NejFhVm1WT0ZyZE9VWlNHNG5BRExCMnYyTXp0dzBuRHVZd2c1d05meEJiWEJ0U1EyN1ZLdlJ0eGlFeW1VUWMyU21meWtXd0VxNnU5TC1n?oc=5",
-    "title": "Anbumani Ramadoss seeks social media ban for children aged below 16, demands severe punishment for a",
-    "title_ta": "",
-    "summary": "Anbumani Ramadoss seeks social media ban for children aged below 16, demands severe punishment for a",
-    "summary_ta": "",
-    "date": "December 12, 2026"
-  },
-  {
-    "id": "sal-dec12-005",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPY2o0aElTRENzR1B3eTR1SGFmRkdaMmtyeDBRb0NESTgzZ21sVmNzNUMtYTIyemV0WV90bjVoYTgyZ3FJN3NzOFhRaDU5aGJ6bkdoVVJpelhYVFlabnR3NFVZWXo3VFNWTUwtZDl2YnFqMGFsUWtzY3d3aHVaQTN0R1NNclFmQzFvXzBKenBMVUdkYUR4akJ0STcyV1hnTDMzRTNzdlE3a3FJdmdMZUFOeTZzRzA1b05RY3M3Zzl1QlpiV21Fa1d6UHM2MUpHRVlncHFiaFdORXN0TkdpOXFEWmhKTkJhMDU1a0M00gHyAUFVX3lxTFA0MDdrNnNzUm1wb2ExYmZiRWJzZWRjY3dZb2FDMGZ2Y3N1bzd2T0NtQzBDRWMyTlpMblZrYXpOUHl3VEdJcDlVNHZlS3pxMGRDeFhfTmVIOEJqMHFFa01kUFRkaGpyNGR1dm1mV3hFT3hiODRXYmFqamlPekFTZWZMQ05UbDBBb0JRVE95eTB0a0o3UXg4dmpSdkNyS3p4RWtNM25XOFh1bjZ3azNKZ2FXbkFNb2lieWxJOF9tTk9VMHhnVzdQdV9uYXlMWFI0c0JTYkZnQVItWkVMa1JIM2Q3VDdtZUpHVlRVUWU0bUJaNDB3?oc=5",
-    "title": "Villagers oppose Railway’s Limited Use Subway work at Sarvai in Salem, demand ROB instead",
-    "title_ta": "",
-    "summary": "Villagers oppose Railway’s Limited Use Subway work at Sarvai in Salem, demand ROB instead",
     "summary_ta": "",
     "date": "December 12, 2026"
   }
