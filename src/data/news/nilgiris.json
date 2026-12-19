@@ -1,8 +1,20 @@
 [
   {
-    "id": "nil-dec18-001",
+    "id": "nil-dec18-003",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTGJYVjBxU1pWMzA2ejBjT1k2RVk4Tl9kbUNEbjU0N01lWXN2X0ZNaU5uTFlxRk9sVFRaclpfRDF4VFViVVFicHNWeFVnZ0tLQWtjSnVrdTdYSV9LSVUyaC1zN2VMc01DRXdPNHRzNEVoRFp6OVlkQ0RKSnNyaGFLYVM3WTJxVnBoakRyeTUwcWFxVkhlMXFCQ0syaUI3RmVEQVdwYXlQV0hib1Q4Z09tVWZJaGVNS0tXTl9JM0ZLTnVncHdGVG43X3hR0gHPAUFVX3lxTFB6SWVVVjZBNzRUMkdLUmRwOTRRdmVuZGpIREZ1U3hPdE5QTE9jN1BvZngxTXpBTkgxRGxLelE3R0RXbDhIMkhuRU9xTTljeWVMcE9ZZWtqdm8tek0wNThwNkZYNmFOd1prbDh1aGhKMF9MeWFiMWVHeFZIX21sY2NzdmxZU1ZZUnZRLWIyc1FwTTdOUmNReS1UNE1ueFRDTk9FM1dHOGdmd1RGbi1pb3pycUg1c0xGdzdSU09jcDg3a2U1NnRfU0RyZXVMRkM5dw?oc=5",
+    "title": "CM Vijay's Maiden Ooty Visit Marked by tribal Outreach, Roadshow, Emotional Moments",
+    "title_ta": "",
+    "summary": "CM Vijay's Maiden Ooty Visit Marked by tribal Outreach, Roadshow, Emotional Moments",
+    "summary_ta": "",
+    "date": "December 18, 2026"
+  },
+  {
+    "id": "nil-dec18-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTms1YkhHZnUyR0R0d25LdlV1dzEyZTVEeHY1el82VVdUcldUYmRXWFBVRTFHaW5zd2w5T1UyT2VOYk02TVJST0RvcENSaFFVaUdIWVZKR2ZwbzA1SjhhMUUtWk1LM2dCdG1HUE5CWjNSMHdpcVNzVnptcWlHY0VUbjhpTk1BSnlZQUNTNmZHR1VXQVZPNFR2UG1paGc2LU9Cd2ZYQ0JsSG5oenlzWWNhQ2ZzX0RmQmNhWkNBQmFsRktReXB2V1pMR2l1ei1mamZpak1wa0NLbGFDQWNCNUNN0gHkAUFVX3lxTE5raE9uSE4yY3ZLZV9ZTGQxYmNPY1pTdVIzbGhheDdmNHhvTV8wSUxsU0ttVndINS02MkpiOW8yNDB1S2RVR2lqYTJSamdGT3pnY0VTWGNfekRYM21QeDBkTHBnVjRnTlY4MmdaOUFHMERyOTZ3c0RhUXN5SmVWVFY5bVlyNE5nRFpLNWRESjdNMnllckZkeGgxM25KR0lrZ21EbGJhbVZPNzl1dlgwdVl3bm1YTTdFLVhsZGpLREVveTBvUEZheVl3WkRBSTB0SThidXE0Qm5lYldBNkQ5VGJpWUlwUg?oc=5",
     "title": "Tamil Nadu: Frost Covers Ooty Grasslands As Temperatures Drop; Tourists Flock To Nilgiris | Videos",
@@ -130,17 +142,5 @@
     "summary": "Tamil Nadu CM’s Visit Looms as Nilgiri Centre Demands Halt to Ooty Eco Park Works",
     "summary_ta": "",
     "date": "December 16, 2026"
-  },
-  {
-    "id": "nil-dec12-003",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUUQ5cWM2VVczNTR2VjN1U2RQeFRjd1ctZ2tpdklld1A2akF4SnViNTZEb003OWFHQVF6QUhTQUV1OEdDNFZqWHFWRUhQSFQ2SDRHeUgwRjFZcnJTbmtfeURXZjFqS2R4SFFtVHNqM2pkRGxoUng1S3U5MUpsZFhrUGRycDk4bUpZRWVKbXhvRDhNcG9WbXhEWklMbXlfWE54ZzRpSWhtMmc2UmREVW53d3EwQUMtb1Ztblpla1p0VDFGQ2JSd1lxR3Fod3RDdVQ5d0HSAdcBQVVfeXFMUDlsak52Z01VYWFmaGlESFpHYmJqcmZtb2ZFSVFoSHoyUXo1Z2ViUnlSODYxdDE4Q2RheVdfNEVXeGpHaWVQUlNOdFhuRWFiTl9JTVFudzNzamxNQ1ljanBfMkJ3WU9lR2VpeUFRN29EX1FWRGZJVmVNeTFTeExmdWZlc2VzUnhDNFhCeVNUeFB0MHBfcW0yUGtfRk1UdFpSZEJOMG9TVG5VUW5YbGlGYlp3QlgzOTB0SnFNSDNzSjRtQnY5RFhHcUdKRDJYdzc5eWprd2p3RUk?oc=5",
-    "title": "India’s First National Tribal Food Festival Opens In Ooty, Showcases Indigenous Culinary Heritage",
-    "title_ta": "",
-    "summary": "India’s First National Tribal Food Festival Opens In Ooty, Showcases Indigenous Culinary Heritage",
-    "summary_ta": "",
-    "date": "December 12, 2026"
   }
 ]
