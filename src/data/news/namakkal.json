@@ -1,8 +1,20 @@
 [
   {
-    "id": "nam-dec14-002",
+    "id": "nam-dec19-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTaGhrU0g3V3hYQW05LUpRUV8zYTJDSDQwWUJjRTlsVW9zTDMtVWVYV2RTbGFtZGpjX0FWdnRaU1dzS0loSTNCTVdzT3lKSmNQdWY0?oc=5",
+    "title": "Egg Prices Rise In Namakkal",
+    "title_ta": "",
+    "summary": "Egg Prices Rise In Namakkal",
+    "summary_ta": "",
+    "date": "December 19, 2026"
+  },
+  {
+    "id": "nam-dec14-002",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMlQxa0lrekVKMVkxblppVVFQTUhNLTlKc2FiblBhWjQxZVRGRWdQMWJLcnIyaTd2dGs4WVppdGp1SFlpc3VuRXpsMWNFamp0YThKNzdfT0pNSWl6VFNkSW9Dc2E2Y2hpcTNLYzU2bGNXRWFVQTNzUGhBOWVjWlYtdGRBUml0eWpvcGlBdnZkR1dfUlNBZ0xIRVhuZDN6SEpkOU9zaVY2TDBMejBXVU45dlZJbERQeDRuSllZUmNVb0wyZGx0bGFVYkJqVdIB2AFBVV95cUxQYkhTc0I2LTZHWk9YLWtybF85RzluYXBEMDIwR196Z0NjeEI3VkFFMHkxQVNMUWkzSzhYcW1adUVEVHEwb1lmTGJnV05ySkQ1cWZMaXhLZjliX0V2ZXM5dzZuN3BvWnY0MlFCbkFlZGJNR0hHTHpmdm05NWVFLWN2Z0E0UEdwMXZ2M3ZFdDdqUUlFWUMtWFppQVhjb1NjUnEwRGZNOFE5T1I4OGRxSXNoRnl5cnZIY2R6TVlObmRYZ3l2Nk9sYmVxN2FydGFUaU04bWNZWS1IRlE?oc=5",
     "title": "Egg prices in Namakkal likely to rise amid North India cold wave, Christmas and New Year demand",
