@@ -1,8 +1,20 @@
 [
   {
-    "id": "ero-dec19-001",
+    "id": "ero-dec20-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSTExTWxmbmtma1MzNHJOS0RHRkpOSjY5OGNORWxOcjNDb0lsQ0I0Tko4Q3IwQUd0ZW1nR3daTkFtZHpTdkZXdVhvTEFtTUxJZ2tXQ3BKc19ET0xqN2RTemlrT3pDMG8yR1kzRFVTQVBQWURZY3VudnNZeTlxRGNCVjlHbzFJX1FYNjctLXBKdWthWTVDZmtDbW42ZHc4UURNb2hmZmJOd2xrZUNKNzBSNTln?oc=5",
+    "title": "Tamil Nadu MP seeks permanent closure of Erode ethanol plant over pollution concerns",
+    "title_ta": "",
+    "summary": "Tamil Nadu MP seeks permanent closure of Erode ethanol plant over pollution concerns",
+    "summary_ta": "",
+    "date": "December 20, 2026"
+  },
+  {
+    "id": "ero-dec19-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU0hBanJ6NkdqNXBTVGtYOF9jNkFqWVhTaVlrbW9lZDdXUE80S3BWeVh6WDR5VVhIdFE5OC1NZU5mWFFwOGJPajAxZHN4QWpUU3k0N2RPVmcxczFibmxwdmd0Y0xwNm14cHNqS0ZtQ1VraUxVWk1tSXhZM2pMRG4xaDQtLU5CSWVoUHkwU3VKeXJkLUZzTVpLUndXTEFMOVFqcUxra3kydnFhWkxGMUJKRGRpa3NqOV9IaTRyTHBPUzRUN3lFSURJRXg3TXFJdDJHUWhMZHR4RlRpcXdISnQ5bEhCOVc0eThs0gHvAUFVX3lxTE4xQTlUT0JMVDE1ZXZtbkVETVhuQW12TUJMNVZXMHlWYnI2X1MwdEhHSWU5WGlCLURvWFp5M0N6d291emYwMEVOWUY5UnhnMG5HaW9QdVlCWVcwZW5GNS1USzF6VnEzMDhwM3NDTElFd3hldXRkS2RzM2hpYmJDMEZTM1RPRG4zRGpNQXpVZ0Iwd2N5ZnFqZXd2aHR0dF96ejVJV21BOFhIbGVXV1A5M3laeVJmcC1BZjU4RjZWWkFUR2hYbEhGbVJSNl8zcnVHZGIzN0U4VmNJY0RrVU93WTdFcXJLWmEzOGNxOFZWNDdj?oc=5",
     "title": "MP seeks immediate closure of ethanol plant in Erode district over pollution concerns",

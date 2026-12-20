@@ -1,8 +1,20 @@
 [
   {
-    "id": "coi-dec19-001",
+    "id": "coi-dec20-003",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMlNHZ29jNVpFODhfNjN5bDdWdjRaTFEyQWpvU1dZMEQzTXpiQ29VN0paMGRuUGl4Y1A0TXBjRHpPYkJZS0FrUUVzOVExd0dJSXdNMGJiajJzX3BuaVBFOHU2dzBEZ0xxQ19TNnpJNWQ5UXRkaTAxdjlpRkdPUDZKUFp2WnYtbncwRlV6eGFoM1c1bDZOV0x5d0tGYVlXOVM1UEFyd2F4cXY?oc=5",
+    "title": "National road cycling championships set for Coimbatore after 37 years",
+    "title_ta": "",
+    "summary": "National road cycling championships set for Coimbatore after 37 years",
+    "summary_ta": "",
+    "date": "December 20, 2026"
+  },
+  {
+    "id": "coi-dec19-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNX2RrQS1pOFVpMEttbDRCYklBNktuZnhKTXdMem9pSEJwTnNlVFRGT05vaHBkSmtNQ2I1Qkh1NGVNRUxWZU44N1lleG5KSHFKV3R5TzUwbDE0VXRxZTZJMnpUVmFJTVpGZUllZEVRbEV1Z0ZGZlVKRkc1S2hMOXc5MXhZZVk2Vm1UdVh5dU9jODV5al91V1NJU1VObXV5YzYxVVVJdUl5VU9XN0Z4c05YRVZBYVVwWWh3UkpSSC1vWnBDNDllSHVfWmhFZExGeW1VN1FCQnhCS2Z6TExOZmRPNnZIN096UFhoemltd3V1eWo3N2p3Z1Q40gH8AUFVX3lxTFBhV2c3N3dHQzVYVkxZTjZvcTFmS1RZeWxHWG84SDllc2hhaEhXSEpZZ3ZrRHhQdXNUVjllOTRMY1lOd0QydmdZaTB0YS1WR19TT3F1d3FYbzZNeEU0NERNWHFCdDRWa3VVMEhGaGtDcV9tRHFvOXN5em9WOE5kUFZsNWdMUlE0NDlnNE5BeHA2bFZ1ZFJ1Nl96T0ZEWjQ5VVBydUZzZlhZd3VRcGpjbHd0cktMd0xmVTZnNTZXdGNHTWRvY2pla2tfSlFKYkswRTlXR0pTNThmNjNPOU14Y3dFZUNCNWRxa3NIZG9HN3dLbDhoZXBxUlJfNU5jcg?oc=5",
     "title": "Tamil Nadu sanctions ₹80 crore to revive Coimbatore's Vellalore integrated bus terminus",
@@ -128,18 +140,6 @@
     "title": "Ramee group expands Tamil Nadu Presence with new hotel in Coimbatore",
     "title_ta": "",
     "summary": "Ramee group expands Tamil Nadu Presence with new hotel in Coimbatore",
-    "summary_ta": "",
-    "date": "December 14, 2026"
-  },
-  {
-    "id": "coi-dec14-006",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04ZUJNZmlwRURTVnlrbHFCRFB2ZzlUZTk1a3l3VlRRTzA0SWNQaVJJYmtVdmpWYVcyTlZMQVlIOFZkNHd1Nmc5bjJXeXRWTWctS0Fz?oc=5",
-    "title": "Madras High Court Slams Coimbatore Library Procurement Scandal",
-    "title_ta": "",
-    "summary": "Madras High Court Slams Coimbatore Library Procurement Scandal",
     "summary_ta": "",
     "date": "December 14, 2026"
   }

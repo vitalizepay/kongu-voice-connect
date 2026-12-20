@@ -1,8 +1,20 @@
 [
   {
-    "id": "nam-dec19-001",
+    "id": "nam-dec16-002",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mR3E1WFZCRm5DRUpIY21UT2hjX01QeU1ObGo2RjN2bkhKcnNnTnBtakI2VmxBc2xMUEFpNG5JRkg4MjhkQkFZbDByUE9FT21YbHpr?oc=5",
+    "title": "Namakkal Egg Prices Rise Again",
+    "title_ta": "",
+    "summary": "Namakkal Egg Prices Rise Again",
+    "summary_ta": "",
+    "date": "December 16, 2026"
+  },
+  {
+    "id": "nam-dec19-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTaGhrU0g3V3hYQW05LUpRUV8zYTJDSDQwWUJjRTlsVW9zTDMtVWVYV2RTbGFtZGpjX0FWdnRaU1dzS0loSTNCTVdzT3lKSmNQdWY0?oc=5",
     "title": "Egg Prices Rise In Namakkal",
