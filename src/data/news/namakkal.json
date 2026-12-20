@@ -1,8 +1,20 @@
 [
   {
-    "id": "nam-dec16-002",
+    "id": "nam-dec20-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WYjBZNmktdXJMSExvS0w1ZUp4SExXWmZsVFNrLWotbjlXYlJBR01zcDFvZm05Qk9zWGk1aTVCa0N6ZnZyd0lJbTRnMVAteXdqaXdJ?oc=5",
+    "title": "National Egg Coordination Committee raises procurement price in Namakkal by 10 paise to 6.25 rupees ",
+    "title_ta": "",
+    "summary": "National Egg Coordination Committee raises procurement price in Namakkal by 10 paise to 6.25 rupees ",
+    "summary_ta": "",
+    "date": "December 20, 2026"
+  },
+  {
+    "id": "nam-dec16-002",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mR3E1WFZCRm5DRUpIY21UT2hjX01QeU1ObGo2RjN2bkhKcnNnTnBtakI2VmxBc2xMUEFpNG5JRkg4MjhkQkFZbDByUE9FT21YbHpr?oc=5",
     "title": "Namakkal Egg Prices Rise Again",
