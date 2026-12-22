@@ -1,8 +1,20 @@
 [
   {
-    "id": "ero-dec20-001",
+    "id": "ero-dec18-004",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFZDdlctN01vQkZrOWxReWU3WEc1LUVuaU1jQnA0UWdvWURtLXA4UjRkdWg1d2VvY2JfTVJnWnp1N3ctRzVvbkNCQTl4TXhvdVZBUGJBbHJuUFhpbG5jR3RQMDlfa2ZGMmR4eERIcWJpejJaTl93SU1OVUcxQTVFdjY5NmdoRW8xSEJ4R1Rra25NUzVXWklFQWpESm16T20zWC1ZONIBqwFBVV95cUxQdklaNWFwc1JLVE9GQTItcHp4NGlRelJONXpESW9iTVItRUV6VXFRQUpsWVZNSHhrRE10d2xqNTlGbWNiX2s0eUV6RXhjUWhFRENSZlh3UlQ0TVhnTkFic2hTbmV6RzdoOWt1bVoyTC1QWFhwVEhWRHJqMkxIRUZUX2FCdU0wR01jMVFsc1hXQjJiNjJhRU94VXlLWXd2Nkpubm1idmlFT2ZEbjA?oc=5",
+    "title": "Collector inspects TNCSC rice mill",
+    "title_ta": "",
+    "summary": "Collector inspects TNCSC rice mill",
+    "summary_ta": "",
+    "date": "December 18, 2026"
+  },
+  {
+    "id": "ero-dec20-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSTExTWxmbmtma1MzNHJOS0RHRkpOSjY5OGNORWxOcjNDb0lsQ0I0Tko4Q3IwQUd0ZW1nR3daTkFtZHpTdkZXdVhvTEFtTUxJZ2tXQ3BKc19ET0xqN2RTemlrT3pDMG8yR1kzRFVTQVBQWURZY3VudnNZeTlxRGNCVjlHbzFJX1FYNjctLXBKdWthWTVDZmtDbW42ZHc4UURNb2hmZmJOd2xrZUNKNzBSNTln?oc=5",
     "title": "Tamil Nadu MP seeks permanent closure of Erode ethanol plant over pollution concerns",
@@ -70,41 +82,5 @@
     "summary": "Subsidy announced for modernisation of powerlooms in Erode district",
     "summary_ta": "",
     "date": "December 16, 2026"
-  },
-  {
-    "id": "ero-dec15-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZzE1djI4U2o0VHVkTUlyOFVyaVkxVlVWcnhsUnl1aE1WdTNzV1g5ejkzNTNNQW5sOXdWZzN5TUdqMGN1MmhUamc0TXNEQ1V4eEUzWFpNc3lEMzNNZ1ZFRk9WUDBud1NLMHJqdURzeW5IbFFkTkVIN1ZvRVA3ZUJ2c19OdERyY0NpdVBKWm1sNWpYYU1EQVUxZ1U1aG1JMlZ3UEQtVFpmdjJzZ3lmZ1pObzF6dHnSAcIBQVVfeXFMT242WDVuNW9vaUp1SnN3eWZ3dmNNSW5PUzdEWUdTMVBlTExwRmtJQndUTGUxY2pibkZxd2JGeXJ1dkpTMDBCZEo2SnE1UHdNcWRyeWpIczZUa0NHM1hUV0FsSlBTX0ttV1V1VzBYS2NMYVFPaXliU29mYUlLeVRjVHVJVHpRR0RuNzB2aFYtMDh3OFpsVGp3UjBfUzJrOGM2alJ0LXROVnBMZW1DRDdLUFA0YjM1QmZHUXZTaF9jWENZclE?oc=5",
-    "title": "Water released from Bhavanisagar dam to irrigate 1.03 lakh acres in Tamil Nadu",
-    "title_ta": "",
-    "summary": "Water released from Bhavanisagar dam to irrigate 1.03 lakh acres in Tamil Nadu",
-    "summary_ta": "",
-    "date": "December 15, 2026"
-  },
-  {
-    "id": "ero-dec15-003",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORk1UdGwwZ19fZkhxQXVfb0ZjdGFZYjY4SjJKMUVJekl2cmZaek9xZHFxRVJPeDFueWR0TzlfcmRoNmdzcmRpY1BIbGdEOWNiZGVwY3h4cnAzV0FfSDh1aEhyVkxLc1kyZHpVMDdyMjAwZ05haC0tTWl3ckFtQVpfb0xvbjJ6ZE03OXhMMDVwQ01WaXhjaTJDTDJuWVpyRy1jbzRtYkFabHdTZzVYUmJoVzdhZEgxQUdYRXJ4UlR3RG1RNElkcE9pWFNYdkM1LWo5VWQ4ajVOY2pkWkRwOVFXdzd1WGdxRkkzdVJYYUtuTkVhV0RxWkHSAfsBQVVfeXFMTm9VUzV2bWdkYk9vY29STG9adXU4STFyRE1mRXBRSUtCdng5WmRoNThJeUtSaHRCSEdzTC1qYjZmWk1QeGVtenZNSWlJbHhaTEdMdWVMTjFMeEt4dXZXb05HUXlIOTRDQWhCNnU2c0x6WGNKMnZRdlF6Nk5VTV9pQ250UTNzbGp0d0hrbGx1NVpJc1V0LVo4Y3VFbHRHdk55aU1GTmQ0dWVfTnVRU3hTMDFYMUFySXVMb20wQ20zQmNmN0NLMjREcXJ4aDF5M1FjcnNpeFJrdlJ1OWtCWHdmSEwxaHRUSXYzb1lDanJBWXVNbXNsUXN6cThheTA?oc=5",
-    "title": "Water released from Bhavanisagar dam for second season punsai irrigation in Erode district",
-    "title_ta": "",
-    "summary": "Water released from Bhavanisagar dam for second season punsai irrigation in Erode district",
-    "summary_ta": "",
-    "date": "December 15, 2026"
-  },
-  {
-    "id": "ero-dec14-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTWdINTJCQ3hZeDNheDhwN0E2XzlJWVVMSXhLWkluOXBrV0ZBM21OWjRsT09hRXhjc2xlbHVkQlBHUlRlWlVtcGNLMExBZW5kM2pBOV83Q3hQN1p1UGRlOVMyRVFVVVN2OS1oaFpFdFhBQVE2cl9xdVZnWFJPOE9SRGtDeWtmaG91R3h1OEJCbHRfazFEemUwZlduTGppOXZPYkpaSWFSZXhVZ2YyNUhpNVhZb1IwNHNLeXE4MDBzRjRwMnBqZzRFbjlfWVducGxPWm5uMWZTRXp0b1V0SkVn0gHmAUFVX3lxTE1VMEhlQkl3eVFfcEN6dUlCZ0NyQjA5Zi0ya3E0eEgwZTZJcDl5bUwzb2dHOFZBdXBHbkhUMk5xYWI2cDhXZk1NMkJ5RlRpNEFrU0lFV29iZVB2LXUwZmxGbC1zME5QYTE2VTRMRnNOWlNIODhJYXNBS2dmOENiZGVuQU81UEpiM19BRHp6SVRXSFRLYTY2Y21KOU5yeWdZTVlDeFprVERFNjAtbUZLNEIxWFA0VTdQWWtmOEFNbU9xc3RfcVJUTkc3alIyN1I0cVFyVWxORmJBdWJmaWtEMEdzWXNlVWV3?oc=5",
-    "title": "Persons with disabilities in Erode seek increase in monthly assistance to ₹6,000",
-    "title_ta": "",
-    "summary": "Persons with disabilities in Erode seek increase in monthly assistance to ₹6,000",
-    "summary_ta": "",
-    "date": "December 14, 2026"
   }
 ]
