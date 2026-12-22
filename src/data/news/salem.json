@@ -1,8 +1,20 @@
 [
   {
-    "id": "sal-dec19-001",
+    "id": "sal-dec22-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbGZZR1h2WnIzc19xUHd0SkhfSEc0T3k3Z012anB4RFlSZ0RJQzBZSlNUdkZKcmlNTk8zS3FCYjhVbXJOTTluUFpwSHNKdTB4Wm9uOGlSS3o0SEpFUG1Yb3lTOVdMb2c5ZUt1MHlwWXEyanZ2bFNjWU16c3ZXX3RhRm9zbjdpN3hNZzdaQjdveXZPVUlVcVJfQ3AyVHAtczRuODRZTC13c3pJdzBqUEdpMGk0MjJhLXl4ZHlHRmRncFg0OVBIUGJPQ0EwblRTblFLbWNVdmtScG1kejjSAeABQVVfeXFMTjhmYy16V2ZqYUdwR1BJZzR1OGhFaHI4Z2NzSTF2eDlsY0pOYlpncmVQNy1TVHFaZ1FSN3gweThnUWNqWW5sT2NnVk5zR3ZDQzREZ2F2RTMybk1heUlseGlWeVlNNFZaZllMYVlsbkx5Z1VLMUlzLXppSzR6d2VtSjVIaXlwU2RxaUJ3VU1WVEYxOExObk1DZEFCcm05aVl4UjBjWWlKT2NHRlU3ekctSmlOekxtaTBFS01ZaVpnSGl6LTN4SHlkUnotcVV1dVZ5ZG1ZQ1hEZDd6SVVqUFM1Wlo?oc=5",
+    "title": "Aavin milk shortage hits evening supply in Salem",
+    "title_ta": "",
+    "summary": "Aavin milk shortage hits evening supply in Salem",
+    "summary_ta": "",
+    "date": "December 22, 2026"
+  },
+  {
+    "id": "sal-dec19-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3ZYLTU5Ymx2Qzg1elJMM2gwc0Q3TU9nUlA0bXdSdnZQYjRiejR4OV9Nd1NEeXU4RXQ5c1BabUJFclN4ZXpQU3UxRTBQaWNTemEzamVvTEF6QXctc3BIZnhMYnJtMUM2ZF84Yk5hd0lpVGo1b2lITk5pemUyWlpkWVFFcF9feGp5M2ZTQ3JuRjVScUIzSEt3Y04zbDh1bEFBaGotTW51QXdpQ0N4QUZiT3BhVVRjdGF6ejJZZTJUc9IBxAFBVV95cUxOOHBmYmpQZUYzMmVYRkZwMHJiMXZ2X1I0enlXelJqSlYzenUzY25NbzBlRG9aeGRqb2hlLWFyUENCSWphb0dQa0d2T1hCMGkxd3c0cFJJSG00Rmd4SWdOY2ZZNWVTXzhBTlR3RXFuX3ZLalltcFFCMW5oMmdJYjNFRFJNM0FwcTY2dE02M2VDZ2ctQ1Q1SkhqQlVYN3plb0JyaXFNMTc1Zkk2aGhXakxDWUFuT3pCY1pmenBFZkdERHNIeUFi?oc=5",
     "title": "Salem fair price shop painted in TVK flag colours",
@@ -94,29 +106,5 @@
     "summary": "TN Police Head Constable Dies After Assault by Two Youths in Salem",
     "summary_ta": "",
     "date": "December 17, 2026"
-  },
-  {
-    "id": "sal-dec15-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeXp1YTlYbnhra1VzdzNueXhxdC1oUTY1QmpjOTFBczhUNjNMdTNtUXA5TEpiUFlaOXhrU2hNTGk1cXNITHg5blIxSW8tVDVXdW9sX0dLUEpMOE5ma1dWMzVtODBSTFRSUXdEN3pXOGxWY2ZBSlIxNWpJMDFOQzJnQjlUelBVNGdsSjBDc2YyWkFaSUU5dUJzQ1RUZEJVN3FJN3hZS0JpNERoQkhfRXluSWtOZEE2eGFoWWhsQkhuUlBCdk5IVlduanYzN2lPU3NoRUFCQ2xLYUxuNm9MXzBEbkNfVU9QcVlkOTZ6TlV3Xy1jR2RKWXZz0gH8AUFVX3lxTE1hN1dhd1YwN0hEMTBZN2ZvRHZNWDVVeHNwUEd2STNNdHlnTVhNUEVsSW5wdXFHTmg3clpYX0NqSnMzNDV6NG9hYmRuUW54aG14bjZiSzFPYzZzelBKYXBBZ1VBSnVWbWJFWkVhZnVHcWlpYXRJNXpuUGtDeGRrODZZbnhJRUJLMXVPSFk5UWFHekFJWjFTaE1YOThwZ3NaX2N0d3hBNWpGdHhBbE5tYWQ0NXg0RWI3dEJSbnBhQXhaRDdYdFpnUjFNY0dRS0h0TXlaLU9UVFZicFFOcV9xNWRuZUJPaEYwWFFwZ0c1VXlkU1hMT0x3MWRwdE03LQ?oc=5",
-    "title": "DMK members hold road blockade near Salem, burn effigies of Rahul Gandhi and Manickam Tagore",
-    "title_ta": "",
-    "summary": "DMK members hold road blockade near Salem, burn effigies of Rahul Gandhi and Manickam Tagore",
-    "summary_ta": "",
-    "date": "December 15, 2026"
-  },
-  {
-    "id": "sal-dec14-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNXBxaWZvUkgzclZ2X3VFZlJiYkoybzhWMUtBbXZSbVN1OXE1VUk1V2Y0UXhEdnN6Z2kwSXFkY3VRN1YtcXc4eDlNbTlIQ2dFbklidUhoS01vU2x4TE53WjVFREhzellJaFJ6bXdiTWdSNXZyUGVEYmwzdFhRTE5ZRmkyUElRTTJEWmVkVTkxSUNuYWZTME53bFZSRk9md0hvS2NibW1sQnhIbl9lVWxLbGdGZ1ZUODZrazBkNHJoX3A0c2lGSkFDRjhPZVFjU0RNSm9ZU9IB2wFBVV95cUxQbkU2a0hpMThzdFF6WXZCRENLWjROTEtmQlFOak12eHpLb2sya0tWNmwyZDdxLTZZT2JnOWstdjB0NXNvNFRrNTJ2ZDItb1RiX3c3WTRWUlU5b3Q4MHNac0tFLW1yY2hFOGdGczVPVlFsYmc5bmhFR2gzSUs2Xy0zZEUtd3QxMlJCVG13X0MyWDJwQ0k1UEd2SVhoa2Q3bF9jZnR1Q3p2UWJlWjlXMTB1dUZyQ0t3WXplbnFhb2dSZWtYSlJUWXQ5TXJvSE9MeWxhX1loNzB3WDNfbEU?oc=5",
-    "title": "362 farmers received ₹3.89 crore in subsidy through AED schemes in Salem",
-    "title_ta": "",
-    "summary": "362 farmers received ₹3.89 crore in subsidy through AED schemes in Salem",
-    "summary_ta": "",
-    "date": "December 14, 2026"
   }
 ]

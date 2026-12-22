@@ -1,8 +1,20 @@
 [
   {
-    "id": "nil-dec22-002",
+    "id": "nil-dec17-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWXBXS3YyNGpqd2lBVVFWcGpnUmVjNkVQMV9DT2ZmdDdKTWMxWkszQnU3WVhJdWJjdUlHeml1dGY2bnhqa2ZkX3hwcjUtZFRIVnBzM1UzcFQxQmt0UnN5UHAyU1JtR2hWMmRGMTk3bDZrbjR5c0lYRWtvZi1DX3U1V0tIZmNIVV9NY1dBV2swcW5UNUhIVTlGZGw4dnppUFp2NnIzRHdLQ0xydjN6YThPRlZmRnJwUHRVWXpQWE9KN0RZZF9u0gHLAUFVX3lxTE5PUVg4YURZVzg3Qzc3X0czX1k5UEtmanJGbk1kS2lWdV9hdEFxVDB4WXItUzRsRzNVUnFrcVVPZ2RmblFZSFktMTczVGxrTUFSTWJwRWNfM1VDWlZDc0k1M1RzN05nUXpRN2hVSmUtSk1rb3FURk04eWlsdnRvbFB2Sk14Q3lvQ29xX29JUjB6TjQ1UnQxS25OOGJCMkg5b01Cd1Q0ZmRFTnBqcGotMG5UZWtSTUtRM2lZYkdDX3p5S3BRamFXaEtXR3Q4?oc=5",
+    "title": "Arrangements underway for Tamil Nadu CM Vijay’s Ooty visit",
+    "title_ta": "",
+    "summary": "Arrangements underway for Tamil Nadu CM Vijay’s Ooty visit",
+    "summary_ta": "",
+    "date": "December 17, 2026"
+  },
+  {
+    "id": "nil-dec22-002",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelFzY2RtWENoczJvU2o5R3NMUUhhTlBPcTkxN29DeHh4ZnJ4bkllT2hPUDM4QnhQeTJNYzJ5S2g5cUR3RjQ5VDNjLTFPVkhEc3EzRk5SLTlVRkNnaUdtdlhoejVZcHhIdENOSUxEN2prQ1ExZWVoMFpoajhMSFZFenc3VnhGc0VGOXdJcjJER05ZczA2bGhBWUxoeDBtV1hkY0xCamlqTmtvS1BtdHlWZ09SNUpwQ1VFZzN2S0tRRVVKNnfSAcgBQVVfeXFMTVVLZVRBa1A3NmpFcDdRVHl5Qm9CeHJqbzRPOWVwcGFZSEduZGJVRWpiMGxYc3pTY2VZRzZ2aGxRMWlKaGMtTHAyZnRpX1hsNXFDNE1xX3RESDRKS29qRnF3NnFhVndXNF9ReHZZanBIU2NHbnZrZU1UX3B0N29mSWdtS0N1Q0l4UUcxZTRBeDc1S3A1eHd0ckhYYlhUUlA2UjdKcnNLRzV5T0dLOTlOeEQ3eVNVZGdvWHV2Tm9wZWQ2bjRmZHZjWUk?oc=5",
     "title": "Ooty Looks Straight Out Of A Fairytale As Frost Covers Its Beautiful Meadows This Winter",
@@ -128,18 +140,6 @@
     "title": "Great Indian Crossroads: Nilgiris tea growers look to Punjabs farm model for survival",
     "title_ta": "",
     "summary": "Great Indian Crossroads: Nilgiris tea growers look to Punjabs farm model for survival",
-    "summary_ta": "",
-    "date": "December 18, 2026"
-  },
-  {
-    "id": "nil-dec18-005",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45SExqM2lKdEVmSmhYS1RVQXkyRTRlanFFaWpqTUxzbkd3VF84SUtQcWM1VnJHLVZhVVp3?oc=5",
-    "title": "Ooty projects: Tamil Nadu CM Vijay's ₹112 crore visit planned",
-    "title_ta": "",
-    "summary": "Ooty projects: Tamil Nadu CM Vijay's ₹112 crore visit planned",
     "summary_ta": "",
     "date": "December 18, 2026"
   }
