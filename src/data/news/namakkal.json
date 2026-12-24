@@ -1,8 +1,20 @@
 [
   {
-    "id": "nam-dec24-001",
+    "id": "nam-dec23-002",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQl9mUVVxSTNtaHJPR2Y0dndtQ0hJTmZUWVBKN0hzYzNZT3I4TEVGM0NUWHJybXNlN0RNYUhINXBQTjRMcVhNWFR5RlZmMXk5dXVpY0hXNTFBRnFaeno4NGh2MEt1SE1LUVJiQUpTSDBRdVhaWF9FOTEyM1JWWTFNdE5qaFloOUFmTVJXRi1jcWkwajBGS1d0eA?oc=5",
+    "title": "Karur Vysya Bank Expands Presence with New Branch in Namakkal",
+    "title_ta": "",
+    "summary": "Karur Vysya Bank Expands Presence with New Branch in Namakkal",
+    "summary_ta": "",
+    "date": "December 23, 2026"
+  },
+  {
+    "id": "nam-dec24-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2NnMy1MZXBLZ2RtakpDS2JWRDhIRU0tZHVyNG1ocUR4LXd2RDg1QTFoWFoyTGVpaTFsYXBWMjVFSmJNblVvVmlIWkdrRzV1MGlJc2k2WnRlNXhEYi1rRVZ3eGRiREFkX1lGQ0pjSUFGMzRxZU5ESTJIV3RMZ0pGZGNHU2Z0eGx1UkVMS2ZJa1p6bEnSAZoBQVVfeXFMUGRoU25xbE5qNDY5UW1QLTZpWFVWN3B4Y2UxZVhKaHJGYmZDWXp0WE9qb1I3MFlqN2VqbVN6SV9scXBaYXRXUm54aWNMWENmLVRic1B3RkdkZVU5OXc5eW5UOUtWTHhIZGlPd0RJajFjallIaU9hSXdVdVR1VmxkaHl4aU9pdkdWdkI2OXRoUXE5ZTVWZXppRE0yZw?oc=5",
     "title": "How AI is reshaping poll campaigns",
