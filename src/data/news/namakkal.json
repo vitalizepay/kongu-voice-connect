@@ -1,8 +1,20 @@
 [
   {
-    "id": "nam-dec20-001",
+    "id": "nam-dec24-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2NnMy1MZXBLZ2RtakpDS2JWRDhIRU0tZHVyNG1ocUR4LXd2RDg1QTFoWFoyTGVpaTFsYXBWMjVFSmJNblVvVmlIWkdrRzV1MGlJc2k2WnRlNXhEYi1rRVZ3eGRiREFkX1lGQ0pjSUFGMzRxZU5ESTJIV3RMZ0pGZGNHU2Z0eGx1UkVMS2ZJa1p6bEnSAZoBQVVfeXFMUGRoU25xbE5qNDY5UW1QLTZpWFVWN3B4Y2UxZVhKaHJGYmZDWXp0WE9qb1I3MFlqN2VqbVN6SV9scXBaYXRXUm54aWNMWENmLVRic1B3RkdkZVU5OXc5eW5UOUtWTHhIZGlPd0RJajFjallIaU9hSXdVdVR1VmxkaHl4aU9pdkdWdkI2OXRoUXE5ZTVWZXppRE0yZw?oc=5",
+    "title": "How AI is reshaping poll campaigns",
+    "title_ta": "",
+    "summary": "How AI is reshaping poll campaigns",
+    "summary_ta": "",
+    "date": "December 24, 2026"
+  },
+  {
+    "id": "nam-dec20-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WYjBZNmktdXJMSExvS0w1ZUp4SExXWmZsVFNrLWotbjlXYlJBR01zcDFvZm05Qk9zWGk1aTVCa0N6ZnZyd0lJbTRnMVAteXdqaXdJ?oc=5",
     "title": "National Egg Coordination Committee raises procurement price in Namakkal by 10 paise to 6.25 rupees ",
@@ -10,18 +22,6 @@
     "summary": "National Egg Coordination Committee raises procurement price in Namakkal by 10 paise to 6.25 rupees ",
     "summary_ta": "",
     "date": "December 20, 2026"
-  },
-  {
-    "id": "nam-dec16-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mR3E1WFZCRm5DRUpIY21UT2hjX01QeU1ObGo2RjN2bkhKcnNnTnBtakI2VmxBc2xMUEFpNG5JRkg4MjhkQkFZbDByUE9FT21YbHpr?oc=5",
-    "title": "Namakkal Egg Prices Rise Again",
-    "title_ta": "",
-    "summary": "Namakkal Egg Prices Rise Again",
-    "summary_ta": "",
-    "date": "December 16, 2026"
   },
   {
     "id": "nam-dec19-001",
@@ -34,29 +34,5 @@
     "summary": "Egg Prices Rise In Namakkal",
     "summary_ta": "",
     "date": "December 19, 2026"
-  },
-  {
-    "id": "nam-dec14-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMlQxa0lrekVKMVkxblppVVFQTUhNLTlKc2FiblBhWjQxZVRGRWdQMWJLcnIyaTd2dGs4WVppdGp1SFlpc3VuRXpsMWNFamp0YThKNzdfT0pNSWl6VFNkSW9Dc2E2Y2hpcTNLYzU2bGNXRWFVQTNzUGhBOWVjWlYtdGRBUml0eWpvcGlBdnZkR1dfUlNBZ0xIRVhuZDN6SEpkOU9zaVY2TDBMejBXVU45dlZJbERQeDRuSllZUmNVb0wyZGx0bGFVYkJqVdIB2AFBVV95cUxQYkhTc0I2LTZHWk9YLWtybF85RzluYXBEMDIwR196Z0NjeEI3VkFFMHkxQVNMUWkzSzhYcW1adUVEVHEwb1lmTGJnV05ySkQ1cWZMaXhLZjliX0V2ZXM5dzZuN3BvWnY0MlFCbkFlZGJNR0hHTHpmdm05NWVFLWN2Z0E0UEdwMXZ2M3ZFdDdqUUlFWUMtWFppQVhjb1NjUnEwRGZNOFE5T1I4OGRxSXNoRnl5cnZIY2R6TVlObmRYZ3l2Nk9sYmVxN2FydGFUaU04bWNZWS1IRlE?oc=5",
-    "title": "Egg prices in Namakkal likely to rise amid North India cold wave, Christmas and New Year demand",
-    "title_ta": "",
-    "summary": "Egg prices in Namakkal likely to rise amid North India cold wave, Christmas and New Year demand",
-    "summary_ta": "",
-    "date": "December 14, 2026"
-  },
-  {
-    "id": "nam-dec14-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObnczQ0hDY3BfblNVQVpOc2tnYmtXVlJCWnFUaC1MdW1ZNE9sM3VybzBJbE8wSml0RnJ0VmtCTW1GTnV4eUpLY3FwOWVLNEltV3JnWHAwcjkwYW8wbEI0dndWNWx2SG9XRWhOdkhCdDdQckFnblRLOWFWR0V2TEpqb0tVZ05GajJERkJaTlcxSFRwTzhBeWtQUXZvYl9tY043c194SVk2Rm94TVUxbDg5Ynp6LWFwTzF6TVM5S1NQcTdIazBwVmNiMVFId1l0REhUSGNz0gHgAUFVX3lxTE5FUnY2S19SMW42RlFNUndRV1RmUHJ5R0Q4S0pJLWhPRGl1RFE1cFNsdzY3bC03b1o2aElhb0VqdU1adkl1bTBzUXNMZUFGWmpQX1lDc3ZKaUlkanQ3X3B1eDVKM0oybHladzVCdWthdE1rb1VqTHlBN3BDVTFoeWxaaUlJS0lRMEFmUUNKQjA0dU9IeXZWZUVDNzhISGdaTEZHanVTRHh6R1pFQmFOMWk3bGdab1N3emE1anh5XzlxWTB3Z2FLOENmN2dnV0UtWjYzMm00Sl9ubzZlNUE0eVRH?oc=5",
-    "title": "Namakkal egg prices rise 25 paise in four days ahead of Christmas, New Year",
-    "title_ta": "",
-    "summary": "Namakkal egg prices rise 25 paise in four days ahead of Christmas, New Year",
-    "summary_ta": "",
-    "date": "December 14, 2026"
   }
 ]
