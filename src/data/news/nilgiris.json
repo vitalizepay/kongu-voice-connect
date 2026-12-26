@@ -1,8 +1,20 @@
 [
   {
-    "id": "nil-dec22-001",
+    "id": "nil-dec25-004",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fN1pNeTV1UXhCNFhsdlJqOTdqZVcyLUdITFo5UzgzcGhzZUl4Y3M5eEJqbEdWZUR3SUU2WTRtMUVLak04UnFWSVNoeXJJY21sZjhyZkhZT0F1bU52NWhsNXZRSTZvQ0VmcUN1S0w5dXpfWUFsT1Mw?oc=5",
+    "title": "Beyond the Viewpoints: Experiencing the Quieter Side of the Nilgiris",
+    "title_ta": "",
+    "summary": "Beyond the Viewpoints: Experiencing the Quieter Side of the Nilgiris",
+    "summary_ta": "",
+    "date": "December 25, 2026"
+  },
+  {
+    "id": "nil-dec22-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQVNPTlo2T0p1NFp6NWhSa3dLeUF2VnRTMjFSVXRhTmxUUVVReWg1ekNTUUJiS0MyNU1qU3gtb1dUbW1ING94dV9BZDhxZ3NJbFhfZHd6YnM3clhxejhYUDNqUXN1UXl4U0I2UE5mMmJLQ196Qi1VSEh5M1I4ekg5LXB0RWVyZklTdXdHMDV3bWo2all5cHNHN19mXzBOeFFhd0wwYXNPNWFkMFE4bVdpckROZWtoYjFGNTY5VG5IbWFJbG1vaXfSAdMBQVVfeXFMTlloRlJfTHU4V2kyMXRnQ254Y0FOSUx5b3RQM0NiTU81UHdoazhlRVNTU3pzd3lQejNhd2o3RmZVVkZ5b3lfYmdsRTJWVjhkQTZXM0Z4UGd0NGhNWF9RUnJidWIwWG1mWUlOMzFQT2JrS3gtejlRZDZLMEF2S1pOT3BjWlJxbHk1SUpaNHhIWG5FeVpSWDExNlRKLVFmUTB5YnFrTjZJUXVObzNGWENYU1Y3U2xad09NRlZzZEg2YVctYXdwSlZGY2pIZmRTVzh5cnhRRQ?oc=5",
     "title": "Exploring Ooty Through Its Food: 5 Restaurants Worth Visiting In The Scotland Of India",
@@ -10,18 +22,6 @@
     "summary": "Exploring Ooty Through Its Food: 5 Restaurants Worth Visiting In The Scotland Of India",
     "summary_ta": "",
     "date": "December 22, 2026"
-  },
-  {
-    "id": "nil-dec17-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWXBXS3YyNGpqd2lBVVFWcGpnUmVjNkVQMV9DT2ZmdDdKTWMxWkszQnU3WVhJdWJjdUlHeml1dGY2bnhqa2ZkX3hwcjUtZFRIVnBzM1UzcFQxQmt0UnN5UHAyU1JtR2hWMmRGMTk3bDZrbjR5c0lYRWtvZi1DX3U1V0tIZmNIVV9NY1dBV2swcW5UNUhIVTlGZGw4dnppUFp2NnIzRHdLQ0xydjN6YThPRlZmRnJwUHRVWXpQWE9KN0RZZF9u0gHLAUFVX3lxTE5PUVg4YURZVzg3Qzc3X0czX1k5UEtmanJGbk1kS2lWdV9hdEFxVDB4WXItUzRsRzNVUnFrcVVPZ2RmblFZSFktMTczVGxrTUFSTWJwRWNfM1VDWlZDc0k1M1RzN05nUXpRN2hVSmUtSk1rb3FURk04eWlsdnRvbFB2Sk14Q3lvQ29xX29JUjB6TjQ1UnQxS25OOGJCMkg5b01Cd1Q0ZmRFTnBqcGotMG5UZWtSTUtRM2lZYkdDX3p5S3BRamFXaEtXR3Q4?oc=5",
-    "title": "Arrangements underway for Tamil Nadu CM Vijay’s Ooty visit",
-    "title_ta": "",
-    "summary": "Arrangements underway for Tamil Nadu CM Vijay’s Ooty visit",
-    "summary_ta": "",
-    "date": "December 17, 2026"
   },
   {
     "id": "nil-dec22-002",
@@ -46,101 +46,5 @@
     "summary": "Ooty turn Shimla: Hill town witnesses extreme cold conditions as a layer of frost forms on surfaces",
     "summary_ta": "",
     "date": "December 22, 2026"
-  },
-  {
-    "id": "nil-dec19-006",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUVTWmQ4RUM2M1NyNFRqdnVndU1iVlBkMWhzd1EyMy1ubnFvaFFqYTlseU5QS1RNMWNlUnZabU9oOGg2MmtnUjIzNDJOM2VNLVpBVk90dzZFMXNCSkcwcXo5Zm5qelFsWjVyUENRLXY2RkJOcWloVGlmNC1JbkhUbno5RHF1WUtlWVBaM3pSUFZIZDJ3VjRiV21wXzZmamludGxTMGp5TG15SGVCcDl1RjBnNzRvNXh6VWcxNtIBygFBVV95cUxOa3dDNXgxdFR5ZHFHa1hzMGVoY244WGM0MF80bU42SDhWNTNWcm5XVDJpeUlKdkZ4d29mc1lvLWhQRkdONWRCek9iYWhlclVRZDVaX3Y1WWxpblBWMnJCM2ROdU5oS21Zejd4X19kcnpOLUgyQks4Vnd2X25DX2djY3VmclFpSUhhRUFFWEZORzI2d3pwRjg0N1V2LWQzbU5IbTgtbUcxcXBLT1hEV2MtQllGenJmMlp4ZHlNOVdXSmhDMnhXbUNlRFdR?oc=5",
-    "title": "Vijay launches key projects in Ooty, crowd swamps roadshow",
-    "title_ta": "",
-    "summary": "Vijay launches key projects in Ooty, crowd swamps roadshow",
-    "summary_ta": "",
-    "date": "December 19, 2026"
-  },
-  {
-    "id": "nil-dec18-005",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOHZ4bGprZVpKNmdfcEx1WGx6TmxNM3pGSUtKX051cjdVUlNUOVJNNElqcXhQdHg2dU5ZYkNBT3ctdVVNNHdVaGYyeU1JLU9pYWJUSl9QSVY4MlZaMmJnekw2SzhSVEdnSXRSdXRPbklwNlpSR3NjQXhBazV2clJOWWNiVlFlVUVBUTJhWUZ3SkYtZ0JHMlY0UXhERmtsU0Y4ZHlDOE5ManViRnh0TU1lbGh30gG_AUFVX3lxTE8ySGVPbnItMEhLS3JMZXdoMjYzM0pPSlVTS2NmV1RNYldOZm56V3hqeUsyV2toM2RJZFVCWjRtcDVVLU5WT25JM0tRMVN1Qm1qOWk1M25OZFhUTlRaVFhtcjZQUXRXVUV4dXBHWGtsVlIxeE1FWEZpV2JLOE5yTWJxWWkxWHFyMTBpbU5uSTNZZVQ1MVdobGNYLUZyLUhoQ0Y0T2xHZ01yTDkxbWFVaUZic3lpaUotclNWQlFvQ0Mw?oc=5",
-    "title": "CM Vijay to visit Ooty today, launch development projects worth Rs 112 crore",
-    "title_ta": "",
-    "summary": "CM Vijay to visit Ooty today, launch development projects worth Rs 112 crore",
-    "summary_ta": "",
-    "date": "December 18, 2026"
-  },
-  {
-    "id": "nil-dec18-003",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTGJYVjBxU1pWMzA2ejBjT1k2RVk4Tl9kbUNEbjU0N01lWXN2X0ZNaU5uTFlxRk9sVFRaclpfRDF4VFViVVFicHNWeFVnZ0tLQWtjSnVrdTdYSV9LSVUyaC1zN2VMc01DRXdPNHRzNEVoRFp6OVlkQ0RKSnNyaGFLYVM3WTJxVnBoakRyeTUwcWFxVkhlMXFCQ0syaUI3RmVEQVdwYXlQV0hib1Q4Z09tVWZJaGVNS0tXTl9JM0ZLTnVncHdGVG43X3hR0gHPAUFVX3lxTFB6SWVVVjZBNzRUMkdLUmRwOTRRdmVuZGpIREZ1U3hPdE5QTE9jN1BvZngxTXpBTkgxRGxLelE3R0RXbDhIMkhuRU9xTTljeWVMcE9ZZWtqdm8tek0wNThwNkZYNmFOd1prbDh1aGhKMF9MeWFiMWVHeFZIX21sY2NzdmxZU1ZZUnZRLWIyc1FwTTdOUmNReS1UNE1ueFRDTk9FM1dHOGdmd1RGbi1pb3pycUg1c0xGdzdSU09jcDg3a2U1NnRfU0RyZXVMRkM5dw?oc=5",
-    "title": "CM Vijay's Maiden Ooty Visit Marked by tribal Outreach, Roadshow, Emotional Moments",
-    "title_ta": "",
-    "summary": "CM Vijay's Maiden Ooty Visit Marked by tribal Outreach, Roadshow, Emotional Moments",
-    "summary_ta": "",
-    "date": "December 18, 2026"
-  },
-  {
-    "id": "nil-dec18-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTms1YkhHZnUyR0R0d25LdlV1dzEyZTVEeHY1el82VVdUcldUYmRXWFBVRTFHaW5zd2w5T1UyT2VOYk02TVJST0RvcENSaFFVaUdIWVZKR2ZwbzA1SjhhMUUtWk1LM2dCdG1HUE5CWjNSMHdpcVNzVnptcWlHY0VUbjhpTk1BSnlZQUNTNmZHR1VXQVZPNFR2UG1paGc2LU9Cd2ZYQ0JsSG5oenlzWWNhQ2ZzX0RmQmNhWkNBQmFsRktReXB2V1pMR2l1ei1mamZpak1wa0NLbGFDQWNCNUNN0gHkAUFVX3lxTE5raE9uSE4yY3ZLZV9ZTGQxYmNPY1pTdVIzbGhheDdmNHhvTV8wSUxsU0ttVndINS02MkpiOW8yNDB1S2RVR2lqYTJSamdGT3pnY0VTWGNfekRYM21QeDBkTHBnVjRnTlY4MmdaOUFHMERyOTZ3c0RhUXN5SmVWVFY5bVlyNE5nRFpLNWRESjdNMnllckZkeGgxM25KR0lrZ21EbGJhbVZPNzl1dlgwdVl3bm1YTTdFLVhsZGpLREVveTBvUEZheVl3WkRBSTB0SThidXE0Qm5lYldBNkQ5VGJpWUlwUg?oc=5",
-    "title": "Tamil Nadu: Frost Covers Ooty Grasslands As Temperatures Drop; Tourists Flock To Nilgiris | Videos",
-    "title_ta": "",
-    "summary": "Tamil Nadu: Frost Covers Ooty Grasslands As Temperatures Drop; Tourists Flock To Nilgiris | Videos",
-    "summary_ta": "",
-    "date": "December 18, 2026"
-  },
-  {
-    "id": "nil-dec18-003",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa1h3NEVYd3RkS2ZueXFSOVo3dUh2SXJXUERQOGZUT1RwYU8xMk9tU0RVSTNQRF9EUFlwREs4ZUZxS2M5MWYyZGw0b1NQTUVRTWJUMlozNmhzLVFjakFVMFpLbkg5VEp2aDZoZ1BTZ1U2TVo1WDBYNmxEcE01cURhNzU3RGpfMXFBT294Rm1DZEJfVW1PbjlKd1dISDVCVDRJaUJOeFcwRUhTZkhWVnFMOFlucS1DQ252by1xV2dHbUNzb2tZSTg1R1RwSktwd1F1dXlGbktXTdIB3AFBVV95cUxQNVJYaV9CNUwzN3F3UnFxLWw1X2ZPMXRKM2RyQmZuVnhLTXZOc2k3eE5uRk85Q3VnODYyc2p0RlljVXd5R3Q0UXZ4MmRSdWRnY2MtaHFSV0VuRTlfZ2EzLUpxcDMxRWVIUzE3QmFDR0h0d3lCSDRKWlJ6b0tZZDRxT0NUNldYTnZkRmF5ajJwTzliNXNxVVh5MGxYcDI2ckRPOGZYbUoxRnNSbTZNZjVwYloxakJsWTFFU2Z0T0M2UHI4YjkzdFFUNUlhdTdEM1IyR2xEUzEwcXN3UERN?oc=5",
-    "title": "Vijay unveils Rs 112-crore development push on maiden Nilgiris visit",
-    "title_ta": "",
-    "summary": "Vijay unveils Rs 112-crore development push on maiden Nilgiris visit",
-    "summary_ta": "",
-    "date": "December 18, 2026"
-  },
-  {
-    "id": "nil-dec18-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORzRsM1dpbFVrU010NU43ZzlVRW5GcWk1cXMxZmJfWWduUUNBUW5leWs4RHVDU3VZSWZxdnh0WDh4MXVrOE40TDI5aHJ1LVEyN2JEU2F6U01OTWM0ZVdaTERnWnBCeDlPZ1ZadFlrZ05nRHRRUnBBbTR6UzVTRTVaNmYyZDNwTGdJaVYtQzhYUS1OelR4NENmbk10YmlJTkcyOW5fajZ4TndtaHJpS09IS3NUMFVYSzk2eG5VbjBlY0htbm9DYlBQOF9mWDVwbmZsUW5RNGl4bkxWZGVWX2o1WXVXd9IB6AFBVV95cUxONnJzRDRxOUlsOENSUmpTeWtqREk1SGpOYU5wRDVHRDhiVlpxWnhvSV9MN2xmclFtY01fVW9aY1lmcmxUdnFGLVJjZTNXN0JJWHV5VmtZLW9TRWxkRUJtclptSllhMUVvdWJFMHkzQXNqbldVUmFranRlZE5vdjNoNm14ZkdqR2JlZHJBc3Z3bEdtUGpVZXpobEs5b3RVUTA4UXRuVXBBRzJDSWhvdFI1aWRVZGtHUzFCdUZEbzRFdGhxX1U2ZGUtcFNhMXlCaXRfN2FyVE5fdEdqSzI3ZGVtRS1xaEVybWRy?oc=5",
-    "title": "Watch: Tamil Nadu CM Vijay Holds Roadshow In Ooty During His Visit To The Nilgiris District | Videos",
-    "title_ta": "",
-    "summary": "Watch: Tamil Nadu CM Vijay Holds Roadshow In Ooty During His Visit To The Nilgiris District | Videos",
-    "summary_ta": "",
-    "date": "December 18, 2026"
-  },
-  {
-    "id": "nil-dec18-003",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYnozbFd1djJPR2cxT2wzRGZhYTZwS3k5TTA0cXdac2FQM3hPdUpZYmlza3hxWW00RFllS2ptS2c1SC1PZVFEdGVsWEs3WXZlT19JSGhKanoyTkFGX05rTDA0NmN2ZUFSalZPTVZmS2JjclFiTkFmZkZ0aVJmbUt4T204V2lCOE5tRU02Z0VuUGJRSmgxUmJaYnhFamI2aDd4OFMzVkxfM1hXZVZLQW1DQmJSTWVXdzDSAbwBQVVfeXFMUFo3S3ZfcmVCMzhEdkNrZDNxYmNocWt6eVU4SUhTQXBUS3ZkbUx2TnhlRFJCei1vQjJzZm1OWmJIRnVoZTUzQXZiUXZQb3ROYXF2Ukg5NkRINlZ6RVpyRzBtZjRoQ1pHbFFQSFg4QUJnZ0NVbW5xS3p3WWlOcWdPaGRvcE81TUp0dkpYQzlMZTdtei1XSi1aOGtZSkJTX1M0RmpZNENBRy1NTjhXaVI2NmNwY016OTh2Zmc3UjQ?oc=5",
-    "title": "CM Vijay Launches Rs 49.72-Cr Projects in Nilgiris",
-    "title_ta": "",
-    "summary": "CM Vijay Launches Rs 49.72-Cr Projects in Nilgiris",
-    "summary_ta": "",
-    "date": "December 18, 2026"
-  },
-  {
-    "id": "nil-dec18-005",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi4gZBVV95cUxPSHI4aTdKZ1JHNFVxNGY1eE53SGNodDkxZEJNcnpkZUExTmQwTWtHRVBtMEwxeDhIcHRqWTV6LTVjSmhIYnRBY29xTnJyRVBCY2pHajVtM0NCdy05b1pHTXBNYUZPQ1BCZU13UGgyRkczNVREWGNZdkh2T2VEakZ5b093Q1c1UWg0WUc3YTFlb3VXZ254WFRxVDUyRlRSNzBlWGlEUFRPNWV6aW5mYU5Tb1hRYzgzYmdLVzMwazNvOFVrbGR5WFQ0WEpZTkxJS0VBUlpQY2t1ZkpqNm9XLW1rc3lSMThJQ2FEOWRZa1B3VzM3X1RSX3VNN3RySDM3cWNqRnJfamV5aEMwaVh0cV9EWjJyMVdNYWZ4U1Z2eTJjU3l1TmdmdTlEZ1lLWEJxVEdlTUQyT0hyM3ZmaFlOTVIwVUQzSlVrMXBIRHRhMEFXam5TdVM4b0lxaXJiTVU3LVhaaV9peWFhXzJnNy1obDBQUUVBMjJ4eVA5dDNsdmRseFZZYUt1NGJXOXhXR085Y0pTbXVjcUZFY2xta3JHRUNPdXk1TEhOYzY0ZXpXei00dkg3SElSYUR2eTN3bVM5VEtGY2JlTUhYYXNtTEI1Zk9HYmFEdDVxS1I0dXhJR3hSTzFCMVBHYUlXbjZFbVJqMW1xa21rV3BVS20yTHU2SEpVYlB5bEVreklCVFNTcWhpaVdOSGNqTFRrQ1Zqck1HNW5kSTMzQzlhRzk5aXJ3NkItbHpYZFdXanFxZHFFTjJrZ3BlUVlLcGtmeUhETFpXQmRMNDRuV043eHk4TU1LVFQwRHVZVlJnamlBMkxOdWFKZktjMzVjcDViQ1pSNXJmLVRFaUhKaGFpLXJUWlh2ZXFIaXc1WXNkWmRNcEUyWUYwV19BUW50QTdhVjBNZ2dIOXZWWTNyUE5wSUNlZlhfWGdjT3c0U0RHdDRGZ1pySFN6bjZDTmg5OS1vWnFTVi1BNy1rZVh2eEs3UGh2U3lMS01ndTg3eWR2Z1ZvN1BvbmZ1WjlfNmlmcUt4TExNTC1mZXZYSFhNM2s2LU94ZUloN09zTm9yS1UySk1hcVlOTUF0YkpZUHptS0lrSHNxRnRzSE1vX00tbGxfMk00b0MwbGVhM3FlcUp2ck1lRFkxbnJDQWhwQQ?oc=5",
-    "title": "तमिलनाडु के Ooty में सुबह-सुबह घास के मैदानों पर पाले की सफेद चादर देखने को मिली। नीलगिरि की खूबसूरत",
-    "title_ta": "",
-    "summary": "तमिलनाडु के Ooty में सुबह-सुबह घास के मैदानों पर पाले की सफेद चादर देखने को मिली। नीलगिरि की खूबसूरत",
-    "summary_ta": "",
-    "date": "December 18, 2026"
   }
 ]
