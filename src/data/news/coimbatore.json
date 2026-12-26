@@ -1,8 +1,32 @@
 [
   {
-    "id": "coi-dec26-001",
+    "id": "coi-dec26-003",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOblo5TG1ITE15U09iMm8yLXJ1Tlo3dXR5LUFRMTFWSklPWW9nWnFlQzl5Ym52cUFzVVhKeG1HMWJGX0taRWNic3Y2VFJ2S3BTU0NnLUhVemVxSlMtWXY1MFhqTHhEbmNmT3NYclhwOU03Wm5rWVZ3VzRDQ2p3cGFhV3EwSG9fMVdqZktwby1ieFMxZHNWUFlGRWpqTi0wN3RPRjl6bnVIWVdBR0NEUWdINFlXRzNjWHVnNHc?oc=5",
+    "title": "Cops recover severed head of murdered woman techie from lake in Coimbatore, suspect being brought to",
+    "title_ta": "",
+    "summary": "Cops recover severed head of murdered woman techie from lake in Coimbatore, suspect being brought to",
+    "summary_ta": "",
+    "date": "December 26, 2026"
+  },
+  {
+    "id": "coi-dec26-004",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOElYZUg4Y1BiOGd3M1RWU1dRZ0xxLXZNNlFreXM3eHZyZmt4WGlRNHJBd3FXbUpWWTlHbjYwZ3FEY0pGTGFWa21uRmJHWjZmeHdZcGRlcWpSM05VbDNfZTRaZm56MXQzLUlSUkt5dWJyVFdFbXloTkRBQ1lJUjFWOG1PZjd6bTJMTHY2R1NCWFVLdHo0YVcyTG9mQ0FLSThjQmc?oc=5",
+    "title": "Coimbatore murder: Severed head found, suspect caught, but murder weapon still missing",
+    "title_ta": "",
+    "summary": "Coimbatore murder: Severed head found, suspect caught, but murder weapon still missing",
+    "summary_ta": "",
+    "date": "December 26, 2026"
+  },
+  {
+    "id": "coi-dec26-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVTJKbDdNcmIyaGJwMEoyZElCN1dvT1djdVRJZ25hZHBOeGMwTTJQNU9FSGloQ0xEcVAzT3hDNVpEelV3VmRDTDdnYXRubmJ2NmROV04xcEdnZFl4MENSVEhSMXR2VUpXU0Y5bVg2dW5nRldiMFVwblRnQjgxM3N1TlBMVTc2UnpSUDFYSExsc2x0WHhxRDgtSDlpX3MwT1pQQTB6bC1nVDNScmVTdk1vZWNxSER6Zm9zeTJQdVE5SFZUOUYxU0R3Y2VXZ0c0NUZBQ0dPNEZ0WDFjcGUzSDQ0N1JlVk4tQdIB7AFBVV95cUxOcThuVlpibV9rZ2JSWGx0M1BRRTB2WnNKVWVXN1pNenp2NFhQQ1F5R0I1UV9veFBwa1dmMGNEazhzOHpmM0Q4cjIwaDJfQlZDY2x4R0RzMXV2ODctUDNFeDBfUXFNYlQ5Vk1CYmQ1UDJQekdyZ2hpdml0ZlRWSHd5UHlNSThZbkRMYm40MW1OQS1vYWRWLTBvRTduNUhtWkpGZzM2OVdNUlFLSUpnM2puVnkwRkE0NTZSTy1jaERFRHRvdFZ1bThzcnVpYjVPazBuUmZxN29SOEk4SkIwTUt1eVk4Y2dsc0VYVVRfSw?oc=5",
     "title": "Coimbatore murder case: Severed head of IT employee retrieved from Valankulam Lake",
@@ -116,30 +140,6 @@
     "title": "Coimbatore Swathi murder: Accused Sanjay arrested in Goa",
     "title_ta": "",
     "summary": "Coimbatore Swathi murder: Accused Sanjay arrested in Goa",
-    "summary_ta": "",
-    "date": "December 25, 2026"
-  },
-  {
-    "id": "coi-dec25-006",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd0pmMnZxRzJTTXloY2FIMDEzYUJOSkpHcW5zaHpTQkdwaGZQU01QeF9fMmE2RHZHVDE2S3VBYTJrODcxUHZFOVJOQ1VpMldmTGFlZzRJRW5VQVVZMlI0SlRPM2RxMFZXdGJHUktsXzBRd3VOaENqRGlUWVZ3VWp6VHRLN0Y0dXRsYXRVRzhGbEE4Q3VvYm1wcmxhbHdLYmJBUmJZV0ZNNm93TXJJblpPLS1mR0ZXSGMxNEp2NGk0WTVPVGU0TjY5TFdtWm15T1BGOGFoa0Q2d3hSMVNVME5JcGJBNmFHLWtY0gH2AUFVX3lxTE5zRGpaaGpwM2Z5eEVEY01xZFRDaWJwaTRCTlJ0c0J2U0p0eklXekx4WjVvSW5PTUc1YW1TTXRNY1h6enZ0N2hKVnBJeTVpTHA1dUVXMDkwVDc0TkZuUmtyWk04Z192dC1Ib3Z3ekRpRmhDRlgydXN5bk9IcHkwMFJTdmNCT3o0a29FWEtXcTVuYTNHaHlXV0lsQkRZOEE2cW5DWU9lTWcwd2Zia3dIZWxHMzZhX0prMDlNTTJURW9PUGJRWlpURzNPV0pYZmdQS0ctbHRVQzVFdFR1aUpTUElIYmdvVGNyYTBWNGoxWVQ5cUJzQldEUQ?oc=5",
-    "title": "Swathi murder case: Prime accused Sanjay held in Goa as search for missing head intensifies",
-    "title_ta": "",
-    "summary": "Swathi murder case: Prime accused Sanjay held in Goa as search for missing head intensifies",
-    "summary_ta": "",
-    "date": "December 25, 2026"
-  },
-  {
-    "id": "coi-dec25-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb20xX3BZVnhtdU9HUEZNeTZ1MkJ4cFFxTXBxRFoxUnM2ZVVhSjFYVXVsU2pWV1VFcHgwUlRNcWlqZWRwOE42bVpFekJKV25WOGh0VWdycDJ5RllRWWlXWkYzcE81YlI2SmlqQldsNy1iNWhRUmoyVV92UURUQXVpeVdqSzJPYVFLVGRVeGlKVmhtMWRBd0tuTGVzaTN1Qkc2cDl0dWc3eUPSAbABQVVfeXFMT29lR1NXWlhTcUVkN0pLSVU4Z0tCQnFWVEZjR3EzMDB0ejI3LTNIYTBORkhCdjV1NEN2WmNkRDJZZTJ4WGdRZm5kTENCQVdnVUdZUW8xdmdBMlowTnY2VVFrQ0JhSWdyV3FzQXVPMDY4c3JxcXVxTjJqVFBiSmhjLUp4ZlNDeWhWSk8xaXRpLU9LYnl4al90bUllZDgyZ3FmQU5DVnYzUkR6TmhoQ3o2bTA?oc=5",
-    "title": "Day After Coimbatore Techie Beheading, Accused Boyfriend Arrested In Goa",
-    "title_ta": "",
-    "summary": "Day After Coimbatore Techie Beheading, Accused Boyfriend Arrested In Goa",
     "summary_ta": "",
     "date": "December 25, 2026"
   }
