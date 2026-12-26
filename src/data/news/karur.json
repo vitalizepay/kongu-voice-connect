@@ -1,8 +1,44 @@
 [
   {
-    "id": "kar-dec22-001",
+    "id": "kar-dec26-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS2NpUzA3SW1TRnNPa010N1RycXl1dllUZllYMXBmV0dRcGV3YkF5ZFVjNnVPOHo0NFRhYjVQQ3lBS1hvUmVZQXkxTzAxOGJVVEpOWjJCRGM4Y2ozNmp5VVF4RnF5cEs5d0lWT2ZKYURIVzdXV1dFSlhrbmN0NW9fMm9ReFlzSUR5UWo2MW9JeV9wRnd6NDlYSzVEY1lxcktydHNrTHZ3VTlnNkt3X3djODVKRW9iX1FEYmZMaTl3NV81bDMxRk5kdVhpbHBkNUxacC1ZaXFjRG90N0tYc0d1UmkyT043U0JkWnp3ZTdSUzdJeXpZVE9ER3ZB0gH_AUFVX3lxTFAwVVV1VHJDYXRqRzM2SXE1UmRxUzExWU84cDRpLWwxQmE3ZV92NlVta29RVTByMEhWTjN4ZkxrMWFndWFiZnc4V3JpMmFmZFduU1hTLVJOV0k1ZnJWSEwzU1JhYUdkOUFpVWk2Y3Znd2FDV1RXME10UjJLUlE2Yjkwa2drWnhGTkREMTF2N0h3T2pEa1haUERmSGpnVWpVeEFtZlRtazVyY0kybTNXbU02WEc0eWpkVVpJa1M0RV9UMldsOWhpZUZxel9LaFhRT0FKSXdNQXZSOURQUWJuaHM5Q0xqaW1WOTh4VldiVGNYWGZnaEVsREVKWjBzSlNuVQ?oc=5",
+    "title": "Karur Vysya Bank briefly suspends services on mobile banking app; restores later | What customers sh",
+    "title_ta": "",
+    "summary": "Karur Vysya Bank briefly suspends services on mobile banking app; restores later | What customers sh",
+    "summary_ta": "",
+    "date": "December 26, 2026"
+  },
+  {
+    "id": "kar-dec26-002",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQenZxTzQ1M0N1RVg3N2loUWpCTlZXSnRQYW5QQUp6NVpCSHJiZldzR20tUHpHb0pYdXZXMnNVMTBmbGppYnBfX3NfN2xidjlPZXJLM3JrbzNYaVZxZzNtWGp1NFFqYXd1eXFGRXhLQ3BrWW9HU2pCNkcxZ2pCbjRiSXhDVDBuNVlwQm5GMUFBd0pOajI2LXlra2RnTHA1UWlVaEp0R3RZSUpuQXFyWk03bkRlQktWc1lPbWRobUdQV25BMVFVWW9yRDZvbTRRVWFaUlhRVHNsdmNHZE41Xy1mV0ZBdm90OVVMR2pYYUJURkZtTC1ScDZubnVR0gH_AUFVX3lxTE5HX0NaQjBjZkdoUEVvM21HbkZkbTdvWGhJWllpMzNybXZZbjg5MkdhUGMtSTlOUVRlY3dVWkktWUV5eElHdndHR195bDJ2NEZUREE5dnc4bk1rXzBKZHNXOVAxR0VtTElqR2tBVjlDbmpYYXAweHp0ZkllSnR5UnVpS2lyT2NLWWI2aWJqbEowS0xFUmRULUVYNHBiOXFTR0VRVi1LTTBEV3Z1Y0U1Ujg0UWRXbnJoZGtjMTRKTzk3VGVfazdNVWZRV1dWakdwM19iSU5mU2hvZ2MxcnBxeUZFUjBWTlJwRDNwTXNJTGJQTjRzNGw3NXJzREU1bm1CSQ?oc=5",
+    "title": "Karur Vysya Bank's DLite mobile app restored after brief suspension; Here's why app was paused",
+    "title_ta": "",
+    "summary": "Karur Vysya Bank's DLite mobile app restored after brief suspension; Here's why app was paused",
+    "summary_ta": "",
+    "date": "December 26, 2026"
+  },
+  {
+    "id": "kar-dec26-003",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vUHdXV0hCX0t6bU1obDBlc0xBYnRvVy1sbld5c21kNkxTd2pIX3g1OExpczRzZUFoUERkZWdkd2xFanlZUEdvTEpQR3NUZ2VQdHdUY25oaDlVQ3IxVUM4a0NFeG55U3c?oc=5",
+    "title": "News by CNBC TV18 on TradingView, 2026-12-26 — cnbctv:d88454cc5094b:0",
+    "title_ta": "",
+    "summary": "News by CNBC TV18 on TradingView, 2026-12-26 — cnbctv:d88454cc5094b:0",
+    "summary_ta": "",
+    "date": "December 26, 2026"
+  },
+  {
+    "id": "kar-dec22-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE83RWFOX2J5ZzZvOWt5amtSYUR6cFQ4dWs1U0VtU2lBNGpzdzI3ck9mRFRncDR0V3VuNjdz?oc=5",
     "title": "Karur Vysya Bank to Inaugurate Two New Branches in Tamil Nadu on December 23 | EquityBulls",
@@ -22,41 +58,5 @@
     "summary": "India-EU Trade Pact a Gamechanger for Karur Textiles: Assn",
     "summary_ta": "",
     "date": "December 21, 2026"
-  },
-  {
-    "id": "kar-dec19-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMURTS3hHLVB0TEtwUC0zU2hkSktadjZMRXJGSm5sTHh1QkNuRHZJM0QzWEowTHNJR2FZcGhlUzZvUWZwVlY3NXZTSjV6VE4zd2dnU3E1MmcwYy1uVE9BLXZvNy1ZR0xJV2g3bWxyOFZtUXF1dlZBa0ZGSmxtYXhuRDNiQndzT1Y4MERJU2ZOTjFKaW1PN2tMZnNFbGx0RlA0QldiQjNyRVBDQdIBtwFBVV95cUxObnNKYTdUYW4zakFPUVpEckhLSU5lRWd3T3A1dWRJbEFnbUQ2NmNBVVZwek1kUE1UVTFNX1hkeVlqR0loZjFJMHhWeHVvQXgyemZoanl0Vk1wYVNDSnNfemVpMkVFeVpnZGg0MC1TVGhqVUtVejNoQTFsRVV3R25YMVJaeXdRbWQydm53UjhIT0lUT1FCQVF3VWlZS1Z3TGRPRlpBQzZ5Rm5DQmthZ0NWdjFIcHQ4UEk?oc=5",
-    "title": "TN was mourning Karur victims, but Vijay was busy with mall NOC: AIADMK",
-    "title_ta": "",
-    "summary": "TN was mourning Karur victims, but Vijay was busy with mall NOC: AIADMK",
-    "summary_ta": "",
-    "date": "December 19, 2026"
-  },
-  {
-    "id": "kar-dec19-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVnktOXdzWlRLUnVSNUdweWpUdU1jOVl2X1R3LTd4WTN2NzhJWEVaOW1MMEVYV0RsTjdZcl90RlpvenZkZDFuSU1uSTVRWWIwdWV1cGhJOElyQklZSkE3YW52ejJfMjlQT0VkczBNc2NEN29BRWV3TTZNU1pqeVJESkxVVWNfclA3TnFlczBtYkN0cFNMU1M1U0QweW5SelhKR0NRVmNhamdEWlFLUnRVMDg0VEh0T296Ny1PMi0yZWNjamJOQWZ1U2RB0gGaAUFVX3lxTE5feGxYZmRfc1dxZnplTzNlR2c4dDZacloyeEtSa3ExbnAwZ3J5TmlqMy1ROGswUEtIQWxGRU1RdWZzRWJsMG05SWxBWmR5Szc2eVFxU3NSSUNBbzVqd040ajJNLUp3Z29Ici1MdmJGOGh5U2dveGFTcGwzSDYzOTFCY2k3OWo5NlQ0Y1N0Y3JzdW5qdGlpSHJCMWc?oc=5",
-    "title": "Car rams into lorry in Karur; kills youth, father",
-    "title_ta": "",
-    "summary": "Car rams into lorry in Karur; kills youth, father",
-    "summary_ta": "",
-    "date": "December 19, 2026"
-  },
-  {
-    "id": "kar-dec18-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcG1KenJZUTdfeVd6SWpfZkNvRjFLS0w5X2VrZFRTNUJSSDJXMlV0ZEhTclRvR05qRTJneVEtRGhJTDQwamJfRmFuMnpUSkNLODBjU1Y0R2F1MHhFMXFZeFZqSWMwdXo5ZWFNRnFuVXVCWUhxSnFKa3RqUWxPd0IwR2xVY1h1bTc4RzFxMjlpMFo0Y24ycXZQQ2RHdVB6a1U5NmNUQXhTOW9QZG9pd0w4UVpvZEJsUdIBwwFBVV95cUxOcjlUdWxVNWUzYUpRV0duZHdzN3dmM2RSc3p6V2kta3lqaUFfZVVzVTNEdXI4aHNLeV9JbmM4ZTZtSHRPdnpyVDNsYUxyTVJReXNkVkdaaTJMNnE1enlsOWdfbUpESXktbjN4M2RXQzY3a0RlUGlqTkdIOGpENGxxWnBVd2RtNk9LNHk1dkJ5amo3WlBBWlZmdWo4TW9mMTU0Q1JtTl90a2lNUmpOWm9XZmtqMHhRV3BNdUx5eUg3NHZsTDQ?oc=5",
-    "title": "AIADMK calls CM Vijay a ‘narcissist’ over Karur tragedy response, Porur mall move",
-    "title_ta": "",
-    "summary": "AIADMK calls CM Vijay a ‘narcissist’ over Karur tragedy response, Porur mall move",
-    "summary_ta": "",
-    "date": "December 18, 2026"
   }
 ]
