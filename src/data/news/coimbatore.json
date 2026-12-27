@@ -1,8 +1,20 @@
 [
   {
-    "id": "coi-dec26-003",
+    "id": "coi-dec24-006",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR1JCdHJJdEpudkdOcnpGSzFKTnVkbjVjbm1oVmxqTkhDU3BRc3AzcG5yYkJ0RTBxekhoNk5KbC15SG9maGJtaVNkMnZjS3hoald6OV9fUzk0ZjdFOV9YVGRwdlJoMWh3T09FOUY2NUs2OTRBaktFZWZSS3V1ZXNKYjFmOW1TLXN6d2gwbGpjSmVqY0HSAZoBQVVfeXFMTkFjdENxYkVRT3N0MS1DWTNSQXRyeHVJdzJVNnVqb1ZsVmhvV0dCYVRuWHlvZzI0RVBHWk5RUXkwWUE1S21RaXd6SlBJZHYxSk50NzlMTHpIcXo2aEdxeGYzVzRHd1lUU1o0NHVKbTZBYlJaUDlxTktuRFNLYUxuUWFVNThFM3JSN0pqeldCZHFZUEg4dzRmV1BBQQ?oc=5",
+    "title": "Woman techie found beheaded at Tamil Nadu crematorium; cops probe boyfriend’s role",
+    "title_ta": "",
+    "summary": "Woman techie found beheaded at Tamil Nadu crematorium; cops probe boyfriend’s role",
+    "summary_ta": "",
+    "date": "December 24, 2026"
+  },
+  {
+    "id": "coi-dec26-003",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOblo5TG1ITE15U09iMm8yLXJ1Tlo3dXR5LUFRMTFWSklPWW9nWnFlQzl5Ym52cUFzVVhKeG1HMWJGX0taRWNic3Y2VFJ2S3BTU0NnLUhVemVxSlMtWXY1MFhqTHhEbmNmT3NYclhwOU03Wm5rWVZ3VzRDQ2p3cGFhV3EwSG9fMVdqZktwby1ieFMxZHNWUFlGRWpqTi0wN3RPRjl6bnVIWVdBR0NEUWdINFlXRzNjWHVnNHc?oc=5",
     "title": "Cops recover severed head of murdered woman techie from lake in Coimbatore, suspect being brought to",
@@ -128,18 +140,6 @@
     "title": "Coimbatore woman’s beheading: Accused picked up while wandering through Goa market",
     "title_ta": "",
     "summary": "Coimbatore woman’s beheading: Accused picked up while wandering through Goa market",
-    "summary_ta": "",
-    "date": "December 25, 2026"
-  },
-  {
-    "id": "coi-dec25-004",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdjhiWVVqYk1XSFlyN2RjaEFoRDNjMkhTXy1RbGZtRzFpM25iZHRKODUyZ0IzNm5kQlBvMHZGTHJESEhWSXFQNWMzRlhaUVdnZkVjdUU1OVhhME9DVjE1Yi11ZERwSE9STkFWM2NZOXRqSzdZMDVFckRMZTlaMG9SZHhZMmlkQm9sSlQ2OFB3UGF1SkFwWXhZYi1aTWctWmFqSlQ1M3pHZ2F4NFQtN2JhOXQ4dDJIdw?oc=5",
-    "title": "Coimbatore Swathi murder: Accused Sanjay arrested in Goa",
-    "title_ta": "",
-    "summary": "Coimbatore Swathi murder: Accused Sanjay arrested in Goa",
     "summary_ta": "",
     "date": "December 25, 2026"
   }
