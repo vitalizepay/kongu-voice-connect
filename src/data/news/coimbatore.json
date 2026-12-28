@@ -1,8 +1,20 @@
 [
   {
-    "id": "coi-dec27-004",
+    "id": "coi-dec26-004",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTkRnNlFoczlXN2kwRlhwdG56RThSenoxQ3lEZTFPVmhzaFBsVE5kR182ZGhBVWxSc1doZ0stdDAzenBUMWtrRWxZRDhDUWZ0My1iRWhwMjdYLUJZMEtWTC1oVVR1bUNLaTBiUnNuUEMxQVp0QTBrV1BYeklxTUVGUXE0YkY0dTNZSndiajhNb2hHeFhDTV96TXoxdmpTYjFIcVk5aUJTLVFSdlkzRzczaXlMSURkMnFzdHJkY1hsOHRYSlBJb0QyRzFscjNvT0lyaXNxVNIB2wFBVV95cUxNUjNpeC1TcHpkQTVjY2NadWNtSGxBOGpUUGlodFZ4b0pDWDZ1YXpsUDJJUG9CYThQX2hDdlBhQXhPXzNjcmlZWUNmWWRhUmRRYUp4Y0NkeUVBY1RYVG8tTE45U1dWZGZSTURGNk4tcy1Sc1E3R0MwTVZwZUJaOFQ3UmtuSEp6LW9mc1Y0ZGU1R3hKU0dnYWVqLVhHRzZYZzA5WkYtZ0xDVmNJR2NGVWtDS2F3ZUcxazRVQVh3UHJTZnQzdlp0dDNFbEpFb1J6U3V5YkxXY0xkTVAteTg?oc=5",
+    "title": "Four Coimbatore youth drown in Bhavani river near Keralam’s Attappadi",
+    "title_ta": "",
+    "summary": "Four Coimbatore youth drown in Bhavani river near Keralam’s Attappadi",
+    "summary_ta": "",
+    "date": "December 26, 2026"
+  },
+  {
+    "id": "coi-dec27-004",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcXZYVmVuek5id2hEZDl1X0pmVlI3bDlQbFF3QmtISGVYbENRYkxsVWl5cm82ZGlkTWpIQ2tFMVgzWTM5LVlKZGhFLVpzWDlDUlhYSnJtQXAtcjhzMEpvTTFlWjdUNEowSjBpRzNoWFZzeVBlQW1ibVVlUEc0R3FJdEdrVU5BendJUGs2blhYa2dDS2dwYnh5V3E3Y18yOVRUckdFR0s4OUhPaXBROEVDdjVyN2RwOGpSWHJXdHhUZEhhUUlDVHFjNEZ4SkEwcXIwY01sRG9iTGZDajVfZjU4SdIB5wFBVV95cUxOdWpPMWhwUy1wV3FSVEM3U0otTnNIUkhKVGFkODFtMGM3RlB1WGV0R1gxby13MGk0WnhRSzJJVzRaUFRiM0pHdlp1MEQtTFpuanFZbzBEeXVnTVBTOWhkaU1mcWlGVjBlYjZsTWFvRlltakxzR0dpQ3RRVkhhS0JaajhDc19BNEkxSWlCZ3VjY1kteXV5V1hMQTc1cGFXeHVHMzZINU50eFJQYXpUazQzNUhLQ3lFNGJpcGs1WFZhZWlYZFZKRXVoenN3ZV9XdWwtTFN2STZLeHRRaVc1RTZsMEVLRWpCbUU?oc=5",
     "title": "Coimbatore woman’s murder: Accused confesses, police probe relationship breakdown",
@@ -128,18 +140,6 @@
     "title": "Coimbatore murder case: Severed head of IT employee retrieved from Valankulam Lake",
     "title_ta": "",
     "summary": "Coimbatore murder case: Severed head of IT employee retrieved from Valankulam Lake",
-    "summary_ta": "",
-    "date": "December 26, 2026"
-  },
-  {
-    "id": "coi-dec26-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNS1ONDNnSUFUT0tWdjlKaGdoNnZWQ09PRDMzam81VjV5bXJQdzRGRTJEa3BrNTRYZmlGY2p5LWRUM0o4QWViTEpmVVIwRTNKR3NwMF9ZTUtQekdFdDJla0h6Tk5hUnJoT0g3SUlmREJwNTA4Q3hrZy0zNXRlNmh1X0F1Wm00aDkxa29SNzRiY2NmcmpXOWhUdDJxSGNyRm9ZeUtsOUZPY3ZCVDNOSlZQNThYTk8?oc=5",
-    "title": "Three days after Coimbatore techie’s murder, her severed head found in lake",
-    "title_ta": "",
-    "summary": "Three days after Coimbatore techie’s murder, her severed head found in lake",
     "summary_ta": "",
     "date": "December 26, 2026"
   }
