@@ -1,8 +1,56 @@
 [
   {
-    "id": "coi-dec29-001",
+    "id": "coi-dec29-002",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcGkyVGNPZ3pmRXRUamtTNW5IQlBoa3dXeV9hbzlkOHhiVGVtZW1IVlg4WkhpNm9uQVFCZTl4T2gzVVczaG54dnhYbXVQLVZIaFQzNFRCbHIzYmt5X2s2Nm5INWFwNGplMk02Qk92Nk8wSXFmWUt6RmNLS1Z1UEh3S2xTa2tBdTVjTU9abXNLTEo5Y0gyVGg5cGlxRDZhaHFENVRnT2R6VmF1MGFkcE50TnQ1R2p2SEpfUlVWYg?oc=5",
+    "title": "Coimbatore murder: Accused made multiple recces to study crime scene, say cops",
+    "title_ta": "",
+    "summary": "Coimbatore murder: Accused made multiple recces to study crime scene, say cops",
+    "summary_ta": "",
+    "date": "December 29, 2026"
+  },
+  {
+    "id": "coi-dec29-004",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaEpUQmZXR2thOS1HVW1xWktRSzM4WDBidkY1S2RtUk5DQ2JHSnJVQ0NqcHUxdWctNWJJV1NBV3YweWc4aXVlOU85UjlhNTJQR2FsTDYxTVBTMHVES2d1cGVfb0JMWUY1aWwtOUhBR1R0V2dqOE9vdkhFQTFvaUpoeUlseFdmMzVWUzVKSjdzc3c4VEw0b1hoUmV0VHAtWmNIdmhCTGI2WjJ0UdIBrAFBVV95cUxONm5vU3RkallqWV9LVl93SEZ6REl6eWJaUWhkbkJ6R19adkVIMWs0REs1QUc5YkV2bkJQc3dIdHBiOWIxWHVrR1QyZWFIcDlxeEYxTTFGZENMYWF6Vy1JbEVpbFFKMHlBZUNZeXVqcHhqWFpFM2k1Skh1LUtDd0szdTJQckt1a1BUUWhuQ1FfQ29mZHdRS05SVFpLUUk1YmtqYlREVEE1MG0xV0NO?oc=5",
+    "title": "Coimbatore beheading: Police parents of accused transferred",
+    "title_ta": "",
+    "summary": "Coimbatore beheading: Police parents of accused transferred",
+    "summary_ta": "",
+    "date": "December 29, 2026"
+  },
+  {
+    "id": "coi-dec29-005",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWXhfQVh0WFR3RElfY2VqWXRWNXhxM080cnluY0NKYngwVkV1dVBYNFRIMmgzOFZrUV9EMW1iLU1CZGpGN3MxMXBkSm16LWNxd2hLY1N0MUN0enFyZlhxdTlHVXJqMHp4aVE5UHE4MTBNQUdDZHYwaktaZm9oWW1ncS1ibzE1TTBUZHkxSlFWRmxuR0lOaElqU0N4YVhLUE1wX1llMDA5Z29BelZEMjZaUndQZ2hvWTFiMUdiMWVmOU5nM01QemlDT0l5WHRBajVVWkxkLUw1TE9WNnBMdDl5WtIB5wFBVV95cUxQbHhLSVFCLV91VzZMY2hZckt2cWU0dW8tc0tXd1hOQU9xVnFkVU9WTUZ5SXFvSTAxYlB2aFVjdGx5d2QzVk5vNHM4TkVTVGtYNkl2Rm9XdTY5QXAtajFRdlZHY3loY3BBQVBkanJ1cGwzMUZTTTZ5cS1MYmFKcW9LVnpjSlhLbmU5aFBvaENYVkZwU1hPZVhHcXA0Q3lPR0ZaWUk2cWZsM2FOYnZlSkFmMU1uSkd5WlVwUlFEVlRoVmFTMG9rdWNoYU1WX0tlNWtndkRNWDE4M3ZTVWg4NUdVQUxabXljdEE?oc=5",
+    "title": "Coimbatore techie murder: parents of suspect Sanjay transferred to Salem range",
+    "title_ta": "",
+    "summary": "Coimbatore techie murder: parents of suspect Sanjay transferred to Salem range",
+    "summary_ta": "",
+    "date": "December 29, 2026"
+  },
+  {
+    "id": "coi-dec29-006",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FcjJvcUdoMU5IWmE2emE3clR0LVFDczBFQUk2LVFVVVpaZnE5YzRHVWlPSnpqWGd6Y0xVSnNRZzFXVmxqcGxzMlFZV0hjN1owWnJIR0xXUmJkRUJLLVp5YkNpWkVieWdaM0VDX3ltUQ?oc=5",
+    "title": "ZEE Tamil News. ZEE Tamil News · Original audio.",
+    "title_ta": "",
+    "summary": "ZEE Tamil News. ZEE Tamil News · Original audio.",
+    "summary_ta": "",
+    "date": "December 29, 2026"
+  },
+  {
+    "id": "coi-dec29-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUl8xWWFabFByOVVyc3dTNFpkT2c1MzBVTDdjMHdVRlRoczZQNG9ZZmZ0YlktSHZ2X2NPS1FFN2FYZlUtOV9sWnlkSGpsX3FScW1CVmhfdEZKQjBSbzNsc19ad2dPMHNnazlnd01NSzFnMFJGb0trVjVCdEo5eElVZFVWX3dGWk41RXk4ZEMtS1R1OU01TWszOFE3NnZMcG51QWlTLXVsLUVybWUyeUpWSGZiMjllVVAxaEcybmNQUEF3cnVCRERpNzVxQUhjb3gwZDJmREpkNVfSAeABQVVfeXFMT2NCYTkydWpLbVRKVWhHNUhvVmZnQ0lWUVc0Q1RPZ3d6TXY1NlZaWHJxYy02Y25DWlBCMVBQMHVUN1BWakMtWkp2dVF2Tzl4cnZfd3N4S3k2S2RWU29wRmhZRHFPQVFSd29TSnpUVk1IWXpVMTN2cEZjQTdVTERYWW1lSmRFbkh6U3hnOWhBeDRNWjNSNVo4OWk1Z2FITE1uNTVJV1Rxc2o0UHhWQ2hTUUZNLUdNU1RnNWtvNW1CVFQ2MGU0ZklsMnpvYjlPZlFWb0dCREY0MGw2R0hWZHhpZUc?oc=5",
     "title": "Coimbatore Murder Accused's Parents, Both Cops, Transferred Amid Probe",
@@ -94,53 +142,5 @@
     "summary": "Three days after Coimbatore techie’s murder, her severed head found in lake",
     "summary_ta": "",
     "date": "December 26, 2026"
-  },
-  {
-    "id": "coi-dec26-004",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTkRnNlFoczlXN2kwRlhwdG56RThSenoxQ3lEZTFPVmhzaFBsVE5kR182ZGhBVWxSc1doZ0stdDAzenBUMWtrRWxZRDhDUWZ0My1iRWhwMjdYLUJZMEtWTC1oVVR1bUNLaTBiUnNuUEMxQVp0QTBrV1BYeklxTUVGUXE0YkY0dTNZSndiajhNb2hHeFhDTV96TXoxdmpTYjFIcVk5aUJTLVFSdlkzRzczaXlMSURkMnFzdHJkY1hsOHRYSlBJb0QyRzFscjNvT0lyaXNxVNIB2wFBVV95cUxNUjNpeC1TcHpkQTVjY2NadWNtSGxBOGpUUGlodFZ4b0pDWDZ1YXpsUDJJUG9CYThQX2hDdlBhQXhPXzNjcmlZWUNmWWRhUmRRYUp4Y0NkeUVBY1RYVG8tTE45U1dWZGZSTURGNk4tcy1Sc1E3R0MwTVZwZUJaOFQ3UmtuSEp6LW9mc1Y0ZGU1R3hKU0dnYWVqLVhHRzZYZzA5WkYtZ0xDVmNJR2NGVWtDS2F3ZUcxazRVQVh3UHJTZnQzdlp0dDNFbEpFb1J6U3V5YkxXY0xkTVAteTg?oc=5",
-    "title": "Four Coimbatore youth drown in Bhavani river near Keralam’s Attappadi",
-    "title_ta": "",
-    "summary": "Four Coimbatore youth drown in Bhavani river near Keralam’s Attappadi",
-    "summary_ta": "",
-    "date": "December 26, 2026"
-  },
-  {
-    "id": "coi-dec27-004",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcXZYVmVuek5id2hEZDl1X0pmVlI3bDlQbFF3QmtISGVYbENRYkxsVWl5cm82ZGlkTWpIQ2tFMVgzWTM5LVlKZGhFLVpzWDlDUlhYSnJtQXAtcjhzMEpvTTFlWjdUNEowSjBpRzNoWFZzeVBlQW1ibVVlUEc0R3FJdEdrVU5BendJUGs2blhYa2dDS2dwYnh5V3E3Y18yOVRUckdFR0s4OUhPaXBROEVDdjVyN2RwOGpSWHJXdHhUZEhhUUlDVHFjNEZ4SkEwcXIwY01sRG9iTGZDajVfZjU4SdIB5wFBVV95cUxOdWpPMWhwUy1wV3FSVEM3U0otTnNIUkhKVGFkODFtMGM3RlB1WGV0R1gxby13MGk0WnhRSzJJVzRaUFRiM0pHdlp1MEQtTFpuanFZbzBEeXVnTVBTOWhkaU1mcWlGVjBlYjZsTWFvRlltakxzR0dpQ3RRVkhhS0JaajhDc19BNEkxSWlCZ3VjY1kteXV5V1hMQTc1cGFXeHVHMzZINU50eFJQYXpUazQzNUhLQ3lFNGJpcGs1WFZhZWlYZFZKRXVoenN3ZV9XdWwtTFN2STZLeHRRaVc1RTZsMEVLRWpCbUU?oc=5",
-    "title": "Coimbatore woman’s murder: Accused confesses, police probe relationship breakdown",
-    "title_ta": "",
-    "summary": "Coimbatore woman’s murder: Accused confesses, police probe relationship breakdown",
-    "summary_ta": "",
-    "date": "December 27, 2026"
-  },
-  {
-    "id": "coi-dec27-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNWNscWZzTjFVRTE1VWF3N3htWUhfQXlqdW53a2p1ODFvbTJ0U3RObUpQY0ZlUmlSYVdvamVWcWw2V0FYV0JVQVU3ZGJPSzVITUhDd2JvOXptb3Z6YUc0MFJNZjBXcHdpeUxMZTVvLXdoN0hBZEtIY2lFLWhWcDljcG4tLTVQbUtZZ1FtUmtpb3p2SFZVNl9GUWJ1aU9vd2F1ZGlOYl9vd2pfamlUYk02MXVmbTdDZUJJb1JFYUMyVms0aEUxWklVbU0xSHg3WXF1d3VGbklZcHFRMDBKbDRKZnhoUDMxaFI2MTV0VFVid09wS3NNbEVQdVJwUDBVeWVL?oc=5",
-    "title": "Coimbatore IT professional murder case: Tamil Nadu police interrogate accused; relationship angle un",
-    "title_ta": "",
-    "summary": "Coimbatore IT professional murder case: Tamil Nadu police interrogate accused; relationship angle un",
-    "summary_ta": "",
-    "date": "December 27, 2026"
-  },
-  {
-    "id": "coi-dec27-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0hvMXlfbmRDRy1PTGh1amZtYVJYeDRBTE1ibnFTd0ZKZW5TNTRkY0Q1ei1PZ2t1eUttN3Y1NWdsb3Nkczc4ZWJPMGszbC15bzJDX0tzSE93eDRNWEhPSW4xaUlIWXNUTEVWWFNEcW1XdjQyekg1M0lkZXJnbnM4TGw1WDkyMnVxYklSVGh0UHVGS1NILUFFR1pZRjFQMk9yNEExOW0ybEhvWFNSd3RDN2NXZGtjdkV1VzZhdmpn?oc=5",
-    "title": "Coimbatore techie’s murder: Sanjay confesses to crime, say police; Swathi’s body cremated",
-    "title_ta": "",
-    "summary": "Coimbatore techie’s murder: Sanjay confesses to crime, say police; Swathi’s body cremated",
-    "summary_ta": "",
-    "date": "December 27, 2026"
   }
 ]
