@@ -1,8 +1,20 @@
 [
   {
-    "id": "nam-dec25-001",
+    "id": "nam-dec30-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NS1VEZXlCanFTN3p6NXJwQ2tKR09CMndGa2tqWllKNW1IUzE1VEJfZGFYaC1TVjAtSDAxVHN0OEVHYXBqbWYxX0hsR2M4NHQ0Y21z?oc=5",
+    "title": "Namakkal District Collector's office launches AI-powered service to convert verbal grievances into f",
+    "title_ta": "",
+    "summary": "Namakkal District Collector's office launches AI-powered service to convert verbal grievances into f",
+    "summary_ta": "",
+    "date": "December 30, 2026"
+  },
+  {
+    "id": "nam-dec25-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWEVnREdoNkNlRnppaDdmSWFpMG5aMGtMUFB2ZWttMVRYU1R2RlBKNUVvQjhkb0lDZzJwb0tpcWJEeDJQRjNHVC1tZlpTYi1nTUdoTGUyT0pGUi1HSjExTWM4YnJ6SkpheXFOUnFPMEhsTGtyd1Vya2dsTDZZWFZydkJJS3NQNXl0Q1phaHdjbkM4Ml9EQnl5Q1E0WDhwa3FUam9NTDFzZkFWRDZMMHFuQ05EOWlyY24yQmg4bDJBQ1ljSFlEWVQ1MWZkOFHSAdMBQVVfeXFMTTcxSlBWZWxNVHpQamhPeU4wNjJENGROcmt2MmNRR2VHamFsd2t4cTJjQmlHcXdpX1kwVHNyckxldWlRQUM4anBkS1RZcHBYN0h4VG0xY2t3Y1hOdTZVS1pDanl1TFFwQmVoaFBGZW0yVjRuZzVGcHpUUHR2QV9FSEJXREFYY25kTXYxVDNlR3lYcjM0WTN5YWtGQm81cnVoY1EzbzJ2dmh4QWpoVUVSdlF1c3g5cGxXTktEcjRCdlphS2x3MjJUVEtqTS1fQklGeEZ2QQ?oc=5",
     "title": "Egg procurement prices break uptrend in Namakkal, fall by 30 paise",
@@ -10,18 +22,6 @@
     "summary": "Egg procurement prices break uptrend in Namakkal, fall by 30 paise",
     "summary_ta": "",
     "date": "December 25, 2026"
-  },
-  {
-    "id": "nam-dec23-002",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQl9mUVVxSTNtaHJPR2Y0dndtQ0hJTmZUWVBKN0hzYzNZT3I4TEVGM0NUWHJybXNlN0RNYUhINXBQTjRMcVhNWFR5RlZmMXk5dXVpY0hXNTFBRnFaeno4NGh2MEt1SE1LUVJiQUpTSDBRdVhaWF9FOTEyM1JWWTFNdE5qaFloOUFmTVJXRi1jcWkwajBGS1d0eA?oc=5",
-    "title": "Karur Vysya Bank Expands Presence with New Branch in Namakkal",
-    "title_ta": "",
-    "summary": "Karur Vysya Bank Expands Presence with New Branch in Namakkal",
-    "summary_ta": "",
-    "date": "December 23, 2026"
   },
   {
     "id": "nam-dec24-001",
@@ -34,29 +34,5 @@
     "summary": "How AI is reshaping poll campaigns",
     "summary_ta": "",
     "date": "December 24, 2026"
-  },
-  {
-    "id": "nam-dec20-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WYjBZNmktdXJMSExvS0w1ZUp4SExXWmZsVFNrLWotbjlXYlJBR01zcDFvZm05Qk9zWGk1aTVCa0N6ZnZyd0lJbTRnMVAteXdqaXdJ?oc=5",
-    "title": "National Egg Coordination Committee raises procurement price in Namakkal by 10 paise to 6.25 rupees ",
-    "title_ta": "",
-    "summary": "National Egg Coordination Committee raises procurement price in Namakkal by 10 paise to 6.25 rupees ",
-    "summary_ta": "",
-    "date": "December 20, 2026"
-  },
-  {
-    "id": "nam-dec19-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTaGhrU0g3V3hYQW05LUpRUV8zYTJDSDQwWUJjRTlsVW9zTDMtVWVYV2RTbGFtZGpjX0FWdnRaU1dzS0loSTNCTVdzT3lKSmNQdWY0?oc=5",
-    "title": "Egg Prices Rise In Namakkal",
-    "title_ta": "",
-    "summary": "Egg Prices Rise In Namakkal",
-    "summary_ta": "",
-    "date": "December 19, 2026"
   }
 ]
