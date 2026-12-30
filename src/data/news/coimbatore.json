@@ -1,8 +1,32 @@
 [
   {
-    "id": "coi-dec29-002",
+    "id": "coi-dec30-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcWI3UkR0VFV6ZjJkTlhOQVBEbHNzVElNX2hzRmh5THYzVGJMbmNvRktiNnl1Z05HQ3lDOXI4YjkweUotUHBKNkhqSFFkdmljbk1UVncwdF93VFFsaWtsdzdWWElsbzM2NWRJQS1iSUFnZW1fc3ZnXzhSSGhXYlctSlNVNFl6dUtpci15MzNUMU9lRjJZY0Jzek1HaDNqTktYejVIQ3hlLTEyQWt2Wjl2VHBiMmM0VDhITHowS0pDU293T3lZelhNTUZRTlFua3BWcUZ0dGZhdzZKMmxDZEx3c0djNUdRVWJTTXpqdFFMcmZoS2p2UEUwcjIwVzVtUdIBhAJBVV95cUxNdF9VS25vLThYSFVwTmwzSUY1UGlMWS01MjZSWVpJZzBsR094VTd2ODBDY2FsWXFyVlh3SzlzdEl2QmRkSjF5dU5zT090UVRfcnBwX1RjdjdESmNEUEpJbnVVVkg5b2V3eFdqNm0zcEExQTNMMUtwRm4wbHpiZnZLY0stMzdFVFg5Sk5pYUpWMk5OYWc1ZDJwcDgtU04xdWFXYzYwX1d5UE5sa1FsMlpSWHhHQ2pNLWxsaVhMbG8ycDRYWHduYzBQS0ZOMEwtSG42OWd1em5VRmVMNHB5ZTNON2V6dURQWHdpZmJkYnhPQmp5RHhmSVJfNjZ1bXpkbnpJTFVnNQ?oc=5",
+    "title": "From recce to ‘Plan B’, investigation unravels sequence of events leading to Coimbatore techie’s mur",
+    "title_ta": "",
+    "summary": "From recce to ‘Plan B’, investigation unravels sequence of events leading to Coimbatore techie’s mur",
+    "summary_ta": "",
+    "date": "December 30, 2026"
+  },
+  {
+    "id": "coi-dec29-004",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOemFYbnZsdHVNVHAtZERia205b2w5dUZGcG9PdVJNOVV4SnB4aDM0a0V6bEZUbERIWF9LQjlKaUNZc01Xb2RjZW1QQVRBUzQ0VkxhbzU4MF9iQlJSVkd3SVJjOGt6MVBXX19EVEJwS1preHhSclBLTG1EUnEtUS1XVVVob1NrVG1WODVGRV9kV0d2dkZIaXNROHp4eEk4c0ctWTZ6MU9QaUFyZUdKT01Bb0FFMUpZWFJ6ZEhMaTBZOE0tVW5ZdEE?oc=5",
+    "title": "Coimbatore murder: Accused sharpened knife, scouted secluded spots, say police",
+    "title_ta": "",
+    "summary": "Coimbatore murder: Accused sharpened knife, scouted secluded spots, say police",
+    "summary_ta": "",
+    "date": "December 29, 2026"
+  },
+  {
+    "id": "coi-dec29-002",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcGkyVGNPZ3pmRXRUamtTNW5IQlBoa3dXeV9hbzlkOHhiVGVtZW1IVlg4WkhpNm9uQVFCZTl4T2gzVVczaG54dnhYbXVQLVZIaFQzNFRCbHIzYmt5X2s2Nm5INWFwNGplMk02Qk92Nk8wSXFmWUt6RmNLS1Z1UEh3S2xTa2tBdTVjTU9abXNLTEo5Y0gyVGg5cGlxRDZhaHFENVRnT2R6VmF1MGFkcE50TnQ1R2p2SEpfUlVWYg?oc=5",
     "title": "Coimbatore murder: Accused made multiple recces to study crime scene, say cops",
@@ -118,29 +142,5 @@
     "summary": "Coimbatore techie’s murder: Police get three days’ custody of accused, to take him to the crime scen",
     "summary_ta": "",
     "date": "December 28, 2026"
-  },
-  {
-    "id": "coi-dec28-004",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSHdRMnRyLVhjeEh4VHp0ZkpkN2JMX2ctQlFvWFVIUGV2Q2JrZTJ1WU1xRHowUk84amFOcXhqQnUxbVBCX2dBM2dxSkZ5OE1IOXJna0w3LS16S29fZHc0dzVWUzFxblgwdENpWjN0WXpwVmFjaDVqQm5fc0VjYmZaQklEdFpISXZPWjkxTDlWV080aFNVbjNGSHpGOVBvZUZfOFVra3BlVUJNM3FfOTFvMmFTNUk3anlmVFF6ejNMRnhpbDRfVnN1OWpHZy1Wb1dxdk54R2VwMF9IVVnSAeABQVVfeXFMUDAzaWd2MHJOVE14QWRGR1F1TTVHa2dKLUhRTlc1Vm1KNkVIb05kdUlSUVFqOUY4M1BjMDZFYWJrd2JVNnFYQXcwZlFsTGxCalNfa3dNazNkYnE1WHpoRFl6Qk0zZjVSYXRGOXhuWkFLd2ljeDhuTVQybEp0LTVWd1lKQ1dlSXJWYkZVM1dXT0hBT2hTU3FHZ2JQWlE1SVdNekhXRHV0UmlWSGRqblVHOGRvZUMyZUtSZXhtSXVDcm1VRHMyR2kybUZPRy1RQzBjeUdXWUhvM1JscF9WbEJKVGw?oc=5",
-    "title": "Tamil Nadu: Coimbatore Court Grants Three-Day Police Custody Of Murder Accused Sanjay | Videos",
-    "title_ta": "",
-    "summary": "Tamil Nadu: Coimbatore Court Grants Three-Day Police Custody Of Murder Accused Sanjay | Videos",
-    "summary_ta": "",
-    "date": "December 28, 2026"
-  },
-  {
-    "id": "coi-dec26-005",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNS1ONDNnSUFUT0tWdjlKaGdoNnZWQ09PRDMzam81VjV5bXJQdzRGRTJEa3BrNTRYZmlGY2p5LWRUM0o4QWViTEpmVVIwRTNKR3NwMF9ZTUtQekdFdDJla0h6Tk5hUnJoT0g3SUlmREJwNTA4Q3hrZy0zNXRlNmh1X0F1Wm00aDkxa29SNzRiY2NmcmpXOWhUdDJxSGNyRm9ZeUtsOUZPY3ZCVDNOSlZQNThYTk8?oc=5",
-    "title": "Three days after Coimbatore techie’s murder, her severed head found in lake",
-    "title_ta": "",
-    "summary": "Three days after Coimbatore techie’s murder, her severed head found in lake",
-    "summary_ta": "",
-    "date": "December 26, 2026"
   }
 ]
