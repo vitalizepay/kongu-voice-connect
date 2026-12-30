@@ -1,8 +1,20 @@
 [
   {
-    "id": "ero-dec29-001",
+    "id": "ero-dec29-002",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLXlZQUdCWlI1LWpMTzAwTXRyMlNzaWVuRkRpaTlsaV9uNEZKWW1UU2k1Z1RIU0t4RUs4QUFlTlEzWW9tb2otbUN2RHBkV0JZVE1tNGpHd0FuREZOeFZmdWFwdjZ3RHZ1R0JxN0xOellaTDFZSVp2V2FnT2I4VGF6d0R2S01ZUDdmZ2hPSHYya18weTl5eURFZUtDZXJnQzRQeDFOaFE4NmtuV0FqbVltNXRpXzNlQm5rTnVvRHRmd185LUJLOXZkakEwbkFmUQ?oc=5",
+    "title": "Erode Turmeric Acreage Rises Despite Water Shortage",
+    "title_ta": "",
+    "summary": "Erode Turmeric Acreage Rises Despite Water Shortage",
+    "summary_ta": "",
+    "date": "December 29, 2026"
+  },
+  {
+    "id": "ero-dec29-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLXlZQUdCWlI1LWpMTzAwTXRyMlNzaWVuRkRpaTlsaV9uNEZKWW1UU2k1Z1RIU0t4RUs4QUFlTlEzWW9tb2otbUN2RHBkV0JZVE1tNGpHd0FuREZOeFZmdWFwdjZ3RHZ1R0JxN0xOellaTDFZSVp2V2FnT2I4VGF6d0R2S01ZUDdmZ2hPSHYya18weTl5eURFZUtDZXJnQzRQeDFOaFE4NmtuV0FqbVltNXRpXzNlQm5rTnVvRHRmd185LUJLOXZkakEwbkFmUQ?oc=5",
     "title": "Tamil Nadu: Erode Turmeric Acreage Expands Despite Water Scarcity Driven by Remunerative Prices",
@@ -46,17 +58,5 @@
     "summary": "Ministers pay tributes to Maveeran Pollan on his 258th birth anniversary",
     "summary_ta": "",
     "date": "December 28, 2026"
-  },
-  {
-    "id": "ero-dec23-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUUZYUHY4U2dvVW9DN2hmU0RnUkpjcXhyN1NHVlhZWWV1ZlNaU0lna0l4RUtJUWJ1N2ZKVndaVnNvV1Y0N2JiZ2tBaWF3NzNCc3E2azZsNGV5NUd0LUQ4YWtFU2dxYUg3OWg0cUJFYWdGRjdXaGpqYkE0NWZxd0JGR2tYaTJxVEZNMkFGM29PVVJBNzV2OEF6Z0s4Mm5aYXdnNGRsU1NxcnFNV0hIMU0tRDlMTWpoMTZsc1kxWGp4cGxrMER1UFJCYzEzSVVMNnPSAdYBQVVfeXFMTjdIdVJiakVEeWYwVzRidkJZZUZxOFpzQmJuY3FxVUlVaHdkUnZsUmFkU3FMU09XNlNaa2dGeVpBRWlEbHBvUk43dUlCa2FQZDNkbG1kU2NmdDdrb0x4RW1YcmlMZVExWjJLaEdkX1VycnJ5WjZzLVVyMmJHc0dyNUNZX0Ryemp6cUV5ZVFaNlhlX1VKQmFBcjRWa3VDYkZfOTZ3bVI5UTFrV1I5MEV3X09aSXloWnR6bzdfUGQ1M254d3pOdHNfdVk2c2d1ZmZGeWdKSjlmUQ?oc=5",
-    "title": "Memorial for freedom fighter Tiruppur Kumaran inaugurated in Erode",
-    "title_ta": "",
-    "summary": "Memorial for freedom fighter Tiruppur Kumaran inaugurated in Erode",
-    "summary_ta": "",
-    "date": "December 23, 2026"
   }
 ]

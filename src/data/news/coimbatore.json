@@ -1,8 +1,32 @@
 [
   {
-    "id": "coi-dec27-004",
+    "id": "coi-dec30-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPR0Z4MHlkang3Q19lNUVHVzA1cUMtQWVXcHhvb2RZVS10WW5xU1Y2V1Z4djBNMU5RWks4Ym9NVWJyQUtqZTNmdFdhUlRmcmRTaUExc3VKU0J5NDl1V283Q1RZQkVRdTZQOFZWcVEyb2JrVG9FT2dQS3FIOFBBYzl3b3hpR2JkY1A1N2dVcl9qUk1kX3ZUMXdOWE1YVU5ObUFIenY3cFJoVEg3Z043NXNQVjdoZkFCT3V3ejh0dFRUR3o2Z29pd3hQMXFRZDlKclFKLVZ3dVFMc1M3am9GZWNRVk5VMjI0clVLMXVZTWpfWHdQMDjSAfoBQVVfeXFMT3RoRWo1YzRUbGNabkJMQk91T0FZQUVJbzJtZlVpaU1NeVJDX2hreEt5Um5UVWxDMXBBWUMzNHRaRENfSnpOQVZrRV9vRUJJak1Yb0tfbEVpZzZ5Rl9Bc0ZhMEVycFJmbTE3UkNzdDZKQUY1SkpQVGVXeFQ1RVNKSXE1UmcyVlNjaXp3LWVHNmhuUVVHcy15WVVKUEtqamR1cGFNVEhlblNUNURVeWZ3d3Y3OF8yeWI4NGRVUlVOeDBweWJoUmo1YXhjWVNOWDhCOHg4U3dOS2RLR3VpVDZ1cElKR0RFVU5iNGlVMEpWU2NSR0tEMEozNktlQQ?oc=5",
+    "title": "After techie’s murder, streetlights installed in Coimbatore graveyard that turned crime scene",
+    "title_ta": "",
+    "summary": "After techie’s murder, streetlights installed in Coimbatore graveyard that turned crime scene",
+    "summary_ta": "",
+    "date": "December 30, 2026"
+  },
+  {
+    "id": "coi-dec28-002",
+    "category": "News",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeV9XTk0zZ1NNMlVzWnlUM3NhOWo2MzFKYXU0cmFrQk00MjAwYk5ocUFlajRJVVJTNDhlMlJnYlBMQmprZXJjWTFCSmowTHh0endpYUptbWd0Z1JlX2FLZnZjVG5tS3JZWDBVQUJtcG1TZldRbUtIVWhrLWRUOGN6RnNaUm5YRFI1cllONVZHUWlTX1kyVHRGRmxQc1BlREl5YzZKby1nSlprRWVyVHRXaXRLMHpoOEJoYTRKMWdZWmdBaHFKMU1MSUgzMk1fU2dfaFFzVVhpUko3LWRW?oc=5",
+    "title": "Coimbatore Techie Murder Case: 24-Year-Old Beheaded, Missing Head Recovered From Valankulam Lake",
+    "title_ta": "",
+    "summary": "Coimbatore Techie Murder Case: 24-Year-Old Beheaded, Missing Head Recovered From Valankulam Lake",
+    "summary_ta": "",
+    "date": "December 28, 2026"
+  },
+  {
+    "id": "coi-dec27-004",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNWNscWZzTjFVRTE1VWF3N3htWUhfQXlqdW53a2p1ODFvbTJ0U3RObUpQY0ZlUmlSYVdvamVWcWw2V0FYV0JVQVU3ZGJPSzVITUhDd2JvOXptb3Z6YUc0MFJNZjBXcHdpeUxMZTVvLXdoN0hBZEtIY2lFLWhWcDljcG4tLTVQbUtZZ1FtUmtpb3p2SFZVNl9GUWJ1aU9vd2F1ZGlOYl9vd2pfamlUYk02MXVmbTdDZUJJb1JFYUMyVms0aEUxWklVbU0xSHg3WXF1d3VGbklZcHFRMDBKbDRKZnhoUDMxaFI2MTV0VFVid09wS3NNbEVQdVJwUDBVeWVL?oc=5",
     "title": "Coimbatore IT professional murder case: Tamil Nadu police interrogate accused; relationship angle un",
@@ -118,29 +142,5 @@
     "summary": "Coimbatore Murder Case: Accused's Police Parents Transferred for Impartial Probe",
     "summary_ta": "",
     "date": "December 29, 2026"
-  },
-  {
-    "id": "coi-dec29-005",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPX2JueHlHT0FKQlJIdHRZbi1zX3Y4ekJnX1dSaklUR182NEhBeDJYOTBjU0dBSURFVzlJYWpxOHRnTG92Z0NSWUpURXpIQTVLMUUteWhXQmtteEdFbEJCZ1V0c3NTSDE4ZTN5QmtVS1FyeWVLdlpoVWF1cjZpb0RGS0d4bGlNTk1RRzNHS2xpRklDTk16TlRpel9rZkwxdGhqSUNlQXhkckYyel80R0pXZTV4MGdURnBjWmpQWUdRY3BLUlBjR3hkVHo1WVA5eEMyaEdrVGx1cExORUlhMjktbkhYc29nbi12RTA1YW1ZTU92UzA2cWhNQmZoMWFvOUZ0dHB5M2ZxbEZGUlJXZGZNWVEwd0h0QzdETW83OTk4Qmh0TU53cEhSemxZbkFLaDFfbEJEVtIBugJBVV95cUxPZm44UW9ibVhjSDV5YzU3elo3Rll2eHdzUE1pWmtDQkthcnB5VmF5TXdGbThLLUF1TW5Vckt5dFFmMUlKT0RsVS1TalZYVmZxN2lvanJnQnJFbkllMUQ4MV9qeTFnNFdudXVJdFN4eklrWUlZU2ZCVEIyMTdHWnlhXzZRa0FIdmJrcFYyMlpGYkE4aGF6OVhHWjhJdnZGTGdGaWwxOFZMWHI2NG8tN1l6QmgwOEZUWHRsdW5Bc2gwNnMtWUFwSmMza3hoemVWcGc5V1J3djd2UE50ZHZmUTN0dkJQaE1UdndVLUlDZ1RpY2FMUi1wOXp5MDZJVUlQQXRCRXJlZ3BVMVZKTDZXRGlncktCMXdDLTFhU2x5dVBKSkhBM1UtSy0xMGs1aWxQYlViX3h4Q2FwUXlwdw?oc=5",
-    "title": "Coimbatore techie Swathi murder case: Accused Sanjay's cop parents transferred to Salem amid concern",
-    "title_ta": "",
-    "summary": "Coimbatore techie Swathi murder case: Accused Sanjay's cop parents transferred to Salem amid concern",
-    "summary_ta": "",
-    "date": "December 29, 2026"
-  },
-  {
-    "id": "coi-dec28-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSGotZnBBYVpERVRFaGpRWENkaTlnUFVDYi01ZWYzSm5ad1ltQ2FBRkJhdHVYTy1PbzZRdEMyWTBZYVl3YzF4dU5wUTNBWUNQTTRrdVZoV1BGUWxFczB6cUZCUHRSZ3ozWDktbEVETC0wRzJQYWpreGhEVDBVelVWeU9tYnRKWkhhTjJmZmJZQ242VUxWNjFmRXBZUThzSVZ2VEFwdXlEOWwyQmdocWVndzFRaFlQVmhvQkljOTZWT1puMlg3RXNRT3FvQUExd9IB1AFBVV95cUxOQVNHdlBsZEVudVcydXpiUFdPdHkyajV0VzFUb2tGM1hOR1ZaUVlwVXhvbmFmald2Mk5Ocjg5SWtvWDNqSWI3SzRPdzRwa09SYllCaU41ZFZSUDZ6aGowVjR1OTJTV28xazZJUUtKQlVUdzVWY3NtNmVPQW9tdmJpckxhOElOZVgyNElhcTgyX0hjQy1lWDhXRGlhR0ZmQmJKR3BBVHVpRW9qbHk3bWUxNGxtLUNRT05nVGxNdWY4dXFTTEZnc3ZueGUxV3hyTkRFaE5fTw?oc=5",
-    "title": "Coimbatore techie murder: police get three-day custody of Sanjay",
-    "title_ta": "",
-    "summary": "Coimbatore techie murder: police get three-day custody of Sanjay",
-    "summary_ta": "",
-    "date": "December 28, 2026"
   }
 ]
