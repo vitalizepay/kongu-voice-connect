@@ -1,8 +1,20 @@
 [
   {
-    "id": "dha-dec29-001",
+    "id": "dha-dec31-002",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXbFhnT09YRnpjX2NJVzF2dVI0Y09mNTRwR3FuV0RDcEtSME8yc3E5SHBKM3RzbWZOdWFGU1Uwakx6MXdpalpYMzhQczdTeXhjLUpF?oc=5",
+    "title": "Dharmapuri police arrest man for obstructing traffic with JCB machine",
+    "title_ta": "",
+    "summary": "Dharmapuri police arrest man for obstructing traffic with JCB machine",
+    "summary_ta": "",
+    "date": "December 31, 2026"
+  },
+  {
+    "id": "dha-dec29-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVRYaTlPMmtXRVlkY21ySVJIYkJhd2VUVWFFNDZlNzZnRlh0eHdpRkVFd0pwYkxMMnhKSWZ6SXBEOHQzWlJLNXJwdkpNME1Gb0lidk9QQm11MWd6N20wU3Z4OTdaekN5eVNQaVhfNVE5R3JoZEpjcFlvUS11dnIzNFBnVHl5cmpwcG85YlE0ZWtNY09rLV9yTjYzT194ZTExTi1pSXZBNWRPZjl2?oc=5",
     "title": "Tamil Nadu: Drought-hit Dharmapuri reports 67,000-hectare shortfall in cultivation",
