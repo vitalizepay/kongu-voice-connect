@@ -1,8 +1,20 @@
 [
   {
-    "id": "nam-dec30-001",
+    "id": "nam-jan1-001",
     "category": "News",
     "featured": true,
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zY0EtUTJfNmx6OWFvSU1aX2hPU2lYZjhnek5Tc2RsaVB1Ym5JWXptZWF2d2RTelQ5WDl5V2lDZURyd01tUHYzUkF2NThRRzNGUGZF?oc=5",
+    "title": "Namakkal egg procurement prices drop by 30 paise to 5.70 rupees per unit amid market fluctuations",
+    "title_ta": "",
+    "summary": "Namakkal egg procurement prices drop by 30 paise to 5.70 rupees per unit amid market fluctuations",
+    "summary_ta": "",
+    "date": "January 1, 2027"
+  },
+  {
+    "id": "nam-dec30-001",
+    "category": "News",
+    "featured": false,
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NS1VEZXlCanFTN3p6NXJwQ2tKR09CMndGa2tqWllKNW1IUzE1VEJfZGFYaC1TVjAtSDAxVHN0OEVHYXBqbWYxX0hsR2M4NHQ0Y21z?oc=5",
     "title": "Namakkal District Collector's office launches AI-powered service to convert verbal grievances into f",
@@ -10,29 +22,5 @@
     "summary": "Namakkal District Collector's office launches AI-powered service to convert verbal grievances into f",
     "summary_ta": "",
     "date": "December 30, 2026"
-  },
-  {
-    "id": "nam-dec25-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWEVnREdoNkNlRnppaDdmSWFpMG5aMGtMUFB2ZWttMVRYU1R2RlBKNUVvQjhkb0lDZzJwb0tpcWJEeDJQRjNHVC1tZlpTYi1nTUdoTGUyT0pGUi1HSjExTWM4YnJ6SkpheXFOUnFPMEhsTGtyd1Vya2dsTDZZWFZydkJJS3NQNXl0Q1phaHdjbkM4Ml9EQnl5Q1E0WDhwa3FUam9NTDFzZkFWRDZMMHFuQ05EOWlyY24yQmg4bDJBQ1ljSFlEWVQ1MWZkOFHSAdMBQVVfeXFMTTcxSlBWZWxNVHpQamhPeU4wNjJENGROcmt2MmNRR2VHamFsd2t4cTJjQmlHcXdpX1kwVHNyckxldWlRQUM4anBkS1RZcHBYN0h4VG0xY2t3Y1hOdTZVS1pDanl1TFFwQmVoaFBGZW0yVjRuZzVGcHpUUHR2QV9FSEJXREFYY25kTXYxVDNlR3lYcjM0WTN5YWtGQm81cnVoY1EzbzJ2dmh4QWpoVUVSdlF1c3g5cGxXTktEcjRCdlphS2x3MjJUVEtqTS1fQklGeEZ2QQ?oc=5",
-    "title": "Egg procurement prices break uptrend in Namakkal, fall by 30 paise",
-    "title_ta": "",
-    "summary": "Egg procurement prices break uptrend in Namakkal, fall by 30 paise",
-    "summary_ta": "",
-    "date": "December 25, 2026"
-  },
-  {
-    "id": "nam-dec24-001",
-    "category": "News",
-    "featured": false,
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168d5c?w=800&q=80",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2NnMy1MZXBLZ2RtakpDS2JWRDhIRU0tZHVyNG1ocUR4LXd2RDg1QTFoWFoyTGVpaTFsYXBWMjVFSmJNblVvVmlIWkdrRzV1MGlJc2k2WnRlNXhEYi1rRVZ3eGRiREFkX1lGQ0pjSUFGMzRxZU5ESTJIV3RMZ0pGZGNHU2Z0eGx1UkVMS2ZJa1p6bEnSAZoBQVVfeXFMUGRoU25xbE5qNDY5UW1QLTZpWFVWN3B4Y2UxZVhKaHJGYmZDWXp0WE9qb1I3MFlqN2VqbVN6SV9scXBaYXRXUm54aWNMWENmLVRic1B3RkdkZVU5OXc5eW5UOUtWTHhIZGlPd0RJajFjallIaU9hSXdVdVR1VmxkaHl4aU9pdkdWdkI2OXRoUXE5ZTVWZXppRE0yZw?oc=5",
-    "title": "How AI is reshaping poll campaigns",
-    "title_ta": "",
-    "summary": "How AI is reshaping poll campaigns",
-    "summary_ta": "",
-    "date": "December 24, 2026"
   }
 ]
